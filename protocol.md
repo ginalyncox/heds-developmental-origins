@@ -1,0 +1,17 @@
+# Proposed research protocol — Version 1.6
+Draft for investigator and ethics review; no recruitment or data collection authorized.
+
+## Objectives and design
+Primary: estimate associations between prespecified parental preconception or gestational exposures and quantitative offspring joint mobility at a defined age. Secondary: investigate tissue mechanics, symptomatic hypermobility, neurological phenotypes and postnatal symptom trajectories separately. Use existing birth cohorts first; nested case-control and sibling comparisons are complementary, not substitutes for prospective evidence. Define each agent, exposure window, comparator and outcome before analysis. Select a single primary exposure/outcome pair based on data quality and feasibility before registration.
+
+## Population and ascertainment
+Recruit or sample independently of exposure and symptom severity where possible. Include clinically characterized hEDS/HSD, asymptomatic generalized hypermobility and population comparators; retain historical criteria and assessment dates. Record age, sex, ancestry where scientifically justified, recruitment source and alternative diagnoses. Do not assume that asymptomatic controls remain asymptomatic. Pediatric assessments must use age-appropriate criteria.
+
+## Measurement
+Use documented occupational, environmental and medical records when available; distinguish measured exposure, proxy, recall and unknown. Record parental exposures separately by agent, duration and timing relative to conception and gestation. Use trained assessors blinded to exposure where feasible. Record standardized Beighton components, age, functional outcomes and clinically available tissue/neurological measurements. No invasive procedures solely for this exploratory protocol. Distinguish first measurable abnormality, symptoms, exacerbation and diagnosis. See questionnaire.md.
+
+## Analysis
+Construct a causal diagram for each exposure and outcome before selecting covariates; consider parental age, inherited susceptibility, socioeconomic factors, smoking, coexposures, ascertainment and calendar period. Avoid adjusting for mediators or colliders without justification. Estimate effect sizes and confidence intervals; account for family clustering, missingness, measurement error and multiple comparisons. Use within-family analyses where informative, sensitivity analyses for unmeasured confounding and independent replication. For postnatal triggers use time-varying exposures and incident outcomes; address reverse causation and surveillance bias. Genetic interaction analyses require separate power calculations. Determine sample size from a justified minimum meaningful effect, exposure frequency, outcome variance and design effect; no numerical target is asserted before feasibility data. Prespecify exclusion rules and analysis plan before outcome analysis.
+
+## Interpretation and ethics
+Null results with adequate precision weaken the specified pathway, not every possible exposure hypothesis. Associations do not establish causation. Obtain applicable ethics/IRB determination, consent and assent before recruitment or identifiable record access; use data minimization, controlled access, coded identifiers, retention rules and disclosure controls for small cells. Do not collect names, exact addresses or medical records in a public repository. No clinical advice, parental blame or diagnostic decisions. Publish aggregate results including null findings. Independent expert review and pilot reliability assessment are required.
