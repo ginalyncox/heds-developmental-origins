@@ -1,4 +1,4 @@
-# Statistical analysis plan — draft 0.1
+# Statistical analysis plan — draft 0.2
 2026-12-03. Exploratory, not formally preregistered. No expression results inspected in preparing this plan. Dataset metadata verification pending; earlier sample counts are provisional.
 
 ## Estimands and eligibility
@@ -12,3 +12,6 @@ Use versioned one-to-one orthologs and common tested detectable gene universe. F
 
 ## Sensitivity and reporting
 Assess alternate reasonable filters, orthology coverage, covariate models, donor influence, generic ECM and unrelated developmental pathway comparators. ATAC-seq secondary only, separate analysis plan required. No power claims before verified sample structure; report precision and limitations. No diagnostic or prenatal causal claims. Shared signals may reflect tissue, culture, generic ECM remodeling or disease consequences. Record software versions, seeds, source checksums, full tables and deviations. Freeze revised SAP after Muse returns metadata and before running differential expression. No analysis authorized by this draft alone.
+
+## Metadata amendment (Muse API retrieval report, 2026-12-03)
+Human n=80 donors, 200 records. Resolve technical replicate parentage first, then combine biological replicates within donor with equal donor weighting; donor-level limma primary if verified normalized expression supports it. CSV may be annotation rather than expression: inspect headers and CHP archive before selecting input. Mouse RNA primary P35 versus P0; stage factor includes all six stages; adjacent contrasts secondary. Import Salmon quant.sf using tximport with matching transcript-to-gene annotation and a compatible count model; verify library and pool independence. No genotype contrast. ATAC secondary, missing P21; exclude naked DNA control from biological stage comparisons, do not treat peak BED files as quantitative accessibility counts. No assumed pairing between assays. Reported metadata not independently reproduced here; archive sample-level records, exact file inventory and checksums before freezing plan.
