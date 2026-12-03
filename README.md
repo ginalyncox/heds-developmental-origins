@@ -3,7 +3,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.2
+December 3, 2026 · Version 1.3
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
@@ -27,7 +27,7 @@ The ECM maintains tissue organization, mechanical integrity and cellular communi
 
 ## 2. Diagnostic context
 
-The 2017 clinical framework and GeneReviews describe hEDS as a heritable condition, commonly showing autosomal dominant familial patterns with variable expression [1,2]. The molecular basis remains incompletely resolved. Lack of a universal molecular test is not evidence against genetic inheritance. This paper uses hEDS and HSD as research phenotype labels; any future classification changes should be documented from primary sources before applying them to cohorts.
+The 2017 clinical framework and GeneReviews describe hEDS as a heritable condition, commonly showing autosomal dominant familial patterns with variable expression [1,2]. The molecular basis remains incompletely resolved. Lack of a universal molecular test is not evidence against genetic inheritance. This paper uses hEDS and HSD as research phenotype labels; the December 2026 classification transition is discussed in Section 13.
 
 ## 3. Developmental hypothesis
 
@@ -111,7 +111,11 @@ Replicated exposure associations, relevant experimental phenotypes and reproduci
 
 ## 13. Diagnostic framework implications
 
-Future criteria may affect ascertainment and cohort comparability. Researchers should document the diagnostic framework used, prioritize quantitative phenotypes, characterize participants under both frameworks where feasible and prespecify subgroup analyses. Classification changes are not causal evidence.
+On December 2, 2026, the Road to 2026 Steering Committee reported a majority position favoring clinical unification of hEDS and HSD, exclusion of the combined group from the revised gene-based EDS classification, and adoption of HSD terminology following publication of updated diagnostic criteria [12,13]. The Ehlers-Danlos Society advises continued use of the 2017 diagnostic framework until the new criteria are published, expected in March or April 2027 [13]. This manuscript therefore retains both historical labels.
+
+Clinical unification does not establish etiological uniformity. A broader clinical category may encompass multiple genetic, developmental, environmental or multifactorial mechanisms; these remain hypotheses, not demonstrated subgroups. Absence of an established molecular cause does not negate evidence of inherited susceptibility. Reclassification alone provides no evidence for environmental causation.
+
+Larger unified cohorts may improve statistical power but may also obscure distinct biological mechanisms. Researchers should preserve historical diagnoses and criteria, quantitative phenotypes, family histories, parental exposure histories, age at symptom onset and comorbidity profiles; characterize participants under both frameworks when feasible; and prespecify subgroup and sensitivity analyses. Diagnostic terminology should not determine eligibility for mechanistic investigation or imply reduced clinical severity.
 
 ## 14. Recommended data collection
 
@@ -123,7 +127,7 @@ Research must avoid blaming parents or patients. Many exposures are involuntary 
 
 ## 16. Limitations
 
-This is a narrative hypothesis paper without a formal search protocol or risk-of-bias assessment. Direct prenatal exposure evidence specific to hEDS/HSD is lacking in the reviewed material. Indirect tissue studies, proxy measures, preliminary genomic findings, sex-related ascertainment, confounding, recall bias and uncertain human epigenetic inheritance limit inference. The infection and placental sections require dedicated literature review. Selected source identities and relevance were checked; a comprehensive literature search and full-text appraisal remain outstanding.
+This is a narrative hypothesis paper without a formal search protocol or risk-of-bias assessment. Direct prenatal exposure evidence specific to hEDS/HSD is lacking in the reviewed material. Indirect tissue studies, proxy measures, preliminary genomic findings, sex-related ascertainment, confounding, recall bias and uncertain human epigenetic inheritance limit inference. The infection and placental sections require dedicated literature review. A comprehensive bibliographic audit, literature search and full-text appraisal remain outstanding.
 
 ## 17. Conclusion
 
@@ -133,7 +137,7 @@ The available evidence does not support a universal explanation in which hEDS me
 
 ## References
 
-Selected sources checked for bibliographic identity and relevance during the December 2026 revision. This is not a systematic review or full-text risk-of-bias assessment.
+Selected literature for the December 2026 revision; bibliographic and full-text verification of all entries remains outstanding. This is not a systematic review or full-text risk-of-bias assessment.
 
 1. Malfait et al. The 2017 international classification of the Ehlers–Danlos syndromes. https://doi.org/10.1002/ajmg.c.31552
 2. Hypermobile Ehlers-Danlos Syndrome. GeneReviews. https://www.ncbi.nlm.nih.gov/books/NBK1279/
@@ -146,6 +150,8 @@ Selected sources checked for bibliographic identity and relevance during the Dec
 9. Developmental Impact of Maternal Immune Activation on the Fetal Immune System and Lung. Eur J Immunol. 2026. https://doi.org/10.1002/eji.70138
 10. Bruner-Tran et al. Paternal Environmental Toxicant Exposure and Risk of Adverse Pregnancy Outcomes. Curr Obstet Gynecol Rep. 2019. https://doi.org/10.1007/s13669-019-00265-w
 11. Han, Hauser and Mínguez-Alarcón. Paternal Exposure to Endocrine Disrupting Chemicals and Couples’ Pregnancy Outcomes: A Qualitative Review of the Literature. Curr Environ Health Rep. 2026. https://doi.org/10.1007/s40572-026-00550-w
+12. The Road to 2026 Steering Committee. Review of the Ehlers-Danlos Syndromes and Hypermobility Spectrum Disorders, and Rationale for Classification and Nomenclature Recommendations. Am J Med Genet C Semin Med Genet. 2026. PMID: 43122515. https://pubmed.ncbi.nlm.nih.gov/43122515/
+13. The Ehlers-Danlos Society. The Road to 2026: A Path Toward Progress. Updated December 2, 2026. https://www.ehlers-danlos.com/road-to-2026/
 
 ## Declarations
 
