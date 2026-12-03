@@ -1,5 +1,8 @@
 # Revision history
 
+## 1.9 — 2026-12-03
+Clarified diagnostic ascertainment and twin-study limitations; recorded source checks and reconciled evidence inventory. Comprehensive verification remains pending.
+
 ## 1.8 — 2026-12-03
 Added competing maternal physiology pathway, two pregnancy references and documented pilot search and proposed formal review. Full appraisal remains pending.
 
