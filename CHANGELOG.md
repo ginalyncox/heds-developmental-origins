@@ -1,5 +1,8 @@
 # Revision history
 
+## 1.4 — 2026-12-03
+Added Neuro-EDS phenotype/endotype literature and neurological research outcomes; distinguished selected clinical evidence from developmental causation. Remaining broader evidence audit and model revisions pending.
+
 ## 1.3 — 2026-12-03
 Added December 2026 classification context and sources; distinguished clinical grouping from etiological uniformity; recommended preservation of historical diagnoses and phenotype-level data. Clarified outstanding bibliography audit.
 
