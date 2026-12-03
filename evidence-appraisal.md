@@ -25,5 +25,8 @@ This is a claim-to-source triage, not a completed systematic review or formal ri
 | 20 | Cross-sectional survey | Retrospective symptom reports; selection and recall |
 | 21 | EHR preprint | Coding and surveillance bias; diagnosis not onset |
 
+| 22 | Retrospective survey | Maternal pregnancy outcomes; recall and selection limitations; no offspring hEDS causal inference |
+| 23 | Scoping review and expert guidelines | Limited high-quality evidence; management rather than etiology |
+
 ## Appraisal procedure
 Record exact citation, version, publication status, full-text access, population, recruitment, exposure and outcome definitions, effect estimates and uncertainty, confounders, missingness, funding/conflicts, applicability and claim supported. Use design-appropriate appraisal tools; do not assign numerical quality scores without justification. Independently check each citation against the manuscript. Search PubMed and other relevant databases using documented dates, terms, inclusion criteria and exclusion reasons; include null and contradictory findings. Separate evidence of underlying tissue susceptibility from evidence of symptoms and diagnosis. No direct prenatal causal evidence is established by this inventory.
