@@ -1,5 +1,8 @@
 # Revision history
 
+## 1.5 — 2026-12-03
+Integrated developmental susceptibility and clinical expression framework, genetic counterevidence, symptom-trigger studies, prespecified predictions and falsification criteria. Added three sources; comprehensive appraisal of earlier references remains outstanding.
+
 ## 1.4 — 2026-12-03
 Added Neuro-EDS phenotype/endotype literature and neurological research outcomes; distinguished selected clinical evidence from developmental causation. Remaining broader evidence audit and model revisions pending.
 
