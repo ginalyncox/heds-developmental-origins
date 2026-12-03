@@ -7,6 +7,8 @@ December 3, 2026 · Version 1.9
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
+[Academic review draft (2.0)](academic-manuscript.md) — separate candidate; public manuscript remains 1.9.
+
 ## Plain-language summary
 
 Hypermobile Ehlers-Danlos syndrome (hEDS) has long been considered an inherited connective tissue disorder, yet researchers have not established a single genetic cause explaining the broader affected population. This paper explores whether parental exposures before conception and conditions experienced before birth—including viral infections, maternal inflammation, chemical exposures, medications, nutritional conditions and hormonal changes—could influence connective tissue development throughout life. Experimental research demonstrates that prenatal conditions can alter extracellular matrix development, although no specific prenatal exposure has been established as a cause of hEDS or hypermobility spectrum disorder (HSD). Rather than rejecting genetics, this paper proposes investigating interactions between inherited susceptibility and developmental influences, potentially explaining differences in symptoms, severity and familial patterns.
