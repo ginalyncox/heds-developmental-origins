@@ -27,11 +27,14 @@ jobs:
 
       - name: Install Bioconductor packages
         run: |
-          BiocManager::install(c("GEOquery", "Biobase"), ask = FALSE, update = FALSE)
+          BiocManager::install(c("GEOquery", "Biobase", "limma", "edgeR", "tximport"), ask = FALSE, update = FALSE)
         shell: Rscript {0}
 
       - name: Run acquisition script
         run: Rscript computational/scripts/acquire_metadata.R
+
+      - name: Record session info
+        run: Rscript -e 'writeLines(capture.output(sessionInfo()), "computational/metadata/session-info.txt")'
 
       - name: Upload metadata outputs
         uses: actions/upload-artifact@v4
