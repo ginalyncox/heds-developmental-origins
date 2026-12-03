@@ -26,3 +26,16 @@ Original records retrieved 2026-12-03; targeted appraisal, not formal risk-of-bi
 | Environmental exposures alter KLK15/LOX signaling and thereby cause hEDS or neurological manifestations | Hypothesis | No direct test identified in these sources. Test exposure-by-genotype interactions and tissue-specific mechanical outcomes; do not infer causality from shared ECM terminology. |
 
 The 2026 Chuang paper is a candidate addition, not yet numbered in either manuscript. Full-text appraisal and replication checks remain pending.
+
+## Third appraisal batch — embryonic tendon mechanics (2026-12-03)
+
+Targeted web search: developmental exposure tendon collagen lysyl oxidase embryonic tendon mechanical properties nicotine hypoxia chick embryo lysyl oxidase. Original open-access records inspected; not a systematic search.
+
+| Claim | Classification | Evidence and limitations |
+|---|---|---|
+| LOX-mediated cross-linking contributes to embryonic tendon stiffness | Direct experimental evidence in chick embryos; indirect for hEDS | Marturano et al., 2013, Characterization of mechanical and biochemical properties of developing embryonic tendon. https://pmc.ncbi.nlm.nih.gov/articles/PMC3631620/ ; PMID 23576745. Fig. 4: nanoscale modulus reduced up to 38.8% at HH40 and 68.4% at HH43, n=5; explant reduction 45%. No significant detected collagen content or organization changes. Experimental inhibitor, not evidence of ordinary human environmental exposure, persistence into adulthood or hEDS. |
+| Embryonic movement influences tendon modulus and LOX activity | Direct experimental evidence in chick embryos; indirect for hEDS | Embryo movements regulate tendon mechanical property development (2018), https://pmc.ncbi.nlm.nih.gov/articles/PMC6158208/ ; PMID 30249775. Experimental movement manipulation; reduced movement lowered modulus and paralysis lowered LOX activity. Human fetal movement associations and long-term outcomes untested. |
+| Increasing LOX activity can enhance developing tendon mechanics | Candidate experimental source | Tendon mechanical properties are enhanced via recombinant lysyl oxidase treatment (2022), https://pmc.ncbi.nlm.nih.gov/articles/PMC9389157/ . Methods excerpt inspected; quantitative results and limitations require full appraisal. |
+| Common prenatal exposures cause persistent LOX-mediated ligament laxity or hEDS in humans | Untested hypothesis in retrieved sources | No direct human evidence identified in this targeted search. Distinguish modulus, ultimate strength, strain, cross-link density, tissue type and developmental timing. |
+
+Candidate sources not yet numbered in manuscripts. The 2013 and 2018 studies share a research lineage; do not count them as independent replication. No new KLK15-specific environmental evidence established in this batch.
