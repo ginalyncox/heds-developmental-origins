@@ -1,5 +1,8 @@
 # Revision history
 
+## 1.8 — 2026-12-03
+Added competing maternal physiology pathway, two pregnancy references and documented pilot search and proposed formal review. Full appraisal remains pending.
+
 ## 1.7 — 2026-12-03
 Added preliminary evidence inventory and external review plan; updated Pearson citation to revised preprint. Full appraisal and independent review remain pending.
 
