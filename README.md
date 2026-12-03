@@ -3,7 +3,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.7
+December 3, 2026 · Version 1.8
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
@@ -104,6 +104,10 @@ Relevant research outcomes include craniospinal mechanics, cerebrospinal fluid a
 
 Future studies should prespecify neurological phenotype strata and use clinically appropriate objective measures, such as autonomic testing, tissue histology when clinically available, and standardized imaging measures. Compare exposed and unexposed groups with genetic and demographic adjustment, and distinguish developmental tissue abnormalities from secondary mechanical injury and later symptom modifiers. No invasive testing is proposed solely for exposure research.
 
+### Competing maternal physiology pathway
+
+Maternal connective tissue physiology is a competing causal pathway. An international survey of 947 respondents covering 1,338 pregnancies reported pregnancy complications in people with hEDS/HSD [22]; a scoping review and expert guideline development study found limited high-quality evidence [23]. Neither assessed whether prenatal exposures cause offspring hEDS/HSD. Maternal genotype may influence both transmitted fetal genotype and pregnancy physiology; fetal genotype may also influence placental function. These pathways could confound or mediate apparent exposure associations. Where feasible, use parent-offspring trios, transmitted and nontransmitted alleles, pregnancy-specific records and sibling comparisons; distinguish maternal disease effects from external exposures and avoid indiscriminate adjustment for mediators.
+
 ## 12. Proposed research framework
 
 The primary question is whether parental preconception and prenatal influences contribute to symptomatic hypermobility independently of or through interaction with inherited susceptibility.
@@ -147,6 +151,8 @@ Research must avoid blaming parents or patients. Many exposures are involuntary 
 
 The [preliminary evidence inventory](evidence-appraisal.md) and [independent review plan](external-review.md) document remaining appraisal and submission requirements.
 
+See the [literature search protocol and pilot log](literature-search.md).
+
 ## 16. Limitations
 
 This is a narrative hypothesis paper without a formal search protocol or risk-of-bias assessment. Direct prenatal exposure evidence specific to hEDS/HSD is lacking in the reviewed material. Indirect tissue studies, proxy measures, preliminary genomic findings, sex-related ascertainment, confounding, recall bias and uncertain human epigenetic inheritance limit inference. The infection and placental sections require dedicated literature review. A comprehensive bibliographic audit, literature search and full-text appraisal remain outstanding.
@@ -184,6 +190,9 @@ Selected literature for the December 2026 revision; bibliographic and full-text 
 19. Gensemer et al. KLK15 alters connective tissues in hypermobile Ehlers-Danlos syndrome. iScience. 2025;28:113343. https://doi.org/10.1016/j.isci.2025.113343
 20. Daylor et al. Defining the Chronic Complexities of hEDS and HSD: A Global Survey of Diagnostic Challenges, Life-Long Comorbidities, and Unmet Needs. J Clin Med. 2025;14:5636. https://doi.org/10.3390/jcm14165636
 21. Pearson et al. Understanding Comorbidities in Hypermobile Ehlers-Danlos Syndrome: Could a Viral Infection Unmask the Disorder? medRxiv. 2026 (revised preprint, v2; originally 2025). https://www.medrxiv.org/content/10.1101/2025.10.22.25338573v2
+
+22. Pearce et al. Childbearing with Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders: A Large International Survey of Outcomes and Complications. 2023. https://pubmed.ncbi.nlm.nih.gov/37887695/
+23. Pezaro et al. Management of childbearing with hypermobile Ehlers-Danlos syndrome and hypermobility spectrum disorders: A scoping review and expert co-creation of evidence-based clinical guidelines. PLoS One. 2024;19:e0302401. https://doi.org/10.1371/journal.pone.0302401
 
 ## Declarations
 
