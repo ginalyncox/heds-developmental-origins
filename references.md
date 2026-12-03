@@ -1,3 +1,3 @@
-# Provisional bibliography
+# Selected bibliography
 
-The 28 numbered references are maintained in the [manuscript bibliography](README.md#references). They require independent source-by-source verification before formal academic use.
+The nine selected references are maintained in the [revised manuscript](README.md#references). Source identity and relevance were checked for the principal evidence; comprehensive full-text appraisal and independent expert review remain outstanding.
