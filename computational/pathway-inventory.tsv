@@ -1,0 +1,11 @@
+family	priority	candidate_genes	selection_rationale	verification_status
+ECM organization	primary	FN1;DCN;BGN;LUM;TNC	Matrix assembly and organization	Exact gene set and literature pending
+Collagen maturation	primary	COL1A1;COL1A2;COL3A1;COL5A1;COL5A2;LOX;LOXL1;LOXL2;LOXL3;LOXL4;PLOD1;PLOD2;PLOD3	Collagen synthesis and modification	Exact gene set and literature pending
+TGF-beta signaling	primary	TGFB1;TGFB2;TGFB3;TGFBR1;TGFBR2;SMAD2;SMAD3;SMAD4	Developmental signaling	Exact gene set and literature pending
+Hippo signaling	primary	YAP1;WWTR1	Mechanosensitive transcriptional regulation	Exact gene set and literature pending
+Inflammatory signaling	primary	IL6;IL1B;TNF;NFKB1	Inflammatory regulation	Exact gene set and literature pending
+Tendon differentiation	primary	SCX;MKX;TNMD;EGR1	Tendon lineage and maturation	Exact gene set and literature pending
+Hormonal regulation	exploratory	ESR1;ESR2;PGR;NR3C1	Hormone response	Literature pending
+Epigenetic regulation	exploratory	DNMT1;DNMT3A;DNMT3B;TET1;TET2;TET3	DNA methylation regulation	Literature pending
+Matrix remodeling	exploratory	MMP2;MMP9;MMP14;TIMP1;TIMP2	Matrix turnover	Literature pending
+Emerging hEDS candidates	exploratory	KLK15	Candidate susceptibility mechanism	Literature pending; not established diagnostic gene
