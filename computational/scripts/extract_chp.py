@@ -29,6 +29,14 @@ Consequences: donor P4 (hEDS) has no complete file and drops out of the
 donor matrix (79 of 80 donors remain); P5, P7 and H12 are each carried
 by a single surviving technical-replicate file.
 
+Second integrity finding: the technical-replicate CHP files for donors
+C11 (GSM6732622) and C31 (GSM6732672) are byte-identical duplicates of
+each other. One library was deposited under two sample accessions; which
+donor it belongs to cannot be determined from the data. Both copies are
+excluded from the donor means via --donor-mean-exclusions (each donor
+retains its primary and biological replicate); both remain in the
+sample matrix, flagged in the validation table.
+
 Usage:
     python3 extract_chp.py --chp-dir data/GSE218012/chp \
         --donor-map computational/metadata/GSE218012_sample_donor_map.tsv \
@@ -94,7 +102,12 @@ def main():
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--validation-out", required=True)
     ap.add_argument("--coverage-out", required=True)
+    ap.add_argument("--donor-mean-exclusions", default="",
+                    help="comma-separated GSM accessions excluded from donor "
+                         "means only (e.g. duplicated deposits); they remain "
+                         "in the sample matrix")
     a = ap.parse_args()
+    mean_excl = {g.strip() for g in a.donor_mean_exclusions.split(",") if g.strip()}
 
     # Donor map: GSM -> (donor, group, replicate type)
     donor_of, group_of = {}, {}
@@ -167,9 +180,11 @@ def main():
     def donor_key(d):
         g = group_of[[x for x in donor_of if donor_of[x] == d][0]]
         return (g, d[0], int(d[1:]))
-    donors = sorted(set(donor_of[g] for g in gsms), key=donor_key)
+    mean_gsms = [g for g in gsms if g not in mean_excl]
+    donors = sorted(set(donor_of[g] for g in mean_gsms), key=donor_key)
+    col_of = {g: i for i, g in enumerate(gsms)}
     dmat = np.column_stack([
-        mat[:, [i for i, g in enumerate(gsms) if donor_of[g] == d]].mean(axis=1)
+        mat[:, [col_of[g] for g in mean_gsms if donor_of[g] == d]].mean(axis=1)
         for d in donors])
     write_matrix(os.path.join(a.out_dir, "GSE218012_donor_mean_RPM.csv.gz"), donors, dmat)
     write_matrix(os.path.join(a.out_dir, "GSE218012_donor_mean_log2RPMp1.csv.gz"),
@@ -186,15 +201,20 @@ def main():
                     "files_complete", "files_used", "note"])
         for d in all_donors:
             total = [g for g in donor_of if donor_of[g] == d]
-            used = [g for g in total if g in gsms]
+            complete_here = [g for g in total if g in gsms]
+            used = [g for g in total if g in mean_gsms]
             note = ""
             if not used:
                 note = "excluded from donor matrix: no complete CHP file (deposit truncation)"
-            elif len(used) < len(total):
+            elif len(complete_here) < len(total):
                 note = "partial: some replicate files truncated in deposit"
-            if len(used) == 1 and len(total) > 1:
+            excl_here = [g for g in total if g in mean_excl]
+            if excl_here:
+                note = (note + "; " if note else "") + \
+                    "excluded from donor mean as duplicated deposit: " + ";".join(sorted(excl_here))
+            if len(used) == 1 and len(total) > 1 and not excl_here:
                 note = (note + "; " if note else "") + "donor mean rests on a single file"
-            w.writerow([d, group_of[total[0]], len(total), len(used),
+            w.writerow([d, group_of[total[0]], len(total), len(complete_here),
                         ";".join(sorted(used)), note])
     complete_rows = [r for r in val_rows if r["complete"]]
     ok = all(r["quantification"] == "RPM-normalized" and r["algorithm"] == "ampliSeqRNA"
