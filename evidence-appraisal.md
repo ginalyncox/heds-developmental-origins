@@ -1,0 +1,29 @@
+# Preliminary evidence inventory — 1.7
+This is a claim-to-source triage, not a completed systematic review or formal risk-of-bias assessment. Reference numbers follow README.md. On 2026-12-03 publisher or PubMed records were independently checked for [14], [19], [20], [21]; [21] has a revised preprint (v2). Other entries below are provisional classifications based on the manuscript and require source-level confirmation. All entries require documented full-text appraisal before submission.
+
+| Ref | Design (provisional unless checked) | Scope and principal limitation |
+|---|---|---|
+| 1 | Classification consensus | Diagnostic definitions only |
+| 2 | Clinical reference | Clinical context; not primary causal evidence |
+| 3 | Twin study | Heritability of mobility, not diagnosed hEDS |
+| 4 | Genetic review | Research gaps and heterogeneity |
+| 5 | GWAS preprint | Candidate genetic associations; environmental interaction untested |
+| 6 | Experimental exposure study | Cardiac ECM; indirect tissue relevance |
+| 7 | Immunology review | Maternal-fetal mechanisms; indirect |
+| 8 | Placental review | Developmental plausibility; indirect |
+| 9 | Immune development review | Non-connective-tissue outcomes; indirect |
+| 10 | Paternal exposure review | Pregnancy outcomes; indirect |
+| 11 | Qualitative exposure review | Pregnancy outcomes; indirect |
+| 12 | Classification recommendation | Verify original record and exact wording |
+| 13 | Organization announcement | Policy context only; verify current status |
+| 14 | Hypothesis and Theory article | Proposed neurological phenotype; not validation |
+| 15 | Concept preprint | Proposed endotypes; not validated |
+| 16 | Tissue/clinical study | Selected filum specimens; no exposure inference |
+| 17 | Clinical case series | Referral and surgical selection |
+| 18 | Narrative review | Neurological context |
+| 19 | Sequencing and animal model | Genetic mechanism in subset; generalizability uncertain |
+| 20 | Cross-sectional survey | Retrospective symptom reports; selection and recall |
+| 21 | EHR preprint | Coding and surveillance bias; diagnosis not onset |
+
+## Appraisal procedure
+Record exact citation, version, publication status, full-text access, population, recruitment, exposure and outcome definitions, effect estimates and uncertainty, confounders, missingness, funding/conflicts, applicability and claim supported. Use design-appropriate appraisal tools; do not assign numerical quality scores without justification. Independently check each citation against the manuscript. Search PubMed and other relevant databases using documented dates, terms, inclusion criteria and exclusion reasons; include null and contradictory findings. Separate evidence of underlying tissue susceptibility from evidence of symptoms and diagnosis. No direct prenatal causal evidence is established by this inventory.
