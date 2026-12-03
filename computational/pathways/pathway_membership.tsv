@@ -1,0 +1,979 @@
+pathway_id	human_symbol	human_ensembl_id	symbol_mapping_status	in_ampliseq_panel	orthology_type	mouse_ensembl_id	mouse_symbol	mouse_mapping_basis	in_mouse_gencode_m25_quantified	eligible_human	eligible_mouse
+PW-01	A2M	ENSG00000175899	ok	True	ortholog_one2one	ENSMUSG00000030111	A2m	ensembl_id	True	True	True
+PW-01	ACAN	ENSG00000157766	ok	True	ortholog_one2one	ENSMUSG00000030607	Acan	ensembl_id	True	True	True
+PW-01	ACTA1	ENSG00000143632	ok	True	ortholog_one2one	ENSMUSG00000031972	Acta1	ensembl_id	True	True	True
+PW-01	ACTA2	ENSG00000107796	ok	True	ortholog_one2one	ENSMUSG00000035783	Acta2	ensembl_id	True	True	True
+PW-01	ACTB	ENSG00000075624	ok	True	ortholog_one2one	ENSMUSG00000029580	Actb	ensembl_id	True	True	True
+PW-01	ACTC1	ENSG00000159251	ok	True	ortholog_one2one	ENSMUSG00000068614	Actc1	ensembl_id	True	True	True
+PW-01	ACTG1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	ACTG2	ENSG00000163017	ok	True	ortholog_one2one	ENSMUSG00000059430	Actg2	ensembl_id	True	True	True
+PW-01	ACTN1	ENSG00000072110	ok	True	ortholog_one2one	ENSMUSG00000015143	Actn1	ensembl_id	True	True	True
+PW-01	ADAM10	ENSG00000137845	ok	True	ortholog_one2one	ENSMUSG00000054693	Adam10	ensembl_id	True	True	True
+PW-01	ADAM12	ENSG00000148848	ok	True	ortholog_one2one	ENSMUSG00000054555	Adam12	ensembl_id	True	True	True
+PW-01	ADAM15	ENSG00000143537	ok	True	ortholog_one2one	ENSMUSG00000028041	Adam15	ensembl_id	True	True	True
+PW-01	ADAM17	ENSG00000151694	ok	True	ortholog_one2one	ENSMUSG00000052593	Adam17	ensembl_id	True	True	True
+PW-01	ADAM19	ENSG00000135074	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	ADAM8	ENSG00000151651	ok	True	ortholog_one2one	ENSMUSG00000025473	Adam8	ensembl_id	True	True	True
+PW-01	ADAM9		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	ADAMTS1	ENSG00000154734	ok	True	ortholog_one2one	ENSMUSG00000022893	Adamts1	ensembl_id	True	True	True
+PW-01	ADAMTS14	ENSG00000138316	ok	True	ortholog_one2one	ENSMUSG00000059901	Adamts14	ensembl_id	True	True	True
+PW-01	ADAMTS16	ENSG00000145536	ok	True	ortholog_one2one	ENSMUSG00000049538	Adamts16	ensembl_id	True	True	True
+PW-01	ADAMTS18	ENSG00000140873	ok	True	ortholog_one2one	ENSMUSG00000053399	Adamts18	ensembl_id	True	True	True
+PW-01	ADAMTS2	ENSG00000087116	ok	True	ortholog_one2one	ENSMUSG00000036545	Adamts2	ensembl_id	True	True	True
+PW-01	ADAMTS3	ENSG00000156140	ok	True	ortholog_one2one	ENSMUSG00000043635	Adamts3	ensembl_id	True	True	True
+PW-01	ADAMTS4	ENSG00000158859	ok	True	ortholog_one2one	ENSMUSG00000006403	Adamts4	ensembl_id	True	True	True
+PW-01	ADAMTS5	ENSG00000154736	ok	True	ortholog_one2one	ENSMUSG00000022894	Adamts5	ensembl_id	True	True	True
+PW-01	ADAMTS8	ENSG00000134917	ok	True	ortholog_one2one	ENSMUSG00000031994	Adamts8	ensembl_id	True	True	True
+PW-01	ADAMTS9	ENSG00000163638	ok	True	ortholog_one2one	ENSMUSG00000030022	Adamts9	ensembl_id	True	True	True
+PW-01	AGRN	ENSG00000188157	ok	True	ortholog_one2one	ENSMUSG00000041936	Agrn	ensembl_id	True	True	True
+PW-01	APP	ENSG00000142192	ok	True	ortholog_one2one	ENSMUSG00000022892	App	ensembl_id	True	True	True
+PW-01	ASPN		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	BCAN	ENSG00000132692	ok	True	ortholog_one2one	ENSMUSG00000004892	Bcan	ensembl_id	True	True	True
+PW-01	BGN	ENSG00000182492	ok	True	ortholog_one2one	ENSMUSG00000031375	Bgn	ensembl_id	True	True	True
+PW-01	BMP1	ENSG00000168487	ok	True	ortholog_one2one	ENSMUSG00000022098	Bmp1	ensembl_id	True	True	True
+PW-01	BMP10	ENSG00000163217	ok	True	ortholog_one2one	ENSMUSG00000030046	Bmp10	ensembl_id	True	True	True
+PW-01	BMP2	ENSG00000125845	ok	True	ortholog_one2one	ENSMUSG00000027358	Bmp2	ensembl_id	True	True	True
+PW-01	BMP4	ENSG00000125378	ok	True	ortholog_one2one	ENSMUSG00000021835	Bmp4	ensembl_id	True	True	True
+PW-01	BMP7	ENSG00000101144	ok	True	ortholog_one2one	ENSMUSG00000008999	Bmp7	ensembl_id	True	True	True
+PW-01	BSG	ENSG00000172270	ok	True	ortholog_one2one	ENSMUSG00000023175	Bsg	ensembl_id	True	True	True
+PW-01	CAPN1	ENSG00000014216	ok	True	ortholog_one2one	ENSMUSG00000024942	Capn1	ensembl_id	True	True	True
+PW-01	CAPN10	ENSG00000142330	ok	True	ortholog_one2one	ENSMUSG00000026270	Capn10	ensembl_id	True	True	True
+PW-01	CAPN11	ENSG00000137225	ok	True	ortholog_one2one	ENSMUSG00000058626	Capn11	ensembl_id	True	True	True
+PW-01	CAPN12		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	CAPN13	ENSG00000162949	ok	True	ortholog_one2one	ENSMUSG00000043705	Capn13	ensembl_id	True	True	True
+PW-01	CAPN14	ENSG00000214711	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	CAPN15		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-01	CAPN2	ENSG00000162909	ok	True	ortholog_one2one	ENSMUSG00000026509	Capn2	ensembl_id	True	True	True
+PW-01	CAPN3	ENSG00000092529	ok	True	ortholog_one2one	ENSMUSG00000079110	Capn3	ensembl_id	True	True	True
+PW-01	CAPN5	ENSG00000149260	ok	True	ortholog_one2one	ENSMUSG00000035547	Capn5	ensembl_id	True	True	True
+PW-01	CAPN6	ENSG00000077274	ok	True	ortholog_one2one	ENSMUSG00000067276	Capn6	ensembl_id	True	True	True
+PW-01	CAPN7	ENSG00000131375	ok	True	ortholog_one2one	ENSMUSG00000021893	Capn7	ensembl_id	True	True	True
+PW-01	CAPN8	ENSG00000203697	ok	True	ortholog_one2one	ENSMUSG00000038599	Capn8	ensembl_id	True	True	True
+PW-01	CAPN9	ENSG00000135773	ok	True	ortholog_one2one	ENSMUSG00000031981	Capn9	ensembl_id	True	True	True
+PW-01	CAPNS1	ENSG00000126247	ok	True	ortholog_one2one	ENSMUSG00000001794	Capns1	ensembl_id	True	True	True
+PW-01	CAPNS2	ENSG00000256812	ok	True	ortholog_one2one	ENSMUSG00000078144	Capns2	ensembl_id	True	True	True
+PW-01	CASK	ENSG00000147044	ok	True	ortholog_one2one	ENSMUSG00000031012	Cask	ensembl_id	True	True	True
+PW-01	CASP3	ENSG00000164305	ok	True	ortholog_one2one	ENSMUSG00000031628	Casp3	ensembl_id	True	True	True
+PW-01	CAST		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	CD151	ENSG00000177697	ok	True	ortholog_one2one	ENSMUSG00000025510	Cd151	ensembl_id	True	True	True
+PW-01	CD44	ENSG00000026508	ok	True	ortholog_one2one	ENSMUSG00000005087	Cd44	ensembl_id	True	True	True
+PW-01	CD47	ENSG00000196776	ok	True	ortholog_one2one	ENSMUSG00000055447	Cd47	ensembl_id	True	True	True
+PW-01	CDH1	ENSG00000039068	ok	True	ortholog_one2one	ENSMUSG00000000303	Cdh1	ensembl_id	True	True	True
+PW-01	CEACAM1	ENSG00000079385	ok	True	non-one-to-one: ortholog_many2many				False	True	False
+PW-01	CEACAM6	ENSG00000086548	ok	True	non-one-to-one: ortholog_many2many				False	True	False
+PW-01	CEACAM8	ENSG00000124469	ok	True	non-one-to-one: ortholog_many2many				False	True	False
+PW-01	CMA1	ENSG00000092009	ok	True	ortholog_one2one	ENSMUSG00000022225	Cma1	ensembl_id	True	True	True
+PW-01	COL10A1	ENSG00000123500	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	COL11A1	ENSG00000060718	ok	True	ortholog_one2one	ENSMUSG00000027966	Col11a1	ensembl_id	True	True	True
+PW-01	COL11A2		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	COL12A1	ENSG00000111799	ok	True	ortholog_one2one	ENSMUSG00000032332	Col12a1	ensembl_id	True	True	True
+PW-01	COL13A1	ENSG00000197467	ok	True	ortholog_one2one	ENSMUSG00000058806	Col13a1	ensembl_id	True	True	True
+PW-01	COL14A1	ENSG00000187955	ok	True	ortholog_one2one	ENSMUSG00000022371	Col14a1	ensembl_id	True	True	True
+PW-01	COL15A1	ENSG00000204291	ok	True	ortholog_one2one	ENSMUSG00000028339	Col15a1	ensembl_id	True	True	True
+PW-01	COL16A1	ENSG00000084636	ok	True	ortholog_one2one	ENSMUSG00000040690	Col16a1	ensembl_id	True	True	True
+PW-01	COL17A1	ENSG00000065618	ok	True	ortholog_one2one	ENSMUSG00000025064	Col17a1	ensembl_id	True	True	True
+PW-01	COL18A1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	COL19A1	ENSG00000082293	ok	True	ortholog_one2one	ENSMUSG00000026141	Col19a1	ensembl_id	True	True	True
+PW-01	COL1A1	ENSG00000108821	ok	True	ortholog_one2one	ENSMUSG00000001506	Col1a1	ensembl_id	True	True	True
+PW-01	COL1A2	ENSG00000164692	ok	True	ortholog_one2one	ENSMUSG00000029661	Col1a2	ensembl_id	True	True	True
+PW-01	COL20A1	ENSG00000101203	ok	True	ortholog_one2one	ENSMUSG00000016356	Col20a1	ensembl_id	True	True	True
+PW-01	COL21A1	ENSG00000124749	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	COL22A1	ENSG00000169436	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	COL23A1	ENSG00000050767	ok	True	ortholog_one2one	ENSMUSG00000063564	Col23a1	ensembl_id	True	True	True
+PW-01	COL24A1	ENSG00000171502	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	COL25A1	ENSG00000188517	ok	True	ortholog_one2one	ENSMUSG00000058897	Col25a1	ensembl_id	True	True	True
+PW-01	COL26A1	ENSG00000160963	ok	False	ortholog_one2one	ENSMUSG00000004415	Col26a1	ensembl_id	True	False	True
+PW-01	COL27A1	ENSG00000196739	ok	True	ortholog_one2one	ENSMUSG00000045672	Col27a1	ensembl_id	True	True	True
+PW-01	COL28A1	ENSG00000215018	ok	True	ortholog_one2one	ENSMUSG00000068794	Col28a1	ensembl_id	True	True	True
+PW-01	COL2A1	ENSG00000139219	ok	True	ortholog_one2one	ENSMUSG00000022483	Col2a1	ensembl_id	True	True	True
+PW-01	COL3A1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	COL4A1	ENSG00000187498	ok	True	ortholog_one2one	ENSMUSG00000031502	Col4a1	ensembl_id	True	True	True
+PW-01	COL4A2	ENSG00000134871	ok	True	ortholog_one2one	ENSMUSG00000031503	Col4a2	ensembl_id	True	True	True
+PW-01	COL4A3	ENSG00000169031	ok	True	ortholog_one2one	ENSMUSG00000079465	Col4a3	ensembl_id	True	True	True
+PW-01	COL4A4	ENSG00000081052	ok	True	ortholog_one2one	ENSMUSG00000067158	Col4a4	ensembl_id	True	True	True
+PW-01	COL4A5	ENSG00000188153	ok	True	ortholog_one2one	ENSMUSG00000031274	Col4a5	ensembl_id	True	True	True
+PW-01	COL4A6	ENSG00000197565	ok	True	ortholog_one2one	ENSMUSG00000031273	Col4a6	ensembl_id	True	True	True
+PW-01	COL5A1	ENSG00000130635	ok	True	ortholog_one2one	ENSMUSG00000026837	Col5a1	ensembl_id	True	True	True
+PW-01	COL5A2	ENSG00000204262	ok	True	ortholog_one2one	ENSMUSG00000026042	Col5a2	ensembl_id	True	True	True
+PW-01	COL5A3	ENSG00000080573	ok	True	ortholog_one2one	ENSMUSG00000004098	Col5a3	ensembl_id	True	True	True
+PW-01	COL6A1	ENSG00000142156	ok	True	ortholog_one2one	ENSMUSG00000001119	Col6a1	ensembl_id	True	True	True
+PW-01	COL6A2	ENSG00000142173	ok	True	ortholog_one2one	ENSMUSG00000020241	Col6a2	ensembl_id	True	True	True
+PW-01	COL6A3	ENSG00000163359	ok	True	ortholog_one2one	ENSMUSG00000048126	Col6a3	ensembl_id	True	True	True
+PW-01	COL6A5	ENSG00000172752	ok	True	ortholog_one2one	ENSMUSG00000091345	Col6a5	ensembl_id	True	True	True
+PW-01	COL6A6	ENSG00000206384	ok	True	ortholog_one2one	ENSMUSG00000043719	Col6a6	ensembl_id	True	True	True
+PW-01	COL7A1	ENSG00000114270	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	COL8A1	ENSG00000144810	ok	True	ortholog_one2one	ENSMUSG00000068196	Col8a1	ensembl_id	True	True	True
+PW-01	COL8A2	ENSG00000171812	ok	True	ortholog_one2one	ENSMUSG00000056174	Col8a2	ensembl_id	True	True	True
+PW-01	COL9A1	ENSG00000112280	ok	True	ortholog_one2one	ENSMUSG00000026147	Col9a1	ensembl_id	True	True	True
+PW-01	COL9A2	ENSG00000049089	ok	True	ortholog_one2one	ENSMUSG00000028626	Col9a2	ensembl_id	True	True	True
+PW-01	COL9A3	ENSG00000092758	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	COLGALT1	ENSG00000130309	ok	False	ortholog_one2one	ENSMUSG00000034807	Colgalt1	ensembl_id	True	False	True
+PW-01	COLGALT2	ENSG00000198756	ok	False	ortholog_one2one	ENSMUSG00000032649	Colgalt2	ensembl_id	True	False	True
+PW-01	COMP	ENSG00000105664	ok	True	ortholog_one2one	ENSMUSG00000031849	Comp	ensembl_id	True	True	True
+PW-01	CRTAP	ENSG00000170275	ok	True	ortholog_one2one	ENSMUSG00000032431	Crtap	ensembl_id	True	True	True
+PW-01	CTRB1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	CTRB2		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	CTSB		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	CTSD	ENSG00000117984	ok	True	ortholog_one2one	ENSMUSG00000007891	Ctsd	ensembl_id	True	True	True
+PW-01	CTSG	ENSG00000100448	ok	True	ortholog_one2one	ENSMUSG00000040314	Ctsg	ensembl_id	True	True	True
+PW-01	CTSK	ENSG00000143387	ok	True	ortholog_one2one	ENSMUSG00000028111	Ctsk	ensembl_id	True	True	True
+PW-01	CTSL	ENSG00000135047	ok	False	no mouse ortholog in Compara				False	False	False
+PW-01	CTSS	ENSG00000163131	ok	True	ortholog_one2one	ENSMUSG00000038642	Ctss	ensembl_id	True	True	True
+PW-01	CTSV	ENSG00000136943	ok	False	no mouse ortholog in Compara				False	False	False
+PW-01	DAG1	ENSG00000173402	ok	True	ortholog_one2one	ENSMUSG00000039952	Dag1	ensembl_id	True	True	True
+PW-01	DCN	ENSG00000011465	ok	True	ortholog_one2one	ENSMUSG00000019929	Dcn	ensembl_id	True	True	True
+PW-01	DDR1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	DDR2	ENSG00000162733	ok	True	ortholog_one2one	ENSMUSG00000026674	Ddr2	ensembl_id	True	True	True
+PW-01	DMD	ENSG00000198947	ok	True	ortholog_one2one	ENSMUSG00000045103	Dmd	ensembl_id	True	True	True
+PW-01	DMP1	ENSG00000152592	ok	True	ortholog_one2one	ENSMUSG00000029307	Dmp1	ensembl_id	True	True	True
+PW-01	DRP2	ENSG00000102385	ok	True	ortholog_one2one	ENSMUSG00000000223	Drp2	ensembl_id	True	True	True
+PW-01	DSPP	ENSG00000152591	ok	True	ortholog_one2one	ENSMUSG00000053268	Dspp	ensembl_id	True	True	True
+PW-01	DST	ENSG00000151914	ok	True	ortholog_one2one	ENSMUSG00000026131	Dst	ensembl_id	True	True	True
+PW-01	DTNA	ENSG00000134769	ok	True	ortholog_one2one	ENSMUSG00000024302	Dtna	ensembl_id	True	True	True
+PW-01	DTNB	ENSG00000138101	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	EFEMP1	ENSG00000115380	ok	True	ortholog_one2one	ENSMUSG00000020467	Efemp1	ensembl_id	True	True	True
+PW-01	EFEMP2	ENSG00000172638	ok	True	ortholog_one2one	ENSMUSG00000024909	Efemp2	ensembl_id	True	True	True
+PW-01	ELANE		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	ELN	ENSG00000049540	ok	True	ortholog_one2one	ENSMUSG00000029675	Eln	ensembl_id	True	True	True
+PW-01	EMILIN1	ENSG00000138080	ok	True	ortholog_one2one	ENSMUSG00000029163	Emilin1	ensembl_id	True	True	True
+PW-01	EMILIN2	ENSG00000132205	ok	True	ortholog_one2one	ENSMUSG00000024053	Emilin2	ensembl_id	True	True	True
+PW-01	EMILIN3	ENSG00000183798	ok	True	ortholog_one2one	ENSMUSG00000050700	Emilin3	ensembl_id	True	True	True
+PW-01	F11R	ENSG00000158769	ok	True	ortholog_one2one	ENSMUSG00000038235	F11r	ensembl_id	True	True	True
+PW-01	FBLN1	ENSG00000077942	ok	True	ortholog_one2one	ENSMUSG00000006369	Fbln1	ensembl_id	True	True	True
+PW-01	FBLN2	ENSG00000163520	ok	True	ortholog_one2one	ENSMUSG00000064080	Fbln2	ensembl_id	True	True	True
+PW-01	FBLN5	ENSG00000140092	ok	True	ortholog_one2one	ENSMUSG00000021186	Fbln5	ensembl_id	True	True	True
+PW-01	FBN1	ENSG00000166147	ok	True	ortholog_one2one	ENSMUSG00000027204	Fbn1	ensembl_id	True	True	True
+PW-01	FBN2	ENSG00000138829	ok	True	ortholog_one2one	ENSMUSG00000024598	Fbn2	ensembl_id	True	True	True
+PW-01	FBN3	ENSG00000142449	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	FGA	ENSG00000171560	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	FGB	ENSG00000171564	ok	True	ortholog_one2one	ENSMUSG00000033831	Fgb	ensembl_id	True	True	True
+PW-01	FGF2	ENSG00000138685	ok	True	ortholog_one2one	ENSMUSG00000037225	Fgf2	ensembl_id	True	True	True
+PW-01	FGG	ENSG00000171557	ok	True	ortholog_one2one	ENSMUSG00000033860	Fgg	ensembl_id	True	True	True
+PW-01	FMOD	ENSG00000122176	ok	True	ortholog_one2one	ENSMUSG00000041559	Fmod	ensembl_id	True	True	True
+PW-01	FN1	ENSG00000115414	ok	True	ortholog_one2one	ENSMUSG00000026193	Fn1	ensembl_id	True	True	True
+PW-01	FURIN	ENSG00000140564	ok	True	ortholog_one2one	ENSMUSG00000030530	Furin	ensembl_id	True	True	True
+PW-01	GDF5	ENSG00000125965	ok	True	ortholog_one2one	ENSMUSG00000038259	Gdf5	ensembl_id	True	True	True
+PW-01	HAPLN1	ENSG00000145681	ok	True	ortholog_one2one	ENSMUSG00000021613	Hapln1	ensembl_id	True	True	True
+PW-01	HSPG2	ENSG00000142798	ok	True	ortholog_one2one	ENSMUSG00000028763	Hspg2	ensembl_id	True	True	True
+PW-01	HTRA1	ENSG00000166033	ok	True	ortholog_one2one	ENSMUSG00000006205	Htra1	ensembl_id	True	True	True
+PW-01	IBSP	ENSG00000029559	ok	True	ortholog_one2one	ENSMUSG00000029306	Ibsp	ensembl_id	True	True	True
+PW-01	ICAM1	ENSG00000090339	ok	True	ortholog_one2one	ENSMUSG00000037405	Icam1	ensembl_id	True	True	True
+PW-01	ICAM2	ENSG00000108622	ok	True	ortholog_one2one	ENSMUSG00000001029	Icam2	ensembl_id	True	True	True
+PW-01	ICAM3	ENSG00000076662	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	ICAM4	ENSG00000105371	ok	True	ortholog_one2one	ENSMUSG00000001014	Icam4	ensembl_id	True	True	True
+PW-01	ICAM5	ENSG00000105376	ok	True	ortholog_one2one	ENSMUSG00000032174	Icam5	ensembl_id	True	True	True
+PW-01	ITGA1	ENSG00000213949	ok	True	ortholog_one2one	ENSMUSG00000042284	Itga1	ensembl_id	True	True	True
+PW-01	ITGA10	ENSG00000143127	ok	True	ortholog_one2one	ENSMUSG00000090210	Itga10	ensembl_id	True	True	True
+PW-01	ITGA11	ENSG00000137809	ok	True	ortholog_one2one	ENSMUSG00000032243	Itga11	ensembl_id	True	True	True
+PW-01	ITGA2	ENSG00000164171	ok	True	ortholog_one2one	ENSMUSG00000015533	Itga2	ensembl_id	True	True	True
+PW-01	ITGA2B	ENSG00000005961	ok	True	ortholog_one2one	ENSMUSG00000034664	Itga2b	ensembl_id	True	True	True
+PW-01	ITGA3	ENSG00000005884	ok	True	ortholog_one2one	ENSMUSG00000001507	Itga3	ensembl_id	True	True	True
+PW-01	ITGA4	ENSG00000115232	ok	True	ortholog_one2one	ENSMUSG00000027009	Itga4	ensembl_id	True	True	True
+PW-01	ITGA5	ENSG00000161638	ok	True	ortholog_one2one	ENSMUSG00000000555	Itga5	ensembl_id	True	True	True
+PW-01	ITGA6	ENSG00000091409	ok	True	ortholog_one2one	ENSMUSG00000027111	Itga6	ensembl_id	True	True	True
+PW-01	ITGA7	ENSG00000135424	ok	True	ortholog_one2one	ENSMUSG00000025348	Itga7	ensembl_id	True	True	True
+PW-01	ITGA8	ENSG00000077943	ok	True	ortholog_one2one	ENSMUSG00000026768	Itga8	ensembl_id	True	True	True
+PW-01	ITGA9		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	ITGAD	ENSG00000156886	ok	True	ortholog_one2one	ENSMUSG00000070369	Itgad	ensembl_id	True	True	True
+PW-01	ITGAE	ENSG00000083457	ok	True	ortholog_one2one	ENSMUSG00000005947	Itgae	ensembl_id	True	True	True
+PW-01	ITGAL	ENSG00000005844	ok	True	ortholog_one2one	ENSMUSG00000030830	Itgal	ensembl_id	True	True	True
+PW-01	ITGAM	ENSG00000169896	ok	True	ortholog_one2one	ENSMUSG00000030786	Itgam	ensembl_id	True	True	True
+PW-01	ITGAV	ENSG00000138448	ok	True	ortholog_one2one	ENSMUSG00000027087	Itgav	ensembl_id	True	True	True
+PW-01	ITGAX	ENSG00000140678	ok	True	ortholog_one2one	ENSMUSG00000030789	Itgax	ensembl_id	True	True	True
+PW-01	ITGB1	ENSG00000150093	ok	True	ortholog_one2one	ENSMUSG00000025809	Itgb1	ensembl_id	True	True	True
+PW-01	ITGB2	ENSG00000160255	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-01	ITGB3	ENSG00000259207	ok	True	ortholog_one2one	ENSMUSG00000020689	Itgb3	ensembl_id	True	True	True
+PW-01	ITGB4	ENSG00000132470	ok	True	ortholog_one2one	ENSMUSG00000020758	Itgb4	ensembl_id	True	True	True
+PW-01	ITGB5	ENSG00000082781	ok	True	ortholog_one2one	ENSMUSG00000022817	Itgb5	ensembl_id	True	True	True
+PW-01	ITGB6	ENSG00000115221	ok	True	ortholog_one2one	ENSMUSG00000026971	Itgb6	ensembl_id	True	True	True
+PW-01	ITGB7	ENSG00000139626	ok	True	ortholog_one2one	ENSMUSG00000001281	Itgb7	ensembl_id	True	True	True
+PW-01	ITGB8	ENSG00000105855	ok	True	ortholog_one2one	ENSMUSG00000025321	Itgb8	ensembl_id	True	True	True
+PW-01	JAM2	ENSG00000154721	ok	True	ortholog_one2one	ENSMUSG00000053062	Jam2	ensembl_id	True	True	True
+PW-01	JAM3	ENSG00000166086	ok	True	ortholog_one2one	ENSMUSG00000031990	Jam3	ensembl_id	True	True	True
+PW-01	KDR	ENSG00000128052	ok	True	ortholog_one2one	ENSMUSG00000062960	Kdr	ensembl_id	True	True	True
+PW-01	KLK2	ENSG00000167751	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	KLK7	ENSG00000169035	ok	True	ortholog_one2one	ENSMUSG00000030713	Klk7	ensembl_id	True	True	True
+PW-01	KLKB1	ENSG00000164344	ok	True	ortholog_one2one	ENSMUSG00000109764	Klkb1	ensembl_id	True	True	True
+PW-01	LAMA1	ENSG00000101680	ok	True	ortholog_one2one	ENSMUSG00000032796	Lama1	ensembl_id	True	True	True
+PW-01	LAMA2	ENSG00000196569	ok	True	ortholog_one2one	ENSMUSG00000019899	Lama2	ensembl_id	True	True	True
+PW-01	LAMA3	ENSG00000053747	ok	True	ortholog_one2one	ENSMUSG00000024421	Lama3	ensembl_id	True	True	True
+PW-01	LAMA4	ENSG00000112769	ok	True	ortholog_one2one	ENSMUSG00000019846	Lama4	ensembl_id	True	True	True
+PW-01	LAMA5	ENSG00000130702	ok	True	ortholog_one2one	ENSMUSG00000015647	Lama5	ensembl_id	True	True	True
+PW-01	LAMB1	ENSG00000091136	ok	True	ortholog_one2one	ENSMUSG00000002900	Lamb1	ensembl_id	True	True	True
+PW-01	LAMB2	ENSG00000172037	ok	True	ortholog_one2one	ENSMUSG00000052911	Lamb2	ensembl_id	True	True	True
+PW-01	LAMB3	ENSG00000196878	ok	True	ortholog_one2one	ENSMUSG00000026639	Lamb3	ensembl_id	True	True	True
+PW-01	LAMC1	ENSG00000135862	ok	True	ortholog_one2one	ENSMUSG00000026478	Lamc1	ensembl_id	True	True	True
+PW-01	LAMC2	ENSG00000058085	ok	True	ortholog_one2one	ENSMUSG00000026479	Lamc2	ensembl_id	True	True	True
+PW-01	LAMC3	ENSG00000050555	ok	True	ortholog_one2one	ENSMUSG00000026840	Lamc3	ensembl_id	True	True	True
+PW-01	LOX	ENSG00000113083	ok	True	ortholog_one2one	ENSMUSG00000024529	Lox	ensembl_id	True	True	True
+PW-01	LOXL1	ENSG00000129038	ok	True	ortholog_one2one	ENSMUSG00000032334	Loxl1	ensembl_id	True	True	True
+PW-01	LOXL2	ENSG00000134013	ok	True	ortholog_one2one	ENSMUSG00000034205	Loxl2	ensembl_id	True	True	True
+PW-01	LOXL3	ENSG00000115318	ok	True	ortholog_one2one	ENSMUSG00000000693	Loxl3	ensembl_id	True	True	True
+PW-01	LOXL4	ENSG00000138131	ok	True	ortholog_one2one	ENSMUSG00000025185	Loxl4	ensembl_id	True	True	True
+PW-01	LRP4	ENSG00000134569	ok	True	ortholog_one2one	ENSMUSG00000027253	Lrp4	ensembl_id	True	True	True
+PW-01	LTBP1	ENSG00000049323	ok	True	ortholog_one2one	ENSMUSG00000001870	Ltbp1	ensembl_id	True	True	True
+PW-01	LTBP2	ENSG00000119681	ok	True	ortholog_one2one	ENSMUSG00000002020	Ltbp2	ensembl_id	True	True	True
+PW-01	LTBP3	ENSG00000168056	ok	True	ortholog_one2one	ENSMUSG00000024940	Ltbp3	ensembl_id	True	True	True
+PW-01	LTBP4	ENSG00000090006	ok	True	ortholog_one2one	ENSMUSG00000040488	Ltbp4	ensembl_id	True	True	True
+PW-01	LUM	ENSG00000139329	ok	True	ortholog_one2one	ENSMUSG00000036446	Lum	ensembl_id	True	True	True
+PW-01	MADCAM1	ENSG00000099866	ok	True	ortholog_one2one	ENSMUSG00000020310	Madcam1	ensembl_id	True	True	True
+PW-01	MATN1	ENSG00000162510	ok	True	ortholog_one2one	ENSMUSG00000040533	Matn1	ensembl_id	True	True	True
+PW-01	MATN3	ENSG00000132031	ok	True	ortholog_one2one	ENSMUSG00000020583	Matn3	ensembl_id	True	True	True
+PW-01	MATN4	ENSG00000124159	ok	True	ortholog_one2one	ENSMUSG00000016995	Matn4	ensembl_id	True	True	True
+PW-01	MFAP2	ENSG00000117122	ok	True	ortholog_one2one	ENSMUSG00000060572	Mfap2	ensembl_id	True	True	True
+PW-01	MFAP3	ENSG00000037749	ok	True	ortholog_one2one	ENSMUSG00000020522	Mfap3	ensembl_id	True	True	True
+PW-01	MFAP4	ENSG00000166482	ok	True	ortholog_one2one	ENSMUSG00000042436	Mfap4	ensembl_id	True	True	True
+PW-01	MFAP5	ENSG00000197614	ok	True	ortholog_one2one	ENSMUSG00000030116	Mfap5	ensembl_id	True	True	True
+PW-01	MMP1	ENSG00000196611	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-01	MMP10	ENSG00000166670	ok	True	no mouse ortholog in Compara				False	True	False
+PW-01	MMP11		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	MMP12	ENSG00000262406	ok	True	ortholog_one2one	ENSMUSG00000049723	Mmp12	ensembl_id	True	True	True
+PW-01	MMP13	ENSG00000137745	ok	True	ortholog_one2one	ENSMUSG00000050578	Mmp13	ensembl_id	True	True	True
+PW-01	MMP14	ENSG00000157227	ok	True	ortholog_one2one	ENSMUSG00000000957	Mmp14	ensembl_id	True	True	True
+PW-01	MMP15	ENSG00000102996	ok	True	ortholog_one2one	ENSMUSG00000031790	Mmp15	ensembl_id	True	True	True
+PW-01	MMP16	ENSG00000156103	ok	True	ortholog_one2one	ENSMUSG00000028226	Mmp16	ensembl_id	True	True	True
+PW-01	MMP17	ENSG00000198598	ok	True	ortholog_one2one	ENSMUSG00000029436	Mmp17	ensembl_id	True	True	True
+PW-01	MMP19	ENSG00000123342	ok	True	ortholog_one2one	ENSMUSG00000025355	Mmp19	ensembl_id	True	True	True
+PW-01	MMP2	ENSG00000087245	ok	True	ortholog_one2one	ENSMUSG00000031740	Mmp2	ensembl_id	True	True	True
+PW-01	MMP20	ENSG00000137674	ok	True	ortholog_one2one	ENSMUSG00000018620	Mmp20	ensembl_id	True	True	True
+PW-01	MMP24	ENSG00000125966	ok	True	ortholog_one2one	ENSMUSG00000027612	Mmp24	ensembl_id	True	True	True
+PW-01	MMP25	ENSG00000008516	ok	True	ortholog_one2one	ENSMUSG00000023903	Mmp25	ensembl_id	True	True	True
+PW-01	MMP3	ENSG00000149968	ok	True	ortholog_one2one	ENSMUSG00000043613	Mmp3	ensembl_id	True	True	True
+PW-01	MMP7	ENSG00000137673	ok	True	ortholog_one2one	ENSMUSG00000018623	Mmp7	ensembl_id	True	True	True
+PW-01	MMP8	ENSG00000118113	ok	True	ortholog_one2one	ENSMUSG00000005800	Mmp8	ensembl_id	True	True	True
+PW-01	MMP9	ENSG00000100985	ok	True	ortholog_one2one	ENSMUSG00000017737	Mmp9	ensembl_id	True	True	True
+PW-01	MUSK	ENSG00000030304	ok	True	ortholog_one2one	ENSMUSG00000057280	Musk	ensembl_id	True	True	True
+PW-01	NCAM1	ENSG00000149294	ok	True	ortholog_one2one	ENSMUSG00000039542	Ncam1	ensembl_id	True	True	True
+PW-01	NCAN	ENSG00000130287	ok	True	ortholog_one2one	ENSMUSG00000002341	Ncan	ensembl_id	True	True	True
+PW-01	NCSTN	ENSG00000162736	ok	True	ortholog_one2one	ENSMUSG00000003458	Ncstn	ensembl_id	True	True	True
+PW-01	NID1	ENSG00000116962	ok	True	ortholog_one2one	ENSMUSG00000005397	Nid1	ensembl_id	True	True	True
+PW-01	NID2	ENSG00000087303	ok	True	ortholog_one2one	ENSMUSG00000021806	Nid2	ensembl_id	True	True	True
+PW-01	NRXN1	ENSG00000179915	ok	True	ortholog_one2one	ENSMUSG00000024109	Nrxn1	ensembl_id	True	True	True
+PW-01	NTN4	ENSG00000074527	ok	True	ortholog_one2one	ENSMUSG00000020019	Ntn4	ensembl_id	True	True	True
+PW-01	OPTC	ENSG00000188770	ok	True	ortholog_one2one	ENSMUSG00000010311	Optc	ensembl_id	True	True	True
+PW-01	P3H1	ENSG00000117385	ok	False	ortholog_one2one	ENSMUSG00000028641	P3h1	ensembl_id	True	False	True
+PW-01	P3H2	ENSG00000090530	ok	False	ortholog_one2one	ENSMUSG00000038168	P3h2	ensembl_id	True	False	True
+PW-01	P3H3	ENSG00000110811	ok	False	ortholog_one2one	ENSMUSG00000023191	P3h3	ensembl_id	True	False	True
+PW-01	P4HA1	ENSG00000122884	ok	True	ortholog_one2one	ENSMUSG00000019916	P4ha1	ensembl_id	True	True	True
+PW-01	P4HA2	ENSG00000072682	ok	True	ortholog_one2one	ENSMUSG00000018906	P4ha2	ensembl_id	True	True	True
+PW-01	P4HA3	ENSG00000149380	ok	True	ortholog_one2one	ENSMUSG00000051048	P4ha3	ensembl_id	True	True	True
+PW-01	P4HB	ENSG00000185624	ok	True	ortholog_one2one	ENSMUSG00000025130	P4hb	ensembl_id	True	True	True
+PW-01	PCOLCE	ENSG00000106333	ok	True	ortholog_one2one	ENSMUSG00000029718	Pcolce	ensembl_id	True	True	True
+PW-01	PCOLCE2	ENSG00000163710	ok	True	ortholog_one2one	ENSMUSG00000015354	Pcolce2	ensembl_id	True	True	True
+PW-01	PDGFA	ENSG00000197461	ok	True	ortholog_one2one	ENSMUSG00000025856	Pdgfa	ensembl_id	True	True	True
+PW-01	PDGFB	ENSG00000100311	ok	True	ortholog_one2one	ENSMUSG00000000489	Pdgfb	ensembl_id	True	True	True
+PW-01	PECAM1	ENSG00000261371	ok	True	ortholog_one2one	ENSMUSG00000020717	Pecam1	ensembl_id	True	True	True
+PW-01	PHYKPL	ENSG00000175309	ok	False	ortholog_one2one	ENSMUSG00000020359	Phykpl	ensembl_id	True	False	True
+PW-01	PLEC	ENSG00000178209	ok	True	ortholog_one2one	ENSMUSG00000022565	Plec	ensembl_id	True	True	True
+PW-01	PLG	ENSG00000122194	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-01	PLOD1	ENSG00000083444	ok	True	ortholog_one2one	ENSMUSG00000019055	Plod1	ensembl_id	True	True	True
+PW-01	PLOD2	ENSG00000152952	ok	True	ortholog_one2one	ENSMUSG00000032374	Plod2	ensembl_id	True	True	True
+PW-01	PLOD3	ENSG00000106397	ok	True	ortholog_one2one	ENSMUSG00000004846	Plod3	ensembl_id	True	True	True
+PW-01	PPIB	ENSG00000166794	ok	True	ortholog_one2one	ENSMUSG00000032383	Ppib	ensembl_id	True	True	True
+PW-01	PRKCA	ENSG00000154229	ok	True	ortholog_one2one	ENSMUSG00000050965	Prkca	ensembl_id	True	True	True
+PW-01	PRSS1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	PRSS2		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-01	PSEN1	ENSG00000080815	ok	True	ortholog_one2one	ENSMUSG00000019969	Psen1	ensembl_id	True	True	True
+PW-01	PTPRS	ENSG00000105426	ok	True	ortholog_one2one	ENSMUSG00000013236	Ptprs	ensembl_id	True	True	True
+PW-01	PXDN	ENSG00000130508	ok	True	ortholog_one2one	ENSMUSG00000020674	Pxdn	ensembl_id	True	True	True
+PW-01	SCUBE1	ENSG00000159307	ok	True	ortholog_one2one	ENSMUSG00000016763	Scube1	ensembl_id	True	True	True
+PW-01	SCUBE3	ENSG00000146197	ok	True	ortholog_one2one	ENSMUSG00000038677	Scube3	ensembl_id	True	True	True
+PW-01	SDC1	ENSG00000115884	ok	True	ortholog_one2one	ENSMUSG00000020592	Sdc1	ensembl_id	True	True	True
+PW-01	SDC2	ENSG00000169439	ok	True	ortholog_one2one	ENSMUSG00000022261	Sdc2	ensembl_id	True	True	True
+PW-01	SDC3	ENSG00000162512	ok	True	ortholog_one2one	ENSMUSG00000025743	Sdc3	ensembl_id	True	True	True
+PW-01	SDC4	ENSG00000124145	ok	True	ortholog_one2one	ENSMUSG00000017009	Sdc4	ensembl_id	True	True	True
+PW-01	SERPINE1	ENSG00000106366	ok	True	ortholog_one2one	ENSMUSG00000037411	Serpine1	ensembl_id	True	True	True
+PW-01	SERPINH1	ENSG00000149257	ok	True	ortholog_one2one	ENSMUSG00000070436	Serpinh1	ensembl_id	True	True	True
+PW-01	SGCA	ENSG00000108823	ok	True	ortholog_one2one	ENSMUSG00000001508	Sgca	ensembl_id	True	True	True
+PW-01	SGCB	ENSG00000163069	ok	True	ortholog_one2one	ENSMUSG00000029156	Sgcb	ensembl_id	True	True	True
+PW-01	SGCD	ENSG00000170624	ok	True	ortholog_one2one	ENSMUSG00000020354	Sgcd	ensembl_id	True	True	True
+PW-01	SGCE	ENSG00000127990	ok	True	ortholog_one2one	ENSMUSG00000004631	Sgce	ensembl_id	True	True	True
+PW-01	SGCG	ENSG00000102683	ok	True	ortholog_one2one	ENSMUSG00000035296	Sgcg	ensembl_id	True	True	True
+PW-01	SGCZ	ENSG00000185053	ok	True	ortholog_one2one	ENSMUSG00000039539	Sgcz	ensembl_id	True	True	True
+PW-01	SH3PXD2A	ENSG00000107957	ok	True	ortholog_one2one	ENSMUSG00000053617	Sh3pxd2a	ensembl_id	True	True	True
+PW-01	SNTA1	ENSG00000101400	ok	True	ortholog_one2one	ENSMUSG00000027488	Snta1	ensembl_id	True	True	True
+PW-01	SNTB1	ENSG00000172164	ok	True	ortholog_one2one	ENSMUSG00000060429	Sntb1	ensembl_id	True	True	True
+PW-01	SNTB2		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	SNTG2		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	SPARC	ENSG00000113140	ok	True	ortholog_one2one	ENSMUSG00000018593	Sparc	ensembl_id	True	True	True
+PW-01	SPOCK3	ENSG00000196104	ok	True	ortholog_one2one	ENSMUSG00000054162	Spock3	ensembl_id	True	True	True
+PW-01	SPP1	ENSG00000118785	ok	True	ortholog_one2one	ENSMUSG00000029304	Spp1	ensembl_id	True	True	True
+PW-01	SSPN	ENSG00000123096	ok	True	ortholog_one2one	ENSMUSG00000030255	Sspn	ensembl_id	True	True	True
+PW-01	TGFB1	ENSG00000105329	ok	True	ortholog_one2one	ENSMUSG00000002603	Tgfb1	ensembl_id	True	True	True
+PW-01	TGFB2	ENSG00000092969	ok	True	ortholog_one2one	ENSMUSG00000039239	Tgfb2	ensembl_id	True	True	True
+PW-01	TGFB3	ENSG00000119699	ok	True	ortholog_one2one	ENSMUSG00000021253	Tgfb3	ensembl_id	True	True	True
+PW-01	THBS1	ENSG00000137801	ok	True	ortholog_one2one	ENSMUSG00000040152	Thbs1	ensembl_id	True	True	True
+PW-01	TIMP1	ENSG00000102265	ok	True	ortholog_one2one	ENSMUSG00000001131	Timp1	ensembl_id	True	True	True
+PW-01	TIMP2	ENSG00000035862	ok	True	ortholog_one2one	ENSMUSG00000017466	Timp2	ensembl_id	True	True	True
+PW-01	TLL1	ENSG00000038295	ok	True	ortholog_one2one	ENSMUSG00000053626	Tll1	ensembl_id	True	True	True
+PW-01	TLL2	ENSG00000095587	ok	True	ortholog_one2one	ENSMUSG00000025013	Tll2	ensembl_id	True	True	True
+PW-01	TMPRSS6	ENSG00000187045	ok	True	ortholog_one2one	ENSMUSG00000016942	Tmprss6	ensembl_id	True	True	True
+PW-01	TNC	ENSG00000041982	ok	True	ortholog_one2one	ENSMUSG00000028364	Tnc	ensembl_id	True	True	True
+PW-01	TNN	ENSG00000120332	ok	True	ortholog_one2one	ENSMUSG00000026725	Tnn	ensembl_id	True	True	True
+PW-01	TNR	ENSG00000116147	ok	True	ortholog_one2one	ENSMUSG00000015829	Tnr	ensembl_id	True	True	True
+PW-01	TNXB		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	TPSAB1	ENSG00000172236	ok	False	non-one-to-one: ortholog_many2many				False	False	False
+PW-01	TRAPPC4		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-01	TTR	ENSG00000118271	ok	True	ortholog_one2one	ENSMUSG00000061808	Ttr	ensembl_id	True	True	True
+PW-01	UTRN	ENSG00000152818	ok	True	ortholog_one2one	ENSMUSG00000019820	Utrn	ensembl_id	True	True	True
+PW-01	VCAM1	ENSG00000162692	ok	True	ortholog_one2one	ENSMUSG00000027962	Vcam1	ensembl_id	True	True	True
+PW-01	VCAN	ENSG00000038427	ok	True	ortholog_one2one	ENSMUSG00000021614	Vcan	ensembl_id	True	True	True
+PW-01	VTN	ENSG00000109072	ok	True	ortholog_one2one	ENSMUSG00000017344	Vtn	ensembl_id	True	True	True
+PW-01	VWF	ENSG00000110799	ok	True	ortholog_one2one	ENSMUSG00000001930	Vwf	ensembl_id	True	True	True
+PW-02	ADAMTS14	ENSG00000138316	ok	True	ortholog_one2one	ENSMUSG00000059901	Adamts14	ensembl_id	True	True	True
+PW-02	ADAMTS2	ENSG00000087116	ok	True	ortholog_one2one	ENSMUSG00000036545	Adamts2	ensembl_id	True	True	True
+PW-02	ADAMTS3	ENSG00000156140	ok	True	ortholog_one2one	ENSMUSG00000043635	Adamts3	ensembl_id	True	True	True
+PW-02	BMP1	ENSG00000168487	ok	True	ortholog_one2one	ENSMUSG00000022098	Bmp1	ensembl_id	True	True	True
+PW-02	CD151	ENSG00000177697	ok	True	ortholog_one2one	ENSMUSG00000025510	Cd151	ensembl_id	True	True	True
+PW-02	COL10A1	ENSG00000123500	ok	True	no mouse ortholog in Compara				False	True	False
+PW-02	COL11A1	ENSG00000060718	ok	True	ortholog_one2one	ENSMUSG00000027966	Col11a1	ensembl_id	True	True	True
+PW-02	COL11A2		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-02	COL12A1	ENSG00000111799	ok	True	ortholog_one2one	ENSMUSG00000032332	Col12a1	ensembl_id	True	True	True
+PW-02	COL13A1	ENSG00000197467	ok	True	ortholog_one2one	ENSMUSG00000058806	Col13a1	ensembl_id	True	True	True
+PW-02	COL14A1	ENSG00000187955	ok	True	ortholog_one2one	ENSMUSG00000022371	Col14a1	ensembl_id	True	True	True
+PW-02	COL15A1	ENSG00000204291	ok	True	ortholog_one2one	ENSMUSG00000028339	Col15a1	ensembl_id	True	True	True
+PW-02	COL16A1	ENSG00000084636	ok	True	ortholog_one2one	ENSMUSG00000040690	Col16a1	ensembl_id	True	True	True
+PW-02	COL17A1	ENSG00000065618	ok	True	ortholog_one2one	ENSMUSG00000025064	Col17a1	ensembl_id	True	True	True
+PW-02	COL18A1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-02	COL19A1	ENSG00000082293	ok	True	ortholog_one2one	ENSMUSG00000026141	Col19a1	ensembl_id	True	True	True
+PW-02	COL1A1	ENSG00000108821	ok	True	ortholog_one2one	ENSMUSG00000001506	Col1a1	ensembl_id	True	True	True
+PW-02	COL1A2	ENSG00000164692	ok	True	ortholog_one2one	ENSMUSG00000029661	Col1a2	ensembl_id	True	True	True
+PW-02	COL20A1	ENSG00000101203	ok	True	ortholog_one2one	ENSMUSG00000016356	Col20a1	ensembl_id	True	True	True
+PW-02	COL21A1	ENSG00000124749	ok	True	no mouse ortholog in Compara				False	True	False
+PW-02	COL22A1	ENSG00000169436	ok	True	no mouse ortholog in Compara				False	True	False
+PW-02	COL23A1	ENSG00000050767	ok	True	ortholog_one2one	ENSMUSG00000063564	Col23a1	ensembl_id	True	True	True
+PW-02	COL24A1	ENSG00000171502	ok	True	no mouse ortholog in Compara				False	True	False
+PW-02	COL25A1	ENSG00000188517	ok	True	ortholog_one2one	ENSMUSG00000058897	Col25a1	ensembl_id	True	True	True
+PW-02	COL26A1	ENSG00000160963	ok	False	ortholog_one2one	ENSMUSG00000004415	Col26a1	ensembl_id	True	False	True
+PW-02	COL27A1	ENSG00000196739	ok	True	ortholog_one2one	ENSMUSG00000045672	Col27a1	ensembl_id	True	True	True
+PW-02	COL28A1	ENSG00000215018	ok	True	ortholog_one2one	ENSMUSG00000068794	Col28a1	ensembl_id	True	True	True
+PW-02	COL2A1	ENSG00000139219	ok	True	ortholog_one2one	ENSMUSG00000022483	Col2a1	ensembl_id	True	True	True
+PW-02	COL3A1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-02	COL4A1	ENSG00000187498	ok	True	ortholog_one2one	ENSMUSG00000031502	Col4a1	ensembl_id	True	True	True
+PW-02	COL4A2	ENSG00000134871	ok	True	ortholog_one2one	ENSMUSG00000031503	Col4a2	ensembl_id	True	True	True
+PW-02	COL4A3	ENSG00000169031	ok	True	ortholog_one2one	ENSMUSG00000079465	Col4a3	ensembl_id	True	True	True
+PW-02	COL4A4	ENSG00000081052	ok	True	ortholog_one2one	ENSMUSG00000067158	Col4a4	ensembl_id	True	True	True
+PW-02	COL4A5	ENSG00000188153	ok	True	ortholog_one2one	ENSMUSG00000031274	Col4a5	ensembl_id	True	True	True
+PW-02	COL4A6	ENSG00000197565	ok	True	ortholog_one2one	ENSMUSG00000031273	Col4a6	ensembl_id	True	True	True
+PW-02	COL5A1	ENSG00000130635	ok	True	ortholog_one2one	ENSMUSG00000026837	Col5a1	ensembl_id	True	True	True
+PW-02	COL5A2	ENSG00000204262	ok	True	ortholog_one2one	ENSMUSG00000026042	Col5a2	ensembl_id	True	True	True
+PW-02	COL5A3	ENSG00000080573	ok	True	ortholog_one2one	ENSMUSG00000004098	Col5a3	ensembl_id	True	True	True
+PW-02	COL6A1	ENSG00000142156	ok	True	ortholog_one2one	ENSMUSG00000001119	Col6a1	ensembl_id	True	True	True
+PW-02	COL6A2	ENSG00000142173	ok	True	ortholog_one2one	ENSMUSG00000020241	Col6a2	ensembl_id	True	True	True
+PW-02	COL6A3	ENSG00000163359	ok	True	ortholog_one2one	ENSMUSG00000048126	Col6a3	ensembl_id	True	True	True
+PW-02	COL6A5	ENSG00000172752	ok	True	ortholog_one2one	ENSMUSG00000091345	Col6a5	ensembl_id	True	True	True
+PW-02	COL6A6	ENSG00000206384	ok	True	ortholog_one2one	ENSMUSG00000043719	Col6a6	ensembl_id	True	True	True
+PW-02	COL7A1	ENSG00000114270	ok	True	no mouse ortholog in Compara				False	True	False
+PW-02	COL8A1	ENSG00000144810	ok	True	ortholog_one2one	ENSMUSG00000068196	Col8a1	ensembl_id	True	True	True
+PW-02	COL8A2	ENSG00000171812	ok	True	ortholog_one2one	ENSMUSG00000056174	Col8a2	ensembl_id	True	True	True
+PW-02	COL9A1	ENSG00000112280	ok	True	ortholog_one2one	ENSMUSG00000026147	Col9a1	ensembl_id	True	True	True
+PW-02	COL9A2	ENSG00000049089	ok	True	ortholog_one2one	ENSMUSG00000028626	Col9a2	ensembl_id	True	True	True
+PW-02	COL9A3	ENSG00000092758	ok	True	no mouse ortholog in Compara				False	True	False
+PW-02	COLGALT1	ENSG00000130309	ok	False	ortholog_one2one	ENSMUSG00000034807	Colgalt1	ensembl_id	True	False	True
+PW-02	COLGALT2	ENSG00000198756	ok	False	ortholog_one2one	ENSMUSG00000032649	Colgalt2	ensembl_id	True	False	True
+PW-02	CRTAP	ENSG00000170275	ok	True	ortholog_one2one	ENSMUSG00000032431	Crtap	ensembl_id	True	True	True
+PW-02	CTSB		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-02	CTSL	ENSG00000135047	ok	False	no mouse ortholog in Compara				False	False	False
+PW-02	CTSS	ENSG00000163131	ok	True	ortholog_one2one	ENSMUSG00000038642	Ctss	ensembl_id	True	True	True
+PW-02	CTSV	ENSG00000136943	ok	False	no mouse ortholog in Compara				False	False	False
+PW-02	DST	ENSG00000151914	ok	True	ortholog_one2one	ENSMUSG00000026131	Dst	ensembl_id	True	True	True
+PW-02	ITGA6	ENSG00000091409	ok	True	ortholog_one2one	ENSMUSG00000027111	Itga6	ensembl_id	True	True	True
+PW-02	ITGB4	ENSG00000132470	ok	True	ortholog_one2one	ENSMUSG00000020758	Itgb4	ensembl_id	True	True	True
+PW-02	LAMA3	ENSG00000053747	ok	True	ortholog_one2one	ENSMUSG00000024421	Lama3	ensembl_id	True	True	True
+PW-02	LAMB3	ENSG00000196878	ok	True	ortholog_one2one	ENSMUSG00000026639	Lamb3	ensembl_id	True	True	True
+PW-02	LAMC2	ENSG00000058085	ok	True	ortholog_one2one	ENSMUSG00000026479	Lamc2	ensembl_id	True	True	True
+PW-02	LOX	ENSG00000113083	ok	True	ortholog_one2one	ENSMUSG00000024529	Lox	ensembl_id	True	True	True
+PW-02	LOXL1	ENSG00000129038	ok	True	ortholog_one2one	ENSMUSG00000032334	Loxl1	ensembl_id	True	True	True
+PW-02	LOXL2	ENSG00000134013	ok	True	ortholog_one2one	ENSMUSG00000034205	Loxl2	ensembl_id	True	True	True
+PW-02	LOXL3	ENSG00000115318	ok	True	ortholog_one2one	ENSMUSG00000000693	Loxl3	ensembl_id	True	True	True
+PW-02	LOXL4	ENSG00000138131	ok	True	ortholog_one2one	ENSMUSG00000025185	Loxl4	ensembl_id	True	True	True
+PW-02	MMP13	ENSG00000137745	ok	True	ortholog_one2one	ENSMUSG00000050578	Mmp13	ensembl_id	True	True	True
+PW-02	MMP20	ENSG00000137674	ok	True	ortholog_one2one	ENSMUSG00000018620	Mmp20	ensembl_id	True	True	True
+PW-02	MMP3	ENSG00000149968	ok	True	ortholog_one2one	ENSMUSG00000043613	Mmp3	ensembl_id	True	True	True
+PW-02	MMP7	ENSG00000137673	ok	True	ortholog_one2one	ENSMUSG00000018623	Mmp7	ensembl_id	True	True	True
+PW-02	MMP9	ENSG00000100985	ok	True	ortholog_one2one	ENSMUSG00000017737	Mmp9	ensembl_id	True	True	True
+PW-02	P3H1	ENSG00000117385	ok	False	ortholog_one2one	ENSMUSG00000028641	P3h1	ensembl_id	True	False	True
+PW-02	P3H2	ENSG00000090530	ok	False	ortholog_one2one	ENSMUSG00000038168	P3h2	ensembl_id	True	False	True
+PW-02	P3H3	ENSG00000110811	ok	False	ortholog_one2one	ENSMUSG00000023191	P3h3	ensembl_id	True	False	True
+PW-02	P4HA1	ENSG00000122884	ok	True	ortholog_one2one	ENSMUSG00000019916	P4ha1	ensembl_id	True	True	True
+PW-02	P4HA2	ENSG00000072682	ok	True	ortholog_one2one	ENSMUSG00000018906	P4ha2	ensembl_id	True	True	True
+PW-02	P4HA3	ENSG00000149380	ok	True	ortholog_one2one	ENSMUSG00000051048	P4ha3	ensembl_id	True	True	True
+PW-02	P4HB	ENSG00000185624	ok	True	ortholog_one2one	ENSMUSG00000025130	P4hb	ensembl_id	True	True	True
+PW-02	PCOLCE	ENSG00000106333	ok	True	ortholog_one2one	ENSMUSG00000029718	Pcolce	ensembl_id	True	True	True
+PW-02	PCOLCE2	ENSG00000163710	ok	True	ortholog_one2one	ENSMUSG00000015354	Pcolce2	ensembl_id	True	True	True
+PW-02	PLEC	ENSG00000178209	ok	True	ortholog_one2one	ENSMUSG00000022565	Plec	ensembl_id	True	True	True
+PW-02	PLOD1	ENSG00000083444	ok	True	ortholog_one2one	ENSMUSG00000019055	Plod1	ensembl_id	True	True	True
+PW-02	PLOD2	ENSG00000152952	ok	True	ortholog_one2one	ENSMUSG00000032374	Plod2	ensembl_id	True	True	True
+PW-02	PLOD3	ENSG00000106397	ok	True	ortholog_one2one	ENSMUSG00000004846	Plod3	ensembl_id	True	True	True
+PW-02	PPIB	ENSG00000166794	ok	True	ortholog_one2one	ENSMUSG00000032383	Ppib	ensembl_id	True	True	True
+PW-02	PXDN	ENSG00000130508	ok	True	ortholog_one2one	ENSMUSG00000020674	Pxdn	ensembl_id	True	True	True
+PW-02	SERPINH1	ENSG00000149257	ok	True	ortholog_one2one	ENSMUSG00000070436	Serpinh1	ensembl_id	True	True	True
+PW-02	TLL1	ENSG00000038295	ok	True	ortholog_one2one	ENSMUSG00000053626	Tll1	ensembl_id	True	True	True
+PW-02	TLL2	ENSG00000095587	ok	True	ortholog_one2one	ENSMUSG00000025013	Tll2	ensembl_id	True	True	True
+PW-03	ARHGEF18	ENSG00000104880	ok	True	ortholog_one2one	ENSMUSG00000004568	Arhgef18	ensembl_id	True	True	True
+PW-03	ATP1B4	ENSG00000101892	ok	True	ortholog_one2one	ENSMUSG00000016327	Atp1b4	ensembl_id	True	True	True
+PW-03	BAMBI	ENSG00000095739	ok	True	ortholog_one2one	ENSMUSG00000024232	Bambi	ensembl_id	True	True	True
+PW-03	CBL	ENSG00000110395	ok	True	ortholog_one2one	ENSMUSG00000034342	Cbl	ensembl_id	True	True	True
+PW-03	CCNC	ENSG00000112237	ok	True	ortholog_one2one	ENSMUSG00000028252	Ccnc	ensembl_id	True	True	True
+PW-03	CCNK	ENSG00000090061	ok	True	ortholog_one2one	ENSMUSG00000021258	Ccnk	ensembl_id	True	True	True
+PW-03	CCNT1	ENSG00000129315	ok	True	ortholog_one2one	ENSMUSG00000011960	Ccnt1	ensembl_id	True	True	True
+PW-03	CCNT2	ENSG00000082258	ok	True	ortholog_one2one	ENSMUSG00000026349	Ccnt2	ensembl_id	True	True	True
+PW-03	CDK8	ENSG00000132964	ok	True	ortholog_one2one	ENSMUSG00000029635	Cdk8	ensembl_id	True	True	True
+PW-03	CDK9	ENSG00000136807	ok	True	ortholog_one2one	ENSMUSG00000009555	Cdk9	ensembl_id	True	True	True
+PW-03	CDKN2B	ENSG00000147883	ok	True	ortholog_one2one	ENSMUSG00000073802	Cdkn2b	ensembl_id	True	True	True
+PW-03	CGN	ENSG00000143375	ok	True	ortholog_one2one	ENSMUSG00000068876	Cgn	ensembl_id	True	True	True
+PW-03	COL1A2	ENSG00000164692	ok	True	ortholog_one2one	ENSMUSG00000029661	Col1a2	ensembl_id	True	True	True
+PW-03	E2F4	ENSG00000205250	ok	True	ortholog_one2one	ENSMUSG00000014859	E2f4	ensembl_id	True	True	True
+PW-03	E2F5	ENSG00000133740	ok	True	ortholog_one2one	ENSMUSG00000027552	E2f5	ensembl_id	True	True	True
+PW-03	EP300	ENSG00000100393	ok	True	ortholog_one2one	ENSMUSG00000055024	Ep300	ensembl_id	True	True	True
+PW-03	F11R	ENSG00000158769	ok	True	ortholog_one2one	ENSMUSG00000038235	F11r	ensembl_id	True	True	True
+PW-03	FBN1	ENSG00000166147	ok	True	ortholog_one2one	ENSMUSG00000027204	Fbn1	ensembl_id	True	True	True
+PW-03	FKBP1A	ENSG00000088832	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-03	FURIN	ENSG00000140564	ok	True	ortholog_one2one	ENSMUSG00000030530	Furin	ensembl_id	True	True	True
+PW-03	HDAC1	ENSG00000116478	ok	True	ortholog_one2one	ENSMUSG00000028800	Hdac1	ensembl_id	True	True	True
+PW-03	ITGA8	ENSG00000077943	ok	True	ortholog_one2one	ENSMUSG00000026768	Itga8	ensembl_id	True	True	True
+PW-03	ITGAV	ENSG00000138448	ok	True	ortholog_one2one	ENSMUSG00000027087	Itgav	ensembl_id	True	True	True
+PW-03	ITGB1	ENSG00000150093	ok	True	ortholog_one2one	ENSMUSG00000025809	Itgb1	ensembl_id	True	True	True
+PW-03	ITGB3	ENSG00000259207	ok	True	ortholog_one2one	ENSMUSG00000020689	Itgb3	ensembl_id	True	True	True
+PW-03	ITGB5	ENSG00000082781	ok	True	ortholog_one2one	ENSMUSG00000022817	Itgb5	ensembl_id	True	True	True
+PW-03	ITGB6	ENSG00000115221	ok	True	ortholog_one2one	ENSMUSG00000026971	Itgb6	ensembl_id	True	True	True
+PW-03	ITGB8	ENSG00000105855	ok	True	ortholog_one2one	ENSMUSG00000025321	Itgb8	ensembl_id	True	True	True
+PW-03	JUNB	ENSG00000171223	ok	True	ortholog_one2one	ENSMUSG00000052837	Junb	ensembl_id	True	True	True
+PW-03	LTBP1	ENSG00000049323	ok	True	ortholog_one2one	ENSMUSG00000001870	Ltbp1	ensembl_id	True	True	True
+PW-03	LTBP2	ENSG00000119681	ok	True	ortholog_one2one	ENSMUSG00000002020	Ltbp2	ensembl_id	True	True	True
+PW-03	LTBP3	ENSG00000168056	ok	True	ortholog_one2one	ENSMUSG00000024940	Ltbp3	ensembl_id	True	True	True
+PW-03	LTBP4	ENSG00000090006	ok	True	ortholog_one2one	ENSMUSG00000040488	Ltbp4	ensembl_id	True	True	True
+PW-03	MAPK1	ENSG00000100030	ok	True	ortholog_one2one	ENSMUSG00000063358	Mapk1	ensembl_id	True	True	True
+PW-03	MAPK3	ENSG00000102882	ok	True	ortholog_one2one	ENSMUSG00000063065	Mapk3	ensembl_id	True	True	True
+PW-03	MEN1	ENSG00000133895	ok	True	ortholog_one2one	ENSMUSG00000024947	Men1	ensembl_id	True	True	True
+PW-03	MTMR4	ENSG00000108389	ok	True	ortholog_one2one	ENSMUSG00000018401	Mtmr4	ensembl_id	True	True	True
+PW-03	MYC	ENSG00000136997	ok	True	ortholog_one2one	ENSMUSG00000022346	Myc	ensembl_id	True	True	True
+PW-03	NCOR1	ENSG00000141027	ok	True	ortholog_one2one	ENSMUSG00000018501	Ncor1	ensembl_id	True	True	True
+PW-03	NCOR2	ENSG00000196498	ok	True	ortholog_one2one	ENSMUSG00000029478	Ncor2	ensembl_id	True	True	True
+PW-03	NEDD4L	ENSG00000049759	ok	True	ortholog_one2one	ENSMUSG00000024589	Nedd4l	ensembl_id	True	True	True
+PW-03	NEDD8		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-03	PARD3	ENSG00000148498	ok	True	ortholog_one2one	ENSMUSG00000025812	Pard3	ensembl_id	True	True	True
+PW-03	PARD6A	ENSG00000102981	ok	True	ortholog_one2one	ENSMUSG00000005699	Pard6a	ensembl_id	True	True	True
+PW-03	PARP1	ENSG00000143799	ok	True	ortholog_one2one	ENSMUSG00000026496	Parp1	ensembl_id	True	True	True
+PW-03	PMEPA1	ENSG00000124225	ok	True	ortholog_one2one	ENSMUSG00000038400	Pmepa1	ensembl_id	True	True	True
+PW-03	PPM1A	ENSG00000100614	ok	True	ortholog_one2one	ENSMUSG00000021096	Ppm1a	ensembl_id	True	True	True
+PW-03	PPP1CA	ENSG00000172531	ok	True	ortholog_one2one	ENSMUSG00000040385	Ppp1ca	ensembl_id	True	True	True
+PW-03	PPP1CB	ENSG00000213639	ok	True	ortholog_one2one	ENSMUSG00000014956	Ppp1cb	ensembl_id	True	True	True
+PW-03	PPP1CC	ENSG00000186298	ok	True	ortholog_one2one	ENSMUSG00000004455	Ppp1cc	ensembl_id	True	True	True
+PW-03	PPP1R15A	ENSG00000087074	ok	True	ortholog_one2one	ENSMUSG00000040435	Ppp1r15a	ensembl_id	True	True	True
+PW-03	PRKCZ	ENSG00000067606	ok	True	ortholog_one2one	ENSMUSG00000029053	Prkcz	ensembl_id	True	True	True
+PW-03	RBL1	ENSG00000080839	ok	True	ortholog_one2one	ENSMUSG00000027641	Rbl1	ensembl_id	True	True	True
+PW-03	RHOA	ENSG00000067560	ok	True	ortholog_one2one	ENSMUSG00000007815	Rhoa	ensembl_id	True	True	True
+PW-03	RNF111	ENSG00000157450	ok	True	ortholog_one2one	ENSMUSG00000032217	Rnf111	ensembl_id	True	True	True
+PW-03	RPS27A	ENSG00000143947	ok	True	ortholog_one2one	ENSMUSG00000020460	Rps27a	ensembl_id	True	True	True
+PW-03	SERPINE1	ENSG00000106366	ok	True	ortholog_one2one	ENSMUSG00000037411	Serpine1	ensembl_id	True	True	True
+PW-03	SKI	ENSG00000157933	ok	True	ortholog_one2one	ENSMUSG00000029050	Ski	ensembl_id	True	True	True
+PW-03	SKIL	ENSG00000136603	ok	True	ortholog_one2one	ENSMUSG00000027660	Skil	ensembl_id	True	True	True
+PW-03	SMAD2	ENSG00000175387	ok	True	ortholog_one2one	ENSMUSG00000024563	Smad2	ensembl_id	True	True	True
+PW-03	SMAD3	ENSG00000166949	ok	True	ortholog_one2one	ENSMUSG00000032402	Smad3	ensembl_id	True	True	True
+PW-03	SMAD4	ENSG00000141646	ok	True	ortholog_one2one	ENSMUSG00000024515	Smad4	ensembl_id	True	True	True
+PW-03	SMAD7	ENSG00000101665	ok	True	ortholog_one2one	ENSMUSG00000025880	Smad7	ensembl_id	True	True	True
+PW-03	SMURF1	ENSG00000198742	ok	True	ortholog_one2one	ENSMUSG00000038780	Smurf1	ensembl_id	True	True	True
+PW-03	SMURF2	ENSG00000108854	ok	True	ortholog_one2one	ENSMUSG00000018363	Smurf2	ensembl_id	True	True	True
+PW-03	SNW1	ENSG00000100603	ok	True	ortholog_one2one	ENSMUSG00000021039	Snw1	ensembl_id	True	True	True
+PW-03	SP1	ENSG00000185591	ok	True	ortholog_one2one	ENSMUSG00000001280	Sp1	ensembl_id	True	True	True
+PW-03	STAT1	ENSG00000115415	ok	True	ortholog_one2one	ENSMUSG00000026104	Stat1	ensembl_id	True	True	True
+PW-03	STRAP	ENSG00000023734	ok	True	ortholog_one2one	ENSMUSG00000030224	Strap	ensembl_id	True	True	True
+PW-03	STUB1	ENSG00000103266	ok	True	ortholog_one2one	ENSMUSG00000039615	Stub1	ensembl_id	True	True	True
+PW-03	TFDP1	ENSG00000198176	ok	True	ortholog_one2one	ENSMUSG00000038482	Tfdp1	ensembl_id	True	True	True
+PW-03	TFDP2	ENSG00000114126	ok	True	ortholog_one2one	ENSMUSG00000032411	Tfdp2	ensembl_id	True	True	True
+PW-03	TGFB1	ENSG00000105329	ok	True	ortholog_one2one	ENSMUSG00000002603	Tgfb1	ensembl_id	True	True	True
+PW-03	TGFB2	ENSG00000092969	ok	True	ortholog_one2one	ENSMUSG00000039239	Tgfb2	ensembl_id	True	True	True
+PW-03	TGFB3	ENSG00000119699	ok	True	ortholog_one2one	ENSMUSG00000021253	Tgfb3	ensembl_id	True	True	True
+PW-03	TGFBR1	ENSG00000106799	ok	True	ortholog_one2one	ENSMUSG00000007613	Tgfbr1	ensembl_id	True	True	True
+PW-03	TGFBR2	ENSG00000163513	ok	True	ortholog_one2one	ENSMUSG00000032440	Tgfbr2	ensembl_id	True	True	True
+PW-03	TGFBR3	ENSG00000069702	ok	True	ortholog_one2one	ENSMUSG00000029287	Tgfbr3	ensembl_id	True	True	True
+PW-03	TGIF1	ENSG00000177426	ok	True	ortholog_one2one	ENSMUSG00000047407	Tgif1	ensembl_id	True	True	True
+PW-03	TGIF2	ENSG00000118707	ok	True	ortholog_one2one	ENSMUSG00000062175	Tgif2	ensembl_id	True	True	True
+PW-03	TRIM33	ENSG00000197323	ok	True	ortholog_one2one	ENSMUSG00000033014	Trim33	ensembl_id	True	True	True
+PW-03	UBA52	ENSG00000221983	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-03	UBB	ENSG00000170315	ok	True	ortholog_one2one	ENSMUSG00000019505	Ubb	ensembl_id	True	True	True
+PW-03	UBC	ENSG00000150991	ok	False	ortholog_one2one	ENSMUSG00000008348	Ubc	ensembl_id	True	False	True
+PW-03	UBE2D1	ENSG00000072401	ok	True	ortholog_one2one	ENSMUSG00000019927	Ube2d1	ensembl_id	True	True	True
+PW-03	UBE2D3	ENSG00000109332	ok	True	ortholog_one2one	ENSMUSG00000078578	Ube2d3	ensembl_id	True	True	True
+PW-03	UBE2M	ENSG00000130725	ok	True	ortholog_one2one	ENSMUSG00000005575	Ube2m	ensembl_id	True	True	True
+PW-03	UCHL5	ENSG00000116750	ok	True	ortholog_one2one	ENSMUSG00000018189	Uchl5	ensembl_id	True	True	True
+PW-03	USP15	ENSG00000135655	ok	True	ortholog_one2one	ENSMUSG00000020124	Usp15	ensembl_id	True	True	True
+PW-03	USP9X	ENSG00000124486	ok	True	ortholog_one2one	ENSMUSG00000031010	Usp9x	ensembl_id	True	True	True
+PW-03	WWTR1	ENSG00000018408	ok	True	ortholog_one2one	ENSMUSG00000027803	Wwtr1	ensembl_id	True	True	True
+PW-03	XPO1	ENSG00000082898	ok	True	ortholog_one2one	ENSMUSG00000020290	Xpo1	ensembl_id	True	True	True
+PW-03	YBX1	ENSG00000065978	ok	True	ortholog_one2one	ENSMUSG00000028639	Ybx1	ensembl_id	True	True	True
+PW-03	ZFYVE9	ENSG00000157077	ok	True	ortholog_one2one	ENSMUSG00000034557	Zfyve9	ensembl_id	True	True	True
+PW-04	AMOT	ENSG00000126016	ok	True	ortholog_one2one	ENSMUSG00000041688	Amot	ensembl_id	True	True	True
+PW-04	AMOTL1	ENSG00000166025	ok	True	ortholog_one2one	ENSMUSG00000013076	Amotl1	ensembl_id	True	True	True
+PW-04	AMOTL2	ENSG00000114019	ok	True	ortholog_one2one	ENSMUSG00000032531	Amotl2	ensembl_id	True	True	True
+PW-04	CASP3	ENSG00000164305	ok	True	ortholog_one2one	ENSMUSG00000031628	Casp3	ensembl_id	True	True	True
+PW-04	DVL2	ENSG00000004975	ok	True	ortholog_one2one	ENSMUSG00000020888	Dvl2	ensembl_id	True	True	True
+PW-04	LATS1	ENSG00000131023	ok	True	ortholog_one2one	ENSMUSG00000040021	Lats1	ensembl_id	True	True	True
+PW-04	LATS2	ENSG00000150457	ok	True	ortholog_one2one	ENSMUSG00000021959	Lats2	ensembl_id	True	True	True
+PW-04	MOB1A	ENSG00000114978	ok	True	ortholog_one2one	ENSMUSG00000043131	Mob1a	ensembl_id	True	True	True
+PW-04	MOB1B	ENSG00000173542	ok	True	ortholog_one2one	ENSMUSG00000006262	Mob1b	ensembl_id	True	True	True
+PW-04	NPHP4	ENSG00000131697	ok	True	ortholog_one2one	ENSMUSG00000039577	Nphp4	ensembl_id	True	True	True
+PW-04	SAV1	ENSG00000151748	ok	True	ortholog_one2one	ENSMUSG00000021067	Sav1	ensembl_id	True	True	True
+PW-04	STK3	ENSG00000104375	ok	True	ortholog_one2one	ENSMUSG00000022329	Stk3	ensembl_id	True	True	True
+PW-04	STK4	ENSG00000101109	ok	True	ortholog_one2one	ENSMUSG00000018209	Stk4	ensembl_id	True	True	True
+PW-04	TJP1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-04	TJP2	ENSG00000119139	ok	True	ortholog_one2one	ENSMUSG00000024812	Tjp2	ensembl_id	True	True	True
+PW-04	WWC1	ENSG00000113645	ok	True	ortholog_one2one	ENSMUSG00000018849	Wwc1	ensembl_id	True	True	True
+PW-04	WWTR1	ENSG00000018408	ok	True	ortholog_one2one	ENSMUSG00000027803	Wwtr1	ensembl_id	True	True	True
+PW-04	YAP1	ENSG00000137693	ok	True	ortholog_one2one	ENSMUSG00000053110	Yap1	ensembl_id	True	True	True
+PW-04	YWHAB	ENSG00000166913	ok	True	ortholog_one2one	ENSMUSG00000018326	Ywhab	ensembl_id	True	True	True
+PW-04	YWHAE		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	8		unmapped: no Ensembl gene for symbol	False					False	False	False
+PW-05	ADRM1	ENSG00000130706	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	AGER		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	AIP	ENSG00000110711	ok	True	ortholog_one2one	ENSMUSG00000024847	Aip	ensembl_id	True	True	True
+PW-05	AKT1	ENSG00000142208	ok	True	ortholog_one2one	ENSMUSG00000001729	Akt1	ensembl_id	True	True	True
+PW-05	ALOX15	ENSG00000161905	ok	True	ortholog_one2one	ENSMUSG00000018924	Alox15	ensembl_id	True	True	True
+PW-05	ALOX5		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	ALPK1	ENSG00000073331	ok	True	ortholog_one2one	ENSMUSG00000028028	Alpk1	ensembl_id	True	True	True
+PW-05	ANXA1	ENSG00000135046	ok	True	ortholog_one2one	ENSMUSG00000024659	Anxa1	ensembl_id	True	True	True
+PW-05	ANXA2	ENSG00000182718	ok	True	ortholog_one2one	ENSMUSG00000032231	Anxa2	ensembl_id	True	True	True
+PW-05	APP	ENSG00000142192	ok	True	ortholog_one2one	ENSMUSG00000022892	App	ensembl_id	True	True	True
+PW-05	ARF1	ENSG00000143761	ok	True	ortholog_one2one	ENSMUSG00000048076	Arf1	ensembl_id	True	True	True
+PW-05	ATF1	ENSG00000123268	ok	True	ortholog_one2one	ENSMUSG00000023027	Atf1	ensembl_id	True	True	True
+PW-05	ATF2	ENSG00000115966	ok	True	ortholog_one2one	ENSMUSG00000027104	Atf2	ensembl_id	True	True	True
+PW-05	BATF	ENSG00000156127	ok	True	ortholog_one2one	ENSMUSG00000034266	Batf	ensembl_id	True	True	True
+PW-05	BCL2	ENSG00000171791	ok	True	ortholog_one2one	ENSMUSG00000057329	Bcl2	ensembl_id	True	True	True
+PW-05	BCL2L1	ENSG00000171552	ok	True	ortholog_one2one	ENSMUSG00000007659	Bcl2l1	ensembl_id	True	True	True
+PW-05	BCL6	ENSG00000113916	ok	True	ortholog_one2one	ENSMUSG00000022508	Bcl6	ensembl_id	True	True	True
+PW-05	BIRC5	ENSG00000089685	ok	True	ortholog_one2one	ENSMUSG00000017716	Birc5	ensembl_id	True	True	True
+PW-05	BLNK	ENSG00000095585	ok	True	ortholog_one2one	ENSMUSG00000061132	Blnk	ensembl_id	True	True	True
+PW-05	BOLA2	ENSG00000183336	ok	False	non-one-to-one: ortholog_one2many				False	False	False
+PW-05	BRWD1	ENSG00000185658	ok	True	ortholog_one2one	ENSMUSG00000022914	Brwd1	ensembl_id	True	True	True
+PW-05	BTRC	ENSG00000166167	ok	True	ortholog_one2one	ENSMUSG00000025217	Btrc	ensembl_id	True	True	True
+PW-05	CA1	ENSG00000133742	ok	True	ortholog_one2one	ENSMUSG00000027556	Car1	ensembl_id	True	True	True
+PW-05	CANX		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	CAPZA1	ENSG00000116489	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	CASP1	ENSG00000137752	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	CASP3	ENSG00000164305	ok	True	ortholog_one2one	ENSMUSG00000031628	Casp3	ensembl_id	True	True	True
+PW-05	CASP8	ENSG00000064012	ok	True	ortholog_one2one	ENSMUSG00000026029	Casp8	ensembl_id	True	True	True
+PW-05	CBL	ENSG00000110395	ok	True	ortholog_one2one	ENSMUSG00000034342	Cbl	ensembl_id	True	True	True
+PW-05	CCL11	ENSG00000172156	ok	True	ortholog_one2one	ENSMUSG00000020676	Ccl11	ensembl_id	True	True	True
+PW-05	CCL19	ENSG00000172724	ok	True	ortholog_one2one	ENSMUSG00000071005	Ccl19	ensembl_id	True	True	True
+PW-05	CCL2	ENSG00000108691	ok	True	ortholog_one2one	ENSMUSG00000035385	Ccl2	ensembl_id	True	True	True
+PW-05	CCL20	ENSG00000115009	ok	True	ortholog_one2one	ENSMUSG00000026166	Ccl20	ensembl_id	True	True	True
+PW-05	CCL22	ENSG00000102962	ok	True	ortholog_one2one	ENSMUSG00000031779	Ccl22	ensembl_id	True	True	True
+PW-05	CCL3		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	CCL3L1		unmapped: no Ensembl gene for symbol	False					False	False	False
+PW-05	CCL4		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	CCL5		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	CCND1	ENSG00000110092	ok	True	ortholog_one2one	ENSMUSG00000070348	Ccnd1	ensembl_id	True	True	True
+PW-05	CCR1	ENSG00000163823	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	CCR2	ENSG00000121807	ok	True	ortholog_one2one	ENSMUSG00000049103	Ccr2	ensembl_id	True	True	True
+PW-05	CCR5	ENSG00000160791	ok	True	ortholog_one2one	ENSMUSG00000079227	Ccr5	ensembl_id	True	True	True
+PW-05	CD36	ENSG00000135218	ok	True	ortholog_one2one	ENSMUSG00000002944	Cd36	ensembl_id	True	True	True
+PW-05	CD4	ENSG00000010610	ok	True	ortholog_one2one	ENSMUSG00000023274	Cd4	ensembl_id	True	True	True
+PW-05	CD80	ENSG00000121594	ok	True	ortholog_one2one	ENSMUSG00000075122	Cd80	ensembl_id	True	True	True
+PW-05	CD86	ENSG00000114013	ok	True	ortholog_one2one	ENSMUSG00000022901	Cd86	ensembl_id	True	True	True
+PW-05	CDC42	ENSG00000070831	ok	True	ortholog_one2one	ENSMUSG00000006699	Cdc42	ensembl_id	True	True	True
+PW-05	CDKN1A	ENSG00000124762	ok	True	ortholog_one2one	ENSMUSG00000023067	Cdkn1a	ensembl_id	True	True	True
+PW-05	CEBPD	ENSG00000221869	ok	True	ortholog_one2one	ENSMUSG00000071637	Cebpd	ensembl_id	True	True	True
+PW-05	CFL1	ENSG00000172757	ok	True	ortholog_one2one	ENSMUSG00000056201	Cfl1	ensembl_id	True	True	True
+PW-05	CHUK	ENSG00000213341	ok	True	ortholog_one2one	ENSMUSG00000025199	Chuk	ensembl_id	True	True	True
+PW-05	CISH	ENSG00000114737	ok	True	ortholog_one2one	ENSMUSG00000032578	Cish	ensembl_id	True	True	True
+PW-05	CLCF1	ENSG00000175505	ok	True	ortholog_one2one	ENSMUSG00000040663	Clcf1	ensembl_id	True	True	True
+PW-05	CNN2	ENSG00000064666	ok	True	ortholog_one2one	ENSMUSG00000004665	Cnn2	ensembl_id	True	True	True
+PW-05	CNTF	ENSG00000242689	ok	True	ortholog_one2one	ENSMUSG00000079415	Cntf	ensembl_id	True	True	True
+PW-05	CNTFR	ENSG00000122756	ok	True	ortholog_one2one	ENSMUSG00000028444	Cntfr	ensembl_id	True	True	True
+PW-05	COL1A2	ENSG00000164692	ok	True	ortholog_one2one	ENSMUSG00000029661	Col1a2	ensembl_id	True	True	True
+PW-05	CREB1	ENSG00000118260	ok	True	ortholog_one2one	ENSMUSG00000025958	Creb1	ensembl_id	True	True	True
+PW-05	CRK	ENSG00000167193	ok	True	ortholog_one2one	ENSMUSG00000017776	Crk	ensembl_id	True	True	True
+PW-05	CRKL	ENSG00000099942	ok	True	ortholog_one2one	ENSMUSG00000006134	Crkl	ensembl_id	True	True	True
+PW-05	CRLF1	ENSG00000006016	ok	True	ortholog_one2one	ENSMUSG00000007888	Crlf1	ensembl_id	True	True	True
+PW-05	CRLF2		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	CSF1	ENSG00000184371	ok	True	ortholog_one2one	ENSMUSG00000014599	Csf1	ensembl_id	True	True	True
+PW-05	CSF1R	ENSG00000182578	ok	True	ortholog_one2one	ENSMUSG00000024621	Csf1r	ensembl_id	True	True	True
+PW-05	CSF2	ENSG00000164400	ok	True	ortholog_one2one	ENSMUSG00000018916	Csf2	ensembl_id	True	True	True
+PW-05	CSF2RA		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	CSF2RB	ENSG00000100368	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	CSF3	ENSG00000108342	ok	True	ortholog_one2one	ENSMUSG00000038067	Csf3	ensembl_id	True	True	True
+PW-05	CSF3R	ENSG00000119535	ok	True	ortholog_one2one	ENSMUSG00000028859	Csf3r	ensembl_id	True	True	True
+PW-05	CTF1	ENSG00000150281	ok	False	ortholog_one2one	ENSMUSG00000042340	Ctf1	ensembl_id	True	False	True
+PW-05	CTSG	ENSG00000100448	ok	True	ortholog_one2one	ENSMUSG00000040314	Ctsg	ensembl_id	True	True	True
+PW-05	CUL1	ENSG00000055130	ok	True	ortholog_one2one	ENSMUSG00000029686	Cul1	ensembl_id	True	True	True
+PW-05	CXCL1	ENSG00000163739	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	CXCL10	ENSG00000169245	ok	True	ortholog_one2one	ENSMUSG00000034855	Cxcl10	ensembl_id	True	True	True
+PW-05	CXCL2	ENSG00000081041	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	CXCL8	ENSG00000169429	ok	False	no mouse ortholog in Compara				False	False	False
+PW-05	DUSP3	ENSG00000108861	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	DUSP4	ENSG00000120875	ok	True	ortholog_one2one	ENSMUSG00000031530	Dusp4	ensembl_id	True	True	True
+PW-05	DUSP6	ENSG00000139318	ok	True	ortholog_one2one	ENSMUSG00000019960	Dusp6	ensembl_id	True	True	True
+PW-05	DUSP7	ENSG00000164086	ok	True	ortholog_one2one	ENSMUSG00000053716	Dusp7	ensembl_id	True	True	True
+PW-05	EBI3	ENSG00000105246	ok	True	ortholog_one2one	ENSMUSG00000003206	Ebi3	ensembl_id	True	True	True
+PW-05	ELK1	ENSG00000126767	ok	True	ortholog_one2one	ENSMUSG00000009406	Elk1	ensembl_id	True	True	True
+PW-05	F13A1	ENSG00000124491	ok	True	ortholog_one2one	ENSMUSG00000039109	F13a1	ensembl_id	True	True	True
+PW-05	FASLG	ENSG00000117560	ok	True	ortholog_one2one	ENSMUSG00000000817	Fasl	ensembl_id	True	True	True
+PW-05	FBXW11	ENSG00000072803	ok	True	ortholog_one2one	ENSMUSG00000020271	Fbxw11	ensembl_id	True	True	True
+PW-05	FCER2	ENSG00000104921	ok	True	ortholog_one2one	ENSMUSG00000005540	Fcer2a	ensembl_id	True	True	True
+PW-05	FGF2	ENSG00000138685	ok	True	ortholog_one2one	ENSMUSG00000037225	Fgf2	ensembl_id	True	True	True
+PW-05	FN1	ENSG00000115414	ok	True	ortholog_one2one	ENSMUSG00000026193	Fn1	ensembl_id	True	True	True
+PW-05	FOS	ENSG00000170345	ok	True	ortholog_one2one	ENSMUSG00000021250	Fos	ensembl_id	True	True	True
+PW-05	FOXO1	ENSG00000150907	ok	True	ortholog_one2one	ENSMUSG00000044167	Foxo1	ensembl_id	True	True	True
+PW-05	FOXO3	ENSG00000118689	ok	True	ortholog_one2one	ENSMUSG00000048756	Foxo3	ensembl_id	True	True	True
+PW-05	FPR1	ENSG00000171051	ok	True	ortholog_one2one	ENSMUSG00000045551	Fpr1	ensembl_id	True	True	True
+PW-05	FSCN1	ENSG00000075618	ok	True	ortholog_one2one	ENSMUSG00000029581	Fscn1	ensembl_id	True	True	True
+PW-05	FYN	ENSG00000010810	ok	True	ortholog_one2one	ENSMUSG00000019843	Fyn	ensembl_id	True	True	True
+PW-05	GAB2	ENSG00000033327	ok	True	ortholog_one2one	ENSMUSG00000004508	Gab2	ensembl_id	True	True	True
+PW-05	GATA3	ENSG00000107485	ok	True	ortholog_one2one	ENSMUSG00000015619	Gata3	ensembl_id	True	True	True
+PW-05	GRB2	ENSG00000177885	ok	True	ortholog_one2one	ENSMUSG00000059923	Grb2	ensembl_id	True	True	True
+PW-05	GSDMD		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	GSTA2	ENSG00000244067	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	GSTO1	ENSG00000148834	ok	True	ortholog_one2one	ENSMUSG00000025068	Gsto1	ensembl_id	True	True	True
+PW-05	H3C1	ENSG00000275714	ok	False	non-one-to-one: ortholog_one2many				False	False	False
+PW-05	H3C15	ENSG00000203852	ok	False	ortholog_one2one	ENSMUSG00000099583	H3c4	ensembl_id	True	False	True
+PW-05	HAVCR2	ENSG00000135077	ok	True	ortholog_one2one	ENSMUSG00000020399	Havcr2	ensembl_id	True	True	True
+PW-05	HCK	ENSG00000101336	ok	True	ortholog_one2one	ENSMUSG00000003283	Hck	ensembl_id	True	True	True
+PW-05	HGF	ENSG00000019991	ok	True	ortholog_one2one	ENSMUSG00000028864	Hgf	ensembl_id	True	True	True
+PW-05	HIF1A	ENSG00000100644	ok	True	ortholog_one2one	ENSMUSG00000021109	Hif1a	ensembl_id	True	True	True
+PW-05	HMGB1	ENSG00000189403	ok	True	ortholog_one2one	ENSMUSG00000066551	Hmgb1	ensembl_id	True	True	True
+PW-05	HMOX1	ENSG00000100292	ok	True	ortholog_one2one	ENSMUSG00000005413	Hmox1	ensembl_id	True	True	True
+PW-05	HNRNPA2B1	ENSG00000122566	ok	True	ortholog_one2one	ENSMUSG00000004980	Hnrnpa2b1	ensembl_id	True	True	True
+PW-05	HNRNPDL	ENSG00000152795	ok	False	ortholog_one2one	ENSMUSG00000029328	Hnrnpdl	ensembl_id	True	False	True
+PW-05	HNRNPF	ENSG00000169813	ok	True	ortholog_one2one	ENSMUSG00000042079	Hnrnpf	ensembl_id	True	True	True
+PW-05	HSP90AA1	ENSG00000080824	ok	True	ortholog_one2one	ENSMUSG00000021270	Hsp90aa1	ensembl_id	True	True	True
+PW-05	HSP90B1	ENSG00000166598	ok	True	ortholog_one2one	ENSMUSG00000020048	Hsp90b1	ensembl_id	True	True	True
+PW-05	HSPA8	ENSG00000109971	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	HSPA9	ENSG00000113013	ok	True	ortholog_one2one	ENSMUSG00000024359	Hspa9	ensembl_id	True	True	True
+PW-05	ICAM1	ENSG00000090339	ok	True	ortholog_one2one	ENSMUSG00000037405	Icam1	ensembl_id	True	True	True
+PW-05	IFNG	ENSG00000111537	ok	True	ortholog_one2one	ENSMUSG00000055170	Ifng	ensembl_id	True	True	True
+PW-05	IFNL1		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-05	IFNL2		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-05	IFNL3		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-05	IFNLR1	ENSG00000185436	ok	False	ortholog_one2one	ENSMUSG00000062157	Ifnlr1	ensembl_id	True	False	True
+PW-05	IGHE		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-05	IGHG1		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-05	IGHG4		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-05	IKBIP	ENSG00000166130	ok	True	ortholog_one2one	ENSMUSG00000019975	Ikbip	ensembl_id	True	True	True
+PW-05	IKBKB	ENSG00000104365	ok	True	ortholog_one2one	ENSMUSG00000031537	Ikbkb	ensembl_id	True	True	True
+PW-05	IKBKG	ENSG00000269335	ok	True	ortholog_one2one	ENSMUSG00000004221	Ikbkg	ensembl_id	True	True	True
+PW-05	IL10	ENSG00000136634	ok	True	ortholog_one2one	ENSMUSG00000016529	Il10	ensembl_id	True	True	True
+PW-05	IL10RA	ENSG00000110324	ok	True	ortholog_one2one	ENSMUSG00000032089	Il10ra	ensembl_id	True	True	True
+PW-05	IL10RB	ENSG00000243646	ok	True	ortholog_one2one	ENSMUSG00000022969	Il10rb	ensembl_id	True	True	True
+PW-05	IL11	ENSG00000095752	ok	True	ortholog_one2one	ENSMUSG00000004371	Il11	ensembl_id	True	True	True
+PW-05	IL11RA	ENSG00000137070	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	IL12A	ENSG00000168811	ok	True	ortholog_one2one	ENSMUSG00000027776	Il12a	ensembl_id	True	True	True
+PW-05	IL12B	ENSG00000113302	ok	True	ortholog_one2one	ENSMUSG00000004296	Il12b	ensembl_id	True	True	True
+PW-05	IL12RB1	ENSG00000096996	ok	True	ortholog_one2one	ENSMUSG00000000791	Il12rb1	ensembl_id	True	True	True
+PW-05	IL12RB2	ENSG00000081985	ok	True	ortholog_one2one	ENSMUSG00000018341	Il12rb2	ensembl_id	True	True	True
+PW-05	IL13	ENSG00000169194	ok	True	ortholog_one2one	ENSMUSG00000020383	Il13	ensembl_id	True	True	True
+PW-05	IL13RA1	ENSG00000131724	ok	True	ortholog_one2one	ENSMUSG00000017057	Il13ra1	ensembl_id	True	True	True
+PW-05	IL13RA2	ENSG00000123496	ok	True	ortholog_one2one	ENSMUSG00000031289	Il13ra2	ensembl_id	True	True	True
+PW-05	IL15	ENSG00000164136	ok	True	ortholog_one2one	ENSMUSG00000031712	Il15	ensembl_id	True	True	True
+PW-05	IL15RA	ENSG00000134470	ok	True	ortholog_one2one	ENSMUSG00000023206	Il15ra	ensembl_id	True	True	True
+PW-05	IL16	ENSG00000172349	ok	True	ortholog_one2one	ENSMUSG00000001741	Il16	ensembl_id	True	True	True
+PW-05	IL17A	ENSG00000112115	ok	True	ortholog_one2one	ENSMUSG00000025929	Il17a	ensembl_id	True	True	True
+PW-05	IL17C	ENSG00000124391	ok	True	ortholog_one2one	ENSMUSG00000046108	Il17c	ensembl_id	True	True	True
+PW-05	IL17F	ENSG00000112116	ok	True	ortholog_one2one	ENSMUSG00000041872	Il17f	ensembl_id	True	True	True
+PW-05	IL17RA	ENSG00000177663	ok	True	ortholog_one2one	ENSMUSG00000002897	Il17ra	ensembl_id	True	True	True
+PW-05	IL17RB	ENSG00000056736	ok	True	ortholog_one2one	ENSMUSG00000015966	Il17rb	ensembl_id	True	True	True
+PW-05	IL17RC	ENSG00000163702	ok	True	ortholog_one2one	ENSMUSG00000030281	Il17rc	ensembl_id	True	True	True
+PW-05	IL17RE	ENSG00000163701	ok	True	ortholog_one2one	ENSMUSG00000043088	Il17re	ensembl_id	True	True	True
+PW-05	IL18	ENSG00000150782	ok	True	ortholog_one2one	ENSMUSG00000039217	Il18	ensembl_id	True	True	True
+PW-05	IL18BP	ENSG00000137496	ok	True	ortholog_one2one	ENSMUSG00000070427	Il18bp	ensembl_id	True	True	True
+PW-05	IL18R1	ENSG00000115604	ok	True	ortholog_one2one	ENSMUSG00000026070	Il18r1	ensembl_id	True	True	True
+PW-05	IL18RAP	ENSG00000115607	ok	True	ortholog_one2one	ENSMUSG00000026068	Il18rap	ensembl_id	True	True	True
+PW-05	IL19	ENSG00000142224	ok	True	ortholog_one2one	ENSMUSG00000016524	Il19	ensembl_id	True	True	True
+PW-05	IL1A	ENSG00000115008	ok	True	ortholog_one2one	ENSMUSG00000027399	Il1a	ensembl_id	True	True	True
+PW-05	IL1B	ENSG00000125538	ok	True	ortholog_one2one	ENSMUSG00000027398	Il1b	ensembl_id	True	True	True
+PW-05	IL1F10	ENSG00000136697	ok	True	ortholog_one2one	ENSMUSG00000046845	Il1f10	ensembl_id	True	True	True
+PW-05	IL1R1	ENSG00000115594	ok	True	ortholog_one2one	ENSMUSG00000026072	Il1r1	ensembl_id	True	True	True
+PW-05	IL1R2	ENSG00000115590	ok	True	ortholog_one2one	ENSMUSG00000026073	Il1r2	ensembl_id	True	True	True
+PW-05	IL1RAP	ENSG00000196083	ok	True	ortholog_one2one	ENSMUSG00000022514	Il1rap	ensembl_id	True	True	True
+PW-05	IL1RAPL1	ENSG00000169306	ok	True	ortholog_one2one	ENSMUSG00000052372	Il1rapl1	ensembl_id	True	True	True
+PW-05	IL1RL1	ENSG00000115602	ok	True	ortholog_one2one	ENSMUSG00000026069	Il1rl1	ensembl_id	True	True	True
+PW-05	IL1RL2	ENSG00000115598	ok	True	ortholog_one2one	ENSMUSG00000070942	Il1rl2	ensembl_id	True	True	True
+PW-05	IL1RN	ENSG00000136689	ok	True	ortholog_one2one	ENSMUSG00000026981	Il1rn	ensembl_id	True	True	True
+PW-05	IL2	ENSG00000109471	ok	True	ortholog_one2one	ENSMUSG00000027720	Il2	ensembl_id	True	True	True
+PW-05	IL20	ENSG00000162891	ok	True	ortholog_one2one	ENSMUSG00000026416	Il20	ensembl_id	True	True	True
+PW-05	IL20RA	ENSG00000016402	ok	True	ortholog_one2one	ENSMUSG00000020007	Il20ra	ensembl_id	True	True	True
+PW-05	IL20RB	ENSG00000174564	ok	True	ortholog_one2one	ENSMUSG00000044244	Il20rb	ensembl_id	True	True	True
+PW-05	IL21	ENSG00000138684	ok	True	ortholog_one2one	ENSMUSG00000027718	Il21	ensembl_id	True	True	True
+PW-05	IL21R	ENSG00000103522	ok	True	ortholog_one2one	ENSMUSG00000030745	Il21r	ensembl_id	True	True	True
+PW-05	IL22	ENSG00000127318	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	IL22RA1	ENSG00000142677	ok	True	ortholog_one2one	ENSMUSG00000037157	Il22ra1	ensembl_id	True	True	True
+PW-05	IL22RA2	ENSG00000164485	ok	True	ortholog_one2one	ENSMUSG00000039760	Il22ra2	ensembl_id	True	True	True
+PW-05	IL23A	ENSG00000110944	ok	True	ortholog_one2one	ENSMUSG00000025383	Il23a	ensembl_id	True	True	True
+PW-05	IL23R	ENSG00000162594	ok	True	ortholog_one2one	ENSMUSG00000049093	Il23r	ensembl_id	True	True	True
+PW-05	IL24	ENSG00000162892	ok	True	ortholog_one2one	ENSMUSG00000026420	Il24	ensembl_id	True	True	True
+PW-05	IL25	ENSG00000166090	ok	True	ortholog_one2one	ENSMUSG00000040770	Il25	ensembl_id	True	True	True
+PW-05	IL26	ENSG00000111536	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	IL27	ENSG00000197272	ok	True	ortholog_one2one	ENSMUSG00000044701	Il27	ensembl_id	True	True	True
+PW-05	IL27RA		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	IL2RA	ENSG00000134460	ok	True	ortholog_one2one	ENSMUSG00000026770	Il2ra	ensembl_id	True	True	True
+PW-05	IL2RB	ENSG00000100385	ok	True	ortholog_one2one	ENSMUSG00000068227	Il2rb	ensembl_id	True	True	True
+PW-05	IL2RG	ENSG00000147168	ok	True	ortholog_one2one	ENSMUSG00000031304	Il2rg	ensembl_id	True	True	True
+PW-05	IL3	ENSG00000164399	ok	True	ortholog_one2one	ENSMUSG00000018914	Il3	ensembl_id	True	True	True
+PW-05	IL31	ENSG00000204671	ok	True	ortholog_one2one	ENSMUSG00000029437	Il31	ensembl_id	True	True	True
+PW-05	IL31RA	ENSG00000164509	ok	True	ortholog_one2one	ENSMUSG00000050377	Il31ra	ensembl_id	True	True	True
+PW-05	IL32	ENSG00000008517	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	IL33	ENSG00000137033	ok	True	ortholog_one2one	ENSMUSG00000024810	Il33	ensembl_id	True	True	True
+PW-05	IL34	ENSG00000157368	ok	True	ortholog_one2one	ENSMUSG00000031750	Il34	ensembl_id	True	True	True
+PW-05	IL36A	ENSG00000136694	ok	True	ortholog_one2one	ENSMUSG00000026984	Il36a	ensembl_id	True	True	True
+PW-05	IL36B	ENSG00000136696	ok	True	ortholog_one2one	ENSMUSG00000026985	Il36b	ensembl_id	True	True	True
+PW-05	IL36G	ENSG00000136688	ok	True	ortholog_one2one	ENSMUSG00000044103	Il36g	ensembl_id	True	True	True
+PW-05	IL36RN	ENSG00000136695	ok	True	ortholog_one2one	ENSMUSG00000026983	Il36rn	ensembl_id	True	True	True
+PW-05	IL37	ENSG00000125571	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	IL3RA		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	IL4	ENSG00000113520	ok	True	ortholog_one2one	ENSMUSG00000000869	Il4	ensembl_id	True	True	True
+PW-05	IL4R	ENSG00000077238	ok	True	ortholog_one2one	ENSMUSG00000030748	Il4ra	ensembl_id	True	True	True
+PW-05	IL5	ENSG00000113525	ok	True	ortholog_one2one	ENSMUSG00000036117	Il5	ensembl_id	True	True	True
+PW-05	IL5RA	ENSG00000091181	ok	True	ortholog_one2one	ENSMUSG00000005364	Il5ra	ensembl_id	True	True	True
+PW-05	IL6	ENSG00000136244	ok	True	ortholog_one2one	ENSMUSG00000025746	Il6	ensembl_id	True	True	True
+PW-05	IL6R	ENSG00000160712	ok	True	ortholog_one2one	ENSMUSG00000027947	Il6ra	ensembl_id	True	True	True
+PW-05	IL6ST	ENSG00000134352	ok	True	ortholog_one2one	ENSMUSG00000021756	Il6st	ensembl_id	True	True	True
+PW-05	IL7	ENSG00000104432	ok	True	ortholog_one2one	ENSMUSG00000040329	Il7	ensembl_id	True	True	True
+PW-05	IL7R	ENSG00000168685	ok	True	ortholog_one2one	ENSMUSG00000003882	Il7r	ensembl_id	True	True	True
+PW-05	IL9	ENSG00000145839	ok	True	ortholog_one2one	ENSMUSG00000021538	Il9	ensembl_id	True	True	True
+PW-05	IL9R		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	INPP5D		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	INPPL1	ENSG00000165458	ok	True	ortholog_one2one	ENSMUSG00000032737	Inppl1	ensembl_id	True	True	True
+PW-05	IRAK1	ENSG00000184216	ok	True	ortholog_one2one	ENSMUSG00000031392	Irak1	ensembl_id	True	True	True
+PW-05	IRAK2	ENSG00000134070	ok	True	ortholog_one2one	ENSMUSG00000060477	Irak2	ensembl_id	True	True	True
+PW-05	IRAK3	ENSG00000090376	ok	True	ortholog_one2one	ENSMUSG00000020227	Irak3	ensembl_id	True	True	True
+PW-05	IRAK4	ENSG00000198001	ok	True	ortholog_one2one	ENSMUSG00000059883	Irak4	ensembl_id	True	True	True
+PW-05	IRF4	ENSG00000137265	ok	True	ortholog_one2one	ENSMUSG00000021356	Irf4	ensembl_id	True	True	True
+PW-05	IRS1	ENSG00000169047	ok	True	ortholog_one2one	ENSMUSG00000055980	Irs1	ensembl_id	True	True	True
+PW-05	IRS2	ENSG00000185950	ok	True	ortholog_one2one	ENSMUSG00000038894	Irs2	ensembl_id	True	True	True
+PW-05	ITGAM	ENSG00000169896	ok	True	ortholog_one2one	ENSMUSG00000030786	Itgam	ensembl_id	True	True	True
+PW-05	ITGAX	ENSG00000140678	ok	True	ortholog_one2one	ENSMUSG00000030789	Itgax	ensembl_id	True	True	True
+PW-05	ITGB1	ENSG00000150093	ok	True	ortholog_one2one	ENSMUSG00000025809	Itgb1	ensembl_id	True	True	True
+PW-05	ITGB2	ENSG00000160255	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	JAK1	ENSG00000162434	ok	True	ortholog_one2one	ENSMUSG00000028530	Jak1	ensembl_id	True	True	True
+PW-05	JAK2	ENSG00000096968	ok	True	ortholog_one2one	ENSMUSG00000024789	Jak2	ensembl_id	True	True	True
+PW-05	JAK3	ENSG00000105639	ok	True	ortholog_one2one	ENSMUSG00000031805	Jak3	ensembl_id	True	True	True
+PW-05	JUN	ENSG00000177606	ok	True	ortholog_one2one	ENSMUSG00000052684	Jun	ensembl_id	True	True	True
+PW-05	JUNB	ENSG00000171223	ok	True	ortholog_one2one	ENSMUSG00000052837	Junb	ensembl_id	True	True	True
+PW-05	LAMA5	ENSG00000130702	ok	True	ortholog_one2one	ENSMUSG00000015647	Lama5	ensembl_id	True	True	True
+PW-05	LBP	ENSG00000129988	ok	True	ortholog_one2one	ENSMUSG00000016024	Lbp	ensembl_id	True	True	True
+PW-05	LCK	ENSG00000182866	ok	True	ortholog_one2one	ENSMUSG00000000409	Lck	ensembl_id	True	True	True
+PW-05	LCN2	ENSG00000148346	ok	True	ortholog_one2one	ENSMUSG00000026822	Lcn2	ensembl_id	True	True	True
+PW-05	LCP1	ENSG00000136167	ok	True	ortholog_one2one	ENSMUSG00000021998	Lcp1	ensembl_id	True	True	True
+PW-05	LGALS9	ENSG00000168961	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	LIF	ENSG00000128342	ok	True	ortholog_one2one	ENSMUSG00000034394	Lif	ensembl_id	True	True	True
+PW-05	LIFR	ENSG00000113594	ok	True	ortholog_one2one	ENSMUSG00000054263	Lifr	ensembl_id	True	True	True
+PW-05	LMNB1	ENSG00000113368	ok	True	ortholog_one2one	ENSMUSG00000024590	Lmnb1	ensembl_id	True	True	True
+PW-05	LRRC14	ENSG00000160959	ok	True	ortholog_one2one	ENSMUSG00000033728	Lrrc14	ensembl_id	True	True	True
+PW-05	LYN	ENSG00000254087	ok	True	ortholog_one2one	ENSMUSG00000042228	Lyn	ensembl_id	True	True	True
+PW-05	MAOA	ENSG00000189221	ok	True	ortholog_one2one	ENSMUSG00000025037	Maoa	ensembl_id	True	True	True
+PW-05	MAP2K1	ENSG00000169032	ok	True	ortholog_one2one	ENSMUSG00000004936	Map2k1	ensembl_id	True	True	True
+PW-05	MAP2K3	ENSG00000034152	ok	True	ortholog_one2one	ENSMUSG00000018932	Map2k3	ensembl_id	True	True	True
+PW-05	MAP2K4	ENSG00000065559	ok	True	ortholog_one2one	ENSMUSG00000033352	Map2k4	ensembl_id	True	True	True
+PW-05	MAP2K6	ENSG00000108984	ok	True	ortholog_one2one	ENSMUSG00000020623	Map2k6	ensembl_id	True	True	True
+PW-05	MAP2K7	ENSG00000076984	ok	True	ortholog_one2one	ENSMUSG00000002948	Map2k7	ensembl_id	True	True	True
+PW-05	MAP3K3	ENSG00000198909	ok	True	ortholog_one2one	ENSMUSG00000020700	Map3k3	ensembl_id	True	True	True
+PW-05	MAP3K7	ENSG00000135341	ok	True	ortholog_one2one	ENSMUSG00000028284	Map3k7	ensembl_id	True	True	True
+PW-05	MAP3K8	ENSG00000107968	ok	True	ortholog_one2one	ENSMUSG00000024235	Map3k8	ensembl_id	True	True	True
+PW-05	MAPK1	ENSG00000100030	ok	True	ortholog_one2one	ENSMUSG00000063358	Mapk1	ensembl_id	True	True	True
+PW-05	MAPK10	ENSG00000109339	ok	True	ortholog_one2one	ENSMUSG00000046709	Mapk10	ensembl_id	True	True	True
+PW-05	MAPK11	ENSG00000185386	ok	True	ortholog_one2one	ENSMUSG00000053137	Mapk11	ensembl_id	True	True	True
+PW-05	MAPK14	ENSG00000112062	ok	True	ortholog_one2one	ENSMUSG00000053436	Mapk14	ensembl_id	True	True	True
+PW-05	MAPK3	ENSG00000102882	ok	True	ortholog_one2one	ENSMUSG00000063065	Mapk3	ensembl_id	True	True	True
+PW-05	MAPK7	ENSG00000166484	ok	True	ortholog_one2one	ENSMUSG00000001034	Mapk7	ensembl_id	True	True	True
+PW-05	MAPK8	ENSG00000107643	ok	True	ortholog_one2one	ENSMUSG00000021936	Mapk8	ensembl_id	True	True	True
+PW-05	MAPK9	ENSG00000050748	ok	True	ortholog_one2one	ENSMUSG00000020366	Mapk9	ensembl_id	True	True	True
+PW-05	MAPKAPK2	ENSG00000162889	ok	True	ortholog_one2one	ENSMUSG00000016528	Mapkapk2	ensembl_id	True	True	True
+PW-05	MAPKAPK3	ENSG00000114738	ok	True	ortholog_one2one	ENSMUSG00000032577	Mapkapk3	ensembl_id	True	True	True
+PW-05	MCL1	ENSG00000143384	ok	True	ortholog_one2one	ENSMUSG00000038612	Mcl1	ensembl_id	True	True	True
+PW-05	MEF2A	ENSG00000068305	ok	True	ortholog_one2one	ENSMUSG00000030557	Mef2a	ensembl_id	True	True	True
+PW-05	MEF2C	ENSG00000081189	ok	True	ortholog_one2one	ENSMUSG00000005583	Mef2c	ensembl_id	True	True	True
+PW-05	MIF		ambiguous: symbol maps to multiple Ensembl genes	False					False	False	False
+PW-05	MMP1	ENSG00000196611	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	MMP2	ENSG00000087245	ok	True	ortholog_one2one	ENSMUSG00000031740	Mmp2	ensembl_id	True	True	True
+PW-05	MMP3	ENSG00000149968	ok	True	ortholog_one2one	ENSMUSG00000043613	Mmp3	ensembl_id	True	True	True
+PW-05	MMP9	ENSG00000100985	ok	True	ortholog_one2one	ENSMUSG00000017737	Mmp9	ensembl_id	True	True	True
+PW-05	MSN	ENSG00000147065	ok	True	ortholog_one2one	ENSMUSG00000031207	Msn	ensembl_id	True	True	True
+PW-05	MTAP	ENSG00000099810	ok	True	ortholog_one2one	ENSMUSG00000062937	Mtap	ensembl_id	True	True	True
+PW-05	MUC1	ENSG00000185499	ok	True	ortholog_one2one	ENSMUSG00000042784	Muc1	ensembl_id	True	True	True
+PW-05	MYC	ENSG00000136997	ok	True	ortholog_one2one	ENSMUSG00000022346	Myc	ensembl_id	True	True	True
+PW-05	MYD88	ENSG00000172936	ok	True	ortholog_one2one	ENSMUSG00000032508	Myd88	ensembl_id	True	True	True
+PW-05	N		unmapped: no Ensembl gene for symbol	False					False	False	False
+PW-05	N4BP1	ENSG00000102921	ok	True	ortholog_one2one	ENSMUSG00000031652	N4bp1	ensembl_id	True	True	True
+PW-05	NANOG	ENSG00000111704	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	NDN		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	NFKB1	ENSG00000109320	ok	True	ortholog_one2one	ENSMUSG00000028163	Nfkb1	ensembl_id	True	True	True
+PW-05	NFKB2	ENSG00000077150	ok	True	ortholog_one2one	ENSMUSG00000025225	Nfkb2	ensembl_id	True	True	True
+PW-05	NFKBIA	ENSG00000100906	ok	True	ortholog_one2one	ENSMUSG00000021025	Nfkbia	ensembl_id	True	True	True
+PW-05	NFKBIB		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	NKIRAS1	ENSG00000197885	ok	True	ortholog_one2one	ENSMUSG00000021772	Nkiras1	ensembl_id	True	True	True
+PW-05	NKIRAS2	ENSG00000168256	ok	True	ortholog_one2one	ENSMUSG00000017837	Nkiras2	ensembl_id	True	True	True
+PW-05	NLRC5	ENSG00000140853	ok	True	ortholog_one2one	ENSMUSG00000074151	Nlrc5	ensembl_id	True	True	True
+PW-05	NLRX1	ENSG00000160703	ok	True	ortholog_one2one	ENSMUSG00000032109	Nlrx1	ensembl_id	True	True	True
+PW-05	NOD1	ENSG00000106100	ok	True	ortholog_one2one	ENSMUSG00000038058	Nod1	ensembl_id	True	True	True
+PW-05	NOD2	ENSG00000167207	ok	True	ortholog_one2one	ENSMUSG00000055994	Nod2	ensembl_id	True	True	True
+PW-05	NOS2	ENSG00000007171	ok	True	ortholog_one2one	ENSMUSG00000020826	Nos2	ensembl_id	True	True	True
+PW-05	OPRD1	ENSG00000116329	ok	True	ortholog_one2one	ENSMUSG00000050511	Oprd1	ensembl_id	True	True	True
+PW-05	OPRM1	ENSG00000112038	ok	True	ortholog_one2one	ENSMUSG00000000766	Oprm1	ensembl_id	True	True	True
+PW-05	OSM	ENSG00000099985	ok	True	ortholog_one2one	ENSMUSG00000058755	Osm	ensembl_id	True	True	True
+PW-05	OSMR	ENSG00000145623	ok	True	ortholog_one2one	ENSMUSG00000022146	Osmr	ensembl_id	True	True	True
+PW-05	P4HB	ENSG00000185624	ok	True	ortholog_one2one	ENSMUSG00000025130	P4hb	ensembl_id	True	True	True
+PW-05	PAK2	ENSG00000180370	ok	True	ortholog_one2one	ENSMUSG00000022781	Pak2	ensembl_id	True	True	True
+PW-05	PDCD4	ENSG00000150593	ok	True	ortholog_one2one	ENSMUSG00000024975	Pdcd4	ensembl_id	True	True	True
+PW-05	PELI1	ENSG00000197329	ok	True	ortholog_one2one	ENSMUSG00000020134	Peli1	ensembl_id	True	True	True
+PW-05	PELI2	ENSG00000139946	ok	True	ortholog_one2one	ENSMUSG00000021846	Peli2	ensembl_id	True	True	True
+PW-05	PELI3	ENSG00000174516	ok	True	ortholog_one2one	ENSMUSG00000024901	Peli3	ensembl_id	True	True	True
+PW-05	PIK3CA	ENSG00000121879	ok	True	ortholog_one2one	ENSMUSG00000027665	Pik3ca	ensembl_id	True	True	True
+PW-05	PIK3CB	ENSG00000051382	ok	True	ortholog_one2one	ENSMUSG00000032462	Pik3cb	ensembl_id	True	True	True
+PW-05	PIK3CD	ENSG00000171608	ok	True	ortholog_one2one	ENSMUSG00000039936	Pik3cd	ensembl_id	True	True	True
+PW-05	PIK3R1	ENSG00000145675	ok	True	ortholog_one2one	ENSMUSG00000041417	Pik3r1	ensembl_id	True	True	True
+PW-05	PIK3R2	ENSG00000105647	ok	True	ortholog_one2one	ENSMUSG00000031834	Pik3r2	ensembl_id	True	True	True
+PW-05	PIK3R3	ENSG00000117461	ok	True	ortholog_one2one	ENSMUSG00000028698	Pik3r3	ensembl_id	True	True	True
+PW-05	PIM1	ENSG00000137193	ok	True	ortholog_one2one	ENSMUSG00000024014	Pim1	ensembl_id	True	True	True
+PW-05	PITPNA	ENSG00000174238	ok	True	ortholog_one2one	ENSMUSG00000017781	Pitpna	ensembl_id	True	True	True
+PW-05	POMC	ENSG00000115138	ok	True	ortholog_one2one	ENSMUSG00000020660	Pomc	ensembl_id	True	True	True
+PW-05	POU2F1	ENSG00000143190	ok	True	ortholog_one2one	ENSMUSG00000026565	Pou2f1	ensembl_id	True	True	True
+PW-05	PPIA	ENSG00000196262	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	PPP2CA	ENSG00000113575	ok	True	ortholog_one2one	ENSMUSG00000020349	Ppp2ca	ensembl_id	True	True	True
+PW-05	PPP2CB	ENSG00000104695	ok	True	ortholog_one2one	ENSMUSG00000009630	Ppp2cb	ensembl_id	True	True	True
+PW-05	PPP2R1A	ENSG00000105568	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	PPP2R1B	ENSG00000137713	ok	True	ortholog_one2one	ENSMUSG00000032058	Ppp2r1b	ensembl_id	True	True	True
+PW-05	PPP2R5D	ENSG00000112640	ok	True	ortholog_one2one	ENSMUSG00000059409	Ppp2r5d	ensembl_id	True	True	True
+PW-05	PRKACA		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	PRTN3		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	PSMA1	ENSG00000129084	ok	True	ortholog_one2one	ENSMUSG00000030751	Psma1	ensembl_id	True	True	True
+PW-05	PSMA2	ENSG00000106588	ok	True	ortholog_one2one	ENSMUSG00000015671	Psma2	ensembl_id	True	True	True
+PW-05	PSMA3	ENSG00000100567	ok	True	ortholog_one2one	ENSMUSG00000060073	Psma3	ensembl_id	True	True	True
+PW-05	PSMA4	ENSG00000041357	ok	True	ortholog_one2one	ENSMUSG00000032301	Psma4	ensembl_id	True	True	True
+PW-05	PSMA5	ENSG00000143106	ok	True	ortholog_one2one	ENSMUSG00000068749	Psma5	ensembl_id	True	True	True
+PW-05	PSMA6	ENSG00000100902	ok	True	ortholog_one2one	ENSMUSG00000021024	Psma6	ensembl_id	True	True	True
+PW-05	PSMA7	ENSG00000101182	ok	True	ortholog_one2one	ENSMUSG00000027566	Psma7	ensembl_id	True	True	True
+PW-05	PSMB1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	PSMB2	ENSG00000126067	ok	True	ortholog_one2one	ENSMUSG00000028837	Psmb2	ensembl_id	True	True	True
+PW-05	PSMB3		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	PSMB4	ENSG00000159377	ok	True	ortholog_one2one	ENSMUSG00000005779	Psmb4	ensembl_id	True	True	True
+PW-05	PSMB5	ENSG00000100804	ok	True	ortholog_one2one	ENSMUSG00000022193	Psmb5	ensembl_id	True	True	True
+PW-05	PSMB6	ENSG00000142507	ok	True	ortholog_one2one	ENSMUSG00000018286	Psmb6	ensembl_id	True	True	True
+PW-05	PSMB7	ENSG00000136930	ok	True	ortholog_one2one	ENSMUSG00000026750	Psmb7	ensembl_id	True	True	True
+PW-05	PSMC1	ENSG00000100764	ok	True	ortholog_one2one	ENSMUSG00000021178	Psmc1	ensembl_id	True	True	True
+PW-05	PSMC2	ENSG00000161057	ok	True	ortholog_one2one	ENSMUSG00000028932	Psmc2	ensembl_id	True	True	True
+PW-05	PSMC3	ENSG00000165916	ok	True	ortholog_one2one	ENSMUSG00000002102	Psmc3	ensembl_id	True	True	True
+PW-05	PSMC4		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	PSMC5	ENSG00000087191	ok	True	ortholog_one2one	ENSMUSG00000020708	Psmc5	ensembl_id	True	True	True
+PW-05	PSMC6	ENSG00000100519	ok	True	ortholog_one2one	ENSMUSG00000021832	Psmc6	ensembl_id	True	True	True
+PW-05	PSMD1	ENSG00000173692	ok	True	ortholog_one2one	ENSMUSG00000026229	Psmd1	ensembl_id	True	True	True
+PW-05	PSMD11	ENSG00000108671	ok	True	ortholog_one2one	ENSMUSG00000017428	Psmd11	ensembl_id	True	True	True
+PW-05	PSMD12	ENSG00000197170	ok	True	ortholog_one2one	ENSMUSG00000020720	Psmd12	ensembl_id	True	True	True
+PW-05	PSMD13	ENSG00000185627	ok	True	ortholog_one2one	ENSMUSG00000025487	Psmd13	ensembl_id	True	True	True
+PW-05	PSMD14	ENSG00000115233	ok	True	ortholog_one2one	ENSMUSG00000026914	Psmd14	ensembl_id	True	True	True
+PW-05	PSMD2	ENSG00000175166	ok	True	ortholog_one2one	ENSMUSG00000006998	Psmd2	ensembl_id	True	True	True
+PW-05	PSMD3	ENSG00000108344	ok	True	ortholog_one2one	ENSMUSG00000017221	Psmd3	ensembl_id	True	True	True
+PW-05	PSMD6	ENSG00000163636	ok	True	ortholog_one2one	ENSMUSG00000021737	Psmd6	ensembl_id	True	True	True
+PW-05	PSMD7	ENSG00000103035	ok	True	ortholog_one2one	ENSMUSG00000039067	Psmd7	ensembl_id	True	True	True
+PW-05	PSMD8	ENSG00000099341	ok	True	ortholog_one2one	ENSMUSG00000030591	Psmd8	ensembl_id	True	True	True
+PW-05	PSME2		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	PTAFR	ENSG00000169403	ok	True	ortholog_one2one	ENSMUSG00000056529	Ptafr	ensembl_id	True	True	True
+PW-05	PTGS2	ENSG00000073756	ok	True	ortholog_one2one	ENSMUSG00000032487	Ptgs2	ensembl_id	True	True	True
+PW-05	PTK2B	ENSG00000120899	ok	True	ortholog_one2one	ENSMUSG00000059456	Ptk2b	ensembl_id	True	True	True
+PW-05	PTPN11	ENSG00000179295	ok	True	ortholog_one2one	ENSMUSG00000043733	Ptpn11	ensembl_id	True	True	True
+PW-05	PTPN12	ENSG00000127947	ok	True	ortholog_one2one	ENSMUSG00000028771	Ptpn12	ensembl_id	True	True	True
+PW-05	PTPN13	ENSG00000163629	ok	True	ortholog_one2one	ENSMUSG00000034573	Ptpn13	ensembl_id	True	True	True
+PW-05	PTPN14	ENSG00000152104	ok	True	ortholog_one2one	ENSMUSG00000026604	Ptpn14	ensembl_id	True	True	True
+PW-05	PTPN18	ENSG00000072135	ok	True	ortholog_one2one	ENSMUSG00000026126	Ptpn18	ensembl_id	True	True	True
+PW-05	PTPN2	ENSG00000175354	ok	True	ortholog_one2one	ENSMUSG00000024539	Ptpn2	ensembl_id	True	True	True
+PW-05	PTPN20	ENSG00000204179	ok	False	ortholog_one2one	ENSMUSG00000021940	Ptpn20	ensembl_id	True	False	True
+PW-05	PTPN23	ENSG00000076201	ok	True	ortholog_one2one	ENSMUSG00000036057	Ptpn23	ensembl_id	True	True	True
+PW-05	PTPN4	ENSG00000088179	ok	True	ortholog_one2one	ENSMUSG00000026384	Ptpn4	ensembl_id	True	True	True
+PW-05	PTPN5	ENSG00000110786	ok	True	ortholog_one2one	ENSMUSG00000030854	Ptpn5	ensembl_id	True	True	True
+PW-05	PTPN6	ENSG00000111679	ok	True	ortholog_one2one	ENSMUSG00000004266	Ptpn6	ensembl_id	True	True	True
+PW-05	PTPN7	ENSG00000143851	ok	True	ortholog_one2one	ENSMUSG00000031506	Ptpn7	ensembl_id	True	True	True
+PW-05	PTPN9	ENSG00000169410	ok	True	ortholog_one2one	ENSMUSG00000032290	Ptpn9	ensembl_id	True	True	True
+PW-05	PTPRZ1	ENSG00000106278	ok	True	ortholog_one2one	ENSMUSG00000068748	Ptprz1	ensembl_id	True	True	True
+PW-05	RAG1	ENSG00000166349	ok	True	ortholog_one2one	ENSMUSG00000061311	Rag1	ensembl_id	True	True	True
+PW-05	RAG2	ENSG00000175097	ok	True	ortholog_one2one	ENSMUSG00000032864	Rag2	ensembl_id	True	True	True
+PW-05	RALA	ENSG00000006451	ok	True	ortholog_one2one	ENSMUSG00000008859	Rala	ensembl_id	True	True	True
+PW-05	RAP1B	ENSG00000127314	ok	True	ortholog_one2one	ENSMUSG00000052681	Rap1b	ensembl_id	True	True	True
+PW-05	RAPGEF1	ENSG00000107263	ok	True	ortholog_one2one	ENSMUSG00000039844	Rapgef1	ensembl_id	True	True	True
+PW-05	RBX1	ENSG00000100387	ok	True	ortholog_one2one	ENSMUSG00000022400	Rbx1	ensembl_id	True	True	True
+PW-05	RELA	ENSG00000173039	ok	True	ortholog_one2one	ENSMUSG00000024927	Rela	ensembl_id	True	True	True
+PW-05	RHOU		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	RIPK2	ENSG00000104312	ok	True	ortholog_one2one	ENSMUSG00000041135	Ripk2	ensembl_id	True	True	True
+PW-05	RORA	ENSG00000069667	ok	True	ortholog_one2one	ENSMUSG00000032238	Rora	ensembl_id	True	True	True
+PW-05	RORC	ENSG00000143365	ok	True	ortholog_one2one	ENSMUSG00000028150	Rorc	ensembl_id	True	True	True
+PW-05	RPLP0	ENSG00000089157	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	RPS27A	ENSG00000143947	ok	True	ortholog_one2one	ENSMUSG00000020460	Rps27a	ensembl_id	True	True	True
+PW-05	RPS6KA1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	RPS6KA2	ENSG00000071242	ok	True	ortholog_one2one	ENSMUSG00000023809	Rps6ka2	ensembl_id	True	True	True
+PW-05	RPS6KA3	ENSG00000177189	ok	True	ortholog_one2one	ENSMUSG00000031309	Rps6ka3	ensembl_id	True	True	True
+PW-05	RPS6KA5	ENSG00000100784	ok	True	ortholog_one2one	ENSMUSG00000021180	Rps6ka5	ensembl_id	True	True	True
+PW-05	S100A12	ENSG00000163221	ok	True	no mouse ortholog in Compara				False	True	False
+PW-05	S100B	ENSG00000160307	ok	True	ortholog_one2one	ENSMUSG00000033208	S100b	ensembl_id	True	True	True
+PW-05	S1PR1	ENSG00000170989	ok	True	ortholog_one2one	ENSMUSG00000045092	S1pr1	ensembl_id	True	True	True
+PW-05	SAA1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	SDC1	ENSG00000115884	ok	True	ortholog_one2one	ENSMUSG00000020592	Sdc1	ensembl_id	True	True	True
+PW-05	SEM1	ENSG00000127922	ok	False	no mouse ortholog in Compara				False	False	False
+PW-05	SERPINB2	ENSG00000197632	ok	True	ortholog_one2one	ENSMUSG00000062345	Serpinb2	ensembl_id	True	True	True
+PW-05	SHC1	ENSG00000160691	ok	True	ortholog_one2one	ENSMUSG00000042626	Shc1	ensembl_id	True	True	True
+PW-05	SIGIRR	ENSG00000185187	ok	True	ortholog_one2one	ENSMUSG00000025494	Sigirr	ensembl_id	True	True	True
+PW-05	SKP1	ENSG00000113558	ok	True	ortholog_one2one	ENSMUSG00000036309	Skp1	ensembl_id	True	True	True
+PW-05	SMAD3	ENSG00000166949	ok	True	ortholog_one2one	ENSMUSG00000032402	Smad3	ensembl_id	True	True	True
+PW-05	SMARCA4	ENSG00000127616	ok	True	ortholog_one2one	ENSMUSG00000032187	Smarca4	ensembl_id	True	True	True
+PW-05	SNAP25	ENSG00000132639	ok	True	ortholog_one2one	ENSMUSG00000027273	Snap25	ensembl_id	True	True	True
+PW-05	SNRPA1	ENSG00000131876	ok	True	ortholog_one2one	ENSMUSG00000030512	Snrpa1	ensembl_id	True	True	True
+PW-05	SOCS1	ENSG00000185338	ok	False	ortholog_one2one	ENSMUSG00000038037	Socs1	ensembl_id	True	False	True
+PW-05	SOCS2	ENSG00000120833	ok	True	ortholog_one2one	ENSMUSG00000020027	Socs2	ensembl_id	True	True	True
+PW-05	SOCS3	ENSG00000184557	ok	True	ortholog_one2one	ENSMUSG00000053113	Socs3	ensembl_id	True	True	True
+PW-05	SOCS5	ENSG00000171150	ok	True	ortholog_one2one	ENSMUSG00000037104	Socs5	ensembl_id	True	True	True
+PW-05	SOD1	ENSG00000142168	ok	True	ortholog_one2one	ENSMUSG00000022982	Sod1	ensembl_id	True	True	True
+PW-05	SOD2	ENSG00000291237	ok	True	ortholog_one2one	ENSMUSG00000006818	Sod2	ensembl_id	True	True	True
+PW-05	SOS1	ENSG00000115904	ok	True	ortholog_one2one	ENSMUSG00000024241	Sos1	ensembl_id	True	True	True
+PW-05	SOS2	ENSG00000100485	ok	True	ortholog_one2one	ENSMUSG00000034801	Sos2	ensembl_id	True	True	True
+PW-05	SOX2	ENSG00000181449	ok	True	ortholog_one2one	ENSMUSG00000074637	Sox2	ensembl_id	True	True	True
+PW-05	SQSTM1		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	STAT1	ENSG00000115415	ok	True	ortholog_one2one	ENSMUSG00000026104	Stat1	ensembl_id	True	True	True
+PW-05	STAT2	ENSG00000170581	ok	True	ortholog_one2one	ENSMUSG00000040033	Stat2	ensembl_id	True	True	True
+PW-05	STAT3	ENSG00000168610	ok	True	ortholog_one2one	ENSMUSG00000004040	Stat3	ensembl_id	True	True	True
+PW-05	STAT4	ENSG00000138378	ok	True	ortholog_one2one	ENSMUSG00000062939	Stat4	ensembl_id	True	True	True
+PW-05	STAT5A	ENSG00000126561	ok	True	ortholog_one2one	ENSMUSG00000004043	Stat5a	ensembl_id	True	True	True
+PW-05	STAT5B	ENSG00000173757	ok	True	ortholog_one2one	ENSMUSG00000020919	Stat5b	ensembl_id	True	True	True
+PW-05	STAT6	ENSG00000166888	ok	True	ortholog_one2one	ENSMUSG00000002147	Stat6	ensembl_id	True	True	True
+PW-05	STX1A	ENSG00000106089	ok	True	ortholog_one2one	ENSMUSG00000007207	Stx1a	ensembl_id	True	True	True
+PW-05	STX3	ENSG00000166900	ok	True	ortholog_one2one	ENSMUSG00000041488	Stx3	ensembl_id	True	True	True
+PW-05	STX4	ENSG00000103496	ok	True	ortholog_one2one	ENSMUSG00000030805	Stx4a	ensembl_id	True	True	True
+PW-05	STXBP2	ENSG00000076944	ok	True	ortholog_one2one	ENSMUSG00000004626	Stxbp2	ensembl_id	True	True	True
+PW-05	SYK	ENSG00000165025	ok	True	ortholog_one2one	ENSMUSG00000021457	Syk	ensembl_id	True	True	True
+PW-05	TAB1	ENSG00000100324	ok	True	ortholog_one2one	ENSMUSG00000022414	Tab1	ensembl_id	True	True	True
+PW-05	TAB2	ENSG00000055208	ok	True	ortholog_one2one	ENSMUSG00000015755	Tab2	ensembl_id	True	True	True
+PW-05	TAB3	ENSG00000157625	ok	True	ortholog_one2one	ENSMUSG00000035476	Tab3	ensembl_id	True	True	True
+PW-05	TALDO1	ENSG00000177156	ok	True	ortholog_one2one	ENSMUSG00000025503	Taldo1	ensembl_id	True	True	True
+PW-05	TBK1	ENSG00000183735	ok	True	ortholog_one2one	ENSMUSG00000020115	Tbk1	ensembl_id	True	True	True
+PW-05	TCP1	ENSG00000120438	ok	True	ortholog_one2one	ENSMUSG00000068039	Tcp1	ensembl_id	True	True	True
+PW-05	TEC	ENSG00000135605	ok	True	ortholog_one2one	ENSMUSG00000029217	Tec	ensembl_id	True	True	True
+PW-05	TGFB1	ENSG00000105329	ok	True	ortholog_one2one	ENSMUSG00000002603	Tgfb1	ensembl_id	True	True	True
+PW-05	TIFA	ENSG00000145365	ok	True	ortholog_one2one	ENSMUSG00000046688	Tifa	ensembl_id	True	True	True
+PW-05	TIMP1	ENSG00000102265	ok	True	ortholog_one2one	ENSMUSG00000001131	Timp1	ensembl_id	True	True	True
+PW-05	TNF		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	TNFRSF1A	ENSG00000067182	ok	True	ortholog_one2one	ENSMUSG00000030341	Tnfrsf1a	ensembl_id	True	True	True
+PW-05	TNFRSF1B	ENSG00000028137	ok	True	ortholog_one2one	ENSMUSG00000028599	Tnfrsf1b	ensembl_id	True	True	True
+PW-05	TNIP2	ENSG00000168884	ok	True	ortholog_one2one	ENSMUSG00000059866	Tnip2	ensembl_id	True	True	True
+PW-05	TOLLIP		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	TP53	ENSG00000141510	ok	True	ortholog_one2one	ENSMUSG00000059552	Trp53	ensembl_id	True	True	True
+PW-05	TRAF2	ENSG00000127191	ok	True	ortholog_one2one	ENSMUSG00000026942	Traf2	ensembl_id	True	True	True
+PW-05	TRAF6	ENSG00000175104	ok	True	ortholog_one2one	ENSMUSG00000027164	Traf6	ensembl_id	True	True	True
+PW-05	TSLP	ENSG00000145777	ok	True	ortholog_one2one	ENSMUSG00000024379	Tslp	ensembl_id	True	True	True
+PW-05	TWIST1	ENSG00000122691	ok	True	ortholog_one2one	ENSMUSG00000035799	Twist1	ensembl_id	True	True	True
+PW-05	TXLNA	ENSG00000084652	ok	True	ortholog_one2one	ENSMUSG00000053841	Txlna	ensembl_id	True	True	True
+PW-05	TYK2	ENSG00000105397	ok	True	ortholog_one2one	ENSMUSG00000032175	Tyk2	ensembl_id	True	True	True
+PW-05	UBA52	ENSG00000221983	ok	True	non-one-to-one: ortholog_one2many				False	True	False
+PW-05	UBB	ENSG00000170315	ok	True	ortholog_one2one	ENSMUSG00000019505	Ubb	ensembl_id	True	True	True
+PW-05	UBC	ENSG00000150991	ok	False	ortholog_one2one	ENSMUSG00000008348	Ubc	ensembl_id	True	False	True
+PW-05	UBE2N	ENSG00000177889	ok	True	ortholog_one2one	ENSMUSG00000074781	Ube2n	ensembl_id	True	True	True
+PW-05	UBE2V1	ENSG00000244687	ok	True	ortholog_one2one	ENSMUSG00000078923	Ube2v1	ensembl_id	True	True	True
+PW-05	USP14	ENSG00000101557	ok	True	ortholog_one2one	ENSMUSG00000047879	Usp14	ensembl_id	True	True	True
+PW-05	USP18	ENSG00000184979	ok	True	ortholog_one2one	ENSMUSG00000030107	Usp18	ensembl_id	True	True	True
+PW-05	VAMP2	ENSG00000220205	ok	True	ortholog_one2one	ENSMUSG00000020894	Vamp2	ensembl_id	True	True	True
+PW-05	VAMP7		ambiguous: symbol maps to multiple Ensembl genes	True					False	True	False
+PW-05	VAV1	ENSG00000141968	ok	True	ortholog_one2one	ENSMUSG00000034116	Vav1	ensembl_id	True	True	True
+PW-05	VCAM1	ENSG00000162692	ok	True	ortholog_one2one	ENSMUSG00000027962	Vcam1	ensembl_id	True	True	True
+PW-05	VEGFA	ENSG00000112715	ok	True	ortholog_one2one	ENSMUSG00000023951	Vegfa	ensembl_id	True	True	True
+PW-05	VIM	ENSG00000026025	ok	True	ortholog_one2one	ENSMUSG00000026728	Vim	ensembl_id	True	True	True
+PW-05	VRK3	ENSG00000105053	ok	True	ortholog_one2one	ENSMUSG00000002205	Vrk3	ensembl_id	True	True	True
+PW-05	YES1	ENSG00000176105	ok	True	ortholog_one2one	ENSMUSG00000014932	Yes1	ensembl_id	True	True	True
+PW-05	YWHAZ	ENSG00000164924	ok	True	ortholog_one2one	ENSMUSG00000022285	Ywhaz	ensembl_id	True	True	True
+PW-05	ZEB1	ENSG00000148516	ok	True	ortholog_one2one	ENSMUSG00000024238	Zeb1	ensembl_id	True	True	True
+PW-06	BMP4	ENSG00000125378	ok	True	ortholog_one2one	ENSMUSG00000021835	Bmp4	ensembl_id	True	True	True
+PW-06	SCX	ENSG00000260428	ok	False	ortholog_one2one	ENSMUSG00000034161	Scx	ensembl_id	True	False	True
