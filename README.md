@@ -3,7 +3,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.6
+December 3, 2026 · Version 1.7
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
@@ -145,6 +145,8 @@ The supplementary [proposed research protocol](protocol.md) and [draft questionn
 
 Research must avoid blaming parents or patients. Many exposures are involuntary or historically unrecognized. Statistical associations cannot establish individual responsibility. Protect privacy, obtain appropriate consent and communicate uncertainty. The hypothesis must not invalidate diagnoses, deny care or discourage necessary medication or vaccination.
 
+The [preliminary evidence inventory](evidence-appraisal.md) and [independent review plan](external-review.md) document remaining appraisal and submission requirements.
+
 ## 16. Limitations
 
 This is a narrative hypothesis paper without a formal search protocol or risk-of-bias assessment. Direct prenatal exposure evidence specific to hEDS/HSD is lacking in the reviewed material. Indirect tissue studies, proxy measures, preliminary genomic findings, sex-related ascertainment, confounding, recall bias and uncertain human epigenetic inheritance limit inference. The infection and placental sections require dedicated literature review. A comprehensive bibliographic audit, literature search and full-text appraisal remain outstanding.
@@ -181,7 +183,7 @@ Selected literature for the December 2026 revision; bibliographic and full-text 
 
 19. Gensemer et al. KLK15 alters connective tissues in hypermobile Ehlers-Danlos syndrome. iScience. 2025;28:113343. https://doi.org/10.1016/j.isci.2025.113343
 20. Daylor et al. Defining the Chronic Complexities of hEDS and HSD: A Global Survey of Diagnostic Challenges, Life-Long Comorbidities, and Unmet Needs. J Clin Med. 2025;14:5636. https://doi.org/10.3390/jcm14165636
-21. Pearson et al. Understanding Comorbidities in Hypermobile Ehlers-Danlos Syndrome: Could a Viral Infection Lead to a Diagnosis? medRxiv. 2025 (preprint). https://doi.org/10.1101/2025.10.22.25338573
+21. Pearson et al. Understanding Comorbidities in Hypermobile Ehlers-Danlos Syndrome: Could a Viral Infection Unmask the Disorder? medRxiv. 2026 (revised preprint, v2; originally 2025). https://www.medrxiv.org/content/10.1101/2025.10.22.25338573v2
 
 ## Declarations
 
