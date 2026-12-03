@@ -1,5 +1,8 @@
 # Revision history
 
+## 1.3 — 2026-12-03
+Added December 2026 classification context and sources; distinguished clinical grouping from etiological uniformity; recommended preservation of historical diagnoses and phenotype-level data. Clarified outstanding bibliography audit.
+
 ## 1.2 — 2026-12-03
 Expanded paternal and maternal preconception exposure framework, distinguished germline and direct exposure pathways, added two literature references and refined exposure data collection. No causal claim for hEDS/HSD.
 
