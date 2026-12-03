@@ -83,3 +83,17 @@ Targeted web searches: maternal inflammation fetal extracellular matrix collagen
 | Maternal infection produces persistent offspring ligament laxity or hEDS via cytokine signaling | Untested hypothesis in retrieved sources | No direct test identified in this targeted batch. Need maternal exposure, placental mediation, fetal tendon mechanics and longitudinal offspring outcomes in same study. |
 
 Four candidate publications, not yet numbered in manuscripts. Do not infer a universal direction of mechanical effects or equate storage modulus with tensile strength. Earlier audit entries have not been independently reverified in this batch.
+
+## Seventh appraisal batch — epigenetic regulation and persistence (2026-12-03)
+
+Targeted web query: prenatal exposure persistent tendon extracellular matrix offspring epigenetic DNA methylation tendon mechanical properties developmental programming. Publisher article excerpts and PubMed records retrieved; not systematic or formal full-text risk-of-bias appraisal.
+
+| Claim | Classification | Source and limitations |
+|---|---|---|
+| Tendon maturation involves coordinated transcriptional and chromatin accessibility changes | Direct developmental animal evidence; indirect for hEDS | Dingwall HL et al. PLoS Genet. 2025;21:e1011902. https://doi.org/10.1371/journal.pgen.1011902 ; PMID 41252420. Mouse postnatal RNA-seq and ATAC-seq, not prenatal environmental exposure. |
+| Early tendon matrix disturbances necessarily persist into later mechanical dysfunction | Counterevidence to universal persistence | Same Dingwall study: conditional postnatal Yap1 deletion altered early collagen expression and organization but not later gross ultrastructure or mechanics. Does not exclude persistence under other conditions. |
+| Some prenatal exposure-associated DNA methylation signatures persist | Indirect review evidence | DNA methylation as a biomarker of prenatal exposures: current challenges and opportunities. Environmental Epigenetics 2026;12:dvag006. https://doi.org/10.1093/eep/dvag006 . Persistence varies by locus, exposure, tissue and age; surrogate tissue concordance uncertain. |
+| Prenatal chemical exposures are associated with methylation differences | Indirect review evidence | Prenatal chemical exposures and the methylome: current evidence and opportunities for environmental epigenetics. 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11622816/ . Exposure biomarkers need not be causal mediators. |
+| Prenatal exposure causes persistent epigenetically mediated tendon dysfunction in human hEDS/HSD | Untested hypothesis in retrieved records | No direct test retrieved. Require longitudinal target-tissue measurements, genotype and cell composition controls, functional endpoints and tests of recovery; distinguish exposure biomarkers from mediators and consequences. |
+
+Three candidate sources, not yet numbered in manuscripts. Earlier batches were not independently reverified. The Dingwall dataset GSE272888 is a potential reference for normal mouse postnatal tendon maturation, not an hEDS or prenatal exposure dataset. No original data analysis performed.
