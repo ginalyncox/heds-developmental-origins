@@ -69,3 +69,17 @@ Targeted searches: embryonic tendon development TGF beta signaling tendon progen
 | Maternal endocrine disruption or inflammation causes offspring hEDS through these pathways | Untested hypothesis | No direct evidence identified in retrieved records. Endocrine-disrupting chemical-specific and maternal cytokine developmental studies remain outstanding. No clinical medication or supplementation recommendations. |
 
 Six candidate sources, not numbered in either manuscript. Earlier audit claims without independently retrievable records remain provisional. Distinguish cell identity, collagen synthesis, posttranslational modification, cross-linking and turnover; measure each separately.
+
+## Sixth appraisal batch — inflammatory signaling and fetal connective tissue (2026-12-03)
+
+Targeted web searches: maternal inflammation fetal extracellular matrix collagen tendon ligament development IL-6 fetal sheep chorioamnionitis collagen; IL-1 beta tendon embryonic development inflammation collagen fetal tendon healing matrix metalloproteinase. PubMed records and open-access excerpts inspected; not a systematic search or formal risk-of-bias assessment.
+
+| Claim | Classification | Evidence and limitations |
+|---|---|---|
+| IL-1beta alters fetal tendon cell phenotype and construct mechanics | Direct in vitro evidence; indirect for prenatal hEDS | McClellan et al. 2019, https://pmc.ncbi.nlm.nih.gov/articles/PMC6391488/ . Equine fetal and adult tenocytes in collagen gels showed reduced contraction and storage modulus; embryonic stem cell-derived tenocytes were relatively resistant. No maternal exposure, intact fetal tendon or persistent offspring outcome tested. |
+| Inflammatory responses differ by developmental stage | Direct in vitro evidence; counterevidence to universal embryonic vulnerability | Li et al. 2019, https://doi.org/10.1111/nyas.14013 ; https://pubmed.ncbi.nlm.nih.gov/30815893/ . Mouse E15 and P7 tendon cells; IL-6 mRNA and protein respectively 12.5 and 3.1 times higher in treated P7 than E15 cultures. Acute cytokine exposure, not gestational infection. |
+| Intra-amniotic inflammation alters fetal membrane collagen organization | Direct animal evidence; indirect for offspring musculoskeletal outcomes | https://pubmed.ncbi.nlm.nih.gov/26156854/ . Sheep LPS experiment, 5–7 animals/group; heterogeneous collagen staining and trend toward decreased COL5A1 mRNA. Fetal membranes, not tendons; trend not established significant effect. LPS is not live viral infection. |
+| Fetal tendon repair depends on developmental stage | Direct experimental evidence | https://doi.org/10.1038/s41598-023-35408-w ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10264358/ . Chick embryo injury models; earlier stage recovered mechanics more fully than later stage. Injury and repair, not maternal immune activation. |
+| Maternal infection produces persistent offspring ligament laxity or hEDS via cytokine signaling | Untested hypothesis in retrieved sources | No direct test identified in this targeted batch. Need maternal exposure, placental mediation, fetal tendon mechanics and longitudinal offspring outcomes in same study. |
+
+Four candidate publications, not yet numbered in manuscripts. Do not infer a universal direction of mechanical effects or equate storage modulus with tensile strength. Earlier audit entries have not been independently reverified in this batch.
