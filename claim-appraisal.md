@@ -39,3 +39,17 @@ Targeted web search: developmental exposure tendon collagen lysyl oxidase embryo
 | Common prenatal exposures cause persistent LOX-mediated ligament laxity or hEDS in humans | Untested hypothesis in retrieved sources | No direct human evidence identified in this targeted search. Distinguish modulus, ultimate strength, strain, cross-link density, tissue type and developmental timing. |
 
 Candidate sources not yet numbered in manuscripts. The 2013 and 2018 studies share a research lineage; do not count them as independent replication. No new KLK15-specific environmental evidence established in this batch.
+
+## Fourth appraisal batch — physiological regulators of collagen maturation (2026-12-03)
+
+Actual targeted web query: copper deficiency maternal fetal connective tissue lysyl oxidase collagen crosslinking animal developmental study hypoxia lysyl oxidase tendon. PubMed abstracts and open-access article excerpts retrieved; no systematic search or full-text risk-of-bias assessment.
+
+| Claim | Classification | Source and limitations |
+|---|---|---|
+| Copper availability regulates LOX activity and collagen/elastin maturation | Direct biochemical and animal evidence; indirect for hEDS | Harris et al. 1980, Copper and the synthesis of elastin and collagen. https://pubmed.ncbi.nlm.nih.gov/6110524/ ; DOI 10.1002/9780470720622.ch9. Not a prenatal hEDS study. |
+| Dietary copper deficiency can impair connective tissue network integrity despite detectable collagen and LOX | Direct animal evidence; indirect for hEDS | Alteration of the connective tissue network of striated muscle in copper deficient rats. https://pubmed.ncbi.nlm.nih.gov/2868128/ . Skeletal/cardiac muscle, not developing ligaments or human offspring. |
+| Hypoxia necessarily reduces connective tissue stiffness | Counterevidence to universal directional claim | Developing functional musculoskeletal tissues through hypoxia and lysyl oxidase-induced collagen cross-linking. PNAS 2014;111:E4832–E4841. https://doi.org/10.1073/pnas.1414271111 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4234579/ . Experimental hypoxia enhanced cross-linking 1.4–6.4 fold and tensile properties 1.3–2.2 fold across studied tissues. Not evidence of prenatal hypoxia effects in humans. |
+| Tendon cross-linking has multiple potential physiological regulators | Indirect review evidence | Regulators of collagen crosslinking in developing and adult tendons. 2022. https://pubmed.ncbi.nlm.nih.gov/35380167/ . Review identifies mechanical signaling, hormones, TGF-beta and hypoxia; limited developmental understanding. |
+| Maternal copper deficiency, hypoxia or endocrine disruption causes offspring hEDS/HSD through LOX | Untested hypothesis in retrieved sources | No direct human prenatal hEDS evidence retrieved in this targeted search. No supplementation or clinical intervention inference. |
+
+Model implication: do not prespecify universal reductions in stiffness. Measure cross-link composition, enzyme activity, modulus, strength and strain separately; consider dose, timing, tissue and genotype. These four sources are candidates, not yet added to manuscript bibliography. Endocrine-disruptor and inflammatory exposure-specific primary evidence remains to be investigated.
