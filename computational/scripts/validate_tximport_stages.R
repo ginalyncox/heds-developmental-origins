@@ -1,0 +1,13 @@
+suppressMessages(library(tximport))
+qdir <- "/tmp/bg/mouse_suppl"
+files <- sort(list.files(qdir, pattern = "quant.sf.gz$", full.names = TRUE))
+names(files) <- sub("_.*", "", basename(files))
+tx2gene <- read.delim(gzfile("/home/hatch/workspace/beyond-genetics-data/GSE272888/tx2gene_gencode_M25.tsv.gz"), stringsAsFactors = FALSE)
+txi_no <- tximport(files, type = "salmon", tx2gene = tx2gene, countsFromAbundance = "no", ignoreTxVersion = TRUE, dropInfReps = TRUE)
+txi_ls <- tximport(files, type = "salmon", tx2gene = tx2gene, countsFromAbundance = "lengthScaledTPM", ignoreTxVersion = TRUE, dropInfReps = TRUE)
+write.csv(txi_no$counts, "/tmp/pw/r_stage_counts_raw.csv")
+write.csv(txi_no$abundance, "/tmp/pw/r_stage_abundance.csv")
+write.csv(txi_no$length, "/tmp/pw/r_stage_length.csv")
+write.csv(txi_ls$counts, "/tmp/pw/r_stage_counts_lsTPM.csv")
+cat("stage matrices written:", nrow(txi_no$counts), "genes\n")
+cat("sessionInfo:\n"); print(sessionInfo())

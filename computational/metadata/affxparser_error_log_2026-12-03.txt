@@ -1,0 +1,7 @@
+R 4.6.2 | tximport 1.42.0 | edgeR 5.0.0 | limma 4.0.0 | affxparser 1.86.0 
+reading in files with read.delim (install 'readr' package for speed up)
+Error in readInfRepFish(x, type) : 
+  importing inferential replicates for Salmon or Sailfish requires package `jsonlite`.
+  to skip this step, set dropInfReps=TRUE
+Calls: tximport -> infRepImporter -> readInfRepFish
+Execution halted
