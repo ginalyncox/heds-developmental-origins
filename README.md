@@ -3,13 +3,13 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.1
+December 3, 2026 · Version 1.2
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
 ## Plain-language summary
 
-Hypermobile Ehlers-Danlos syndrome (hEDS) has long been considered an inherited connective tissue disorder, yet researchers have not established a single genetic cause explaining the broader affected population. This paper explores whether conditions experienced before birth—including viral infections, maternal inflammation, chemical exposures, medications, nutritional conditions and hormonal changes—could influence connective tissue development throughout life. Experimental research demonstrates that prenatal conditions can alter extracellular matrix development, although no specific prenatal exposure has been established as a cause of hEDS or hypermobility spectrum disorder (HSD). Rather than rejecting genetics, this paper proposes investigating interactions between inherited susceptibility and developmental influences, potentially explaining differences in symptoms, severity and familial patterns.
+Hypermobile Ehlers-Danlos syndrome (hEDS) has long been considered an inherited connective tissue disorder, yet researchers have not established a single genetic cause explaining the broader affected population. This paper explores whether parental exposures before conception and conditions experienced before birth—including viral infections, maternal inflammation, chemical exposures, medications, nutritional conditions and hormonal changes—could influence connective tissue development throughout life. Experimental research demonstrates that prenatal conditions can alter extracellular matrix development, although no specific prenatal exposure has been established as a cause of hEDS or hypermobility spectrum disorder (HSD). Rather than rejecting genetics, this paper proposes investigating interactions between inherited susceptibility and developmental influences, potentially explaining differences in symptoms, severity and familial patterns.
 
 ## Author's note
 
@@ -17,9 +17,9 @@ As someone living with hEDS, I have a personal interest in understanding its bio
 
 ## Abstract
 
-Familial aggregation and twin studies support inherited susceptibility to joint hypermobility, while emerging genomic investigations suggest genetic heterogeneity. Experimental studies demonstrate that prenatal conditions can alter collagen regulation and extracellular matrix (ECM) remodeling. These findings motivate investigation of prenatal environmental influences, including infection and maternal immune activation, but do not establish causation in hEDS or HSD. Documented paternal transmission and genetic associations argue against a universal exclusively maternal environmental explanation. A multifactorial developmental model and research framework are proposed.
+Familial aggregation and twin studies support inherited susceptibility to joint hypermobility, while emerging genomic investigations suggest genetic heterogeneity. Experimental studies demonstrate that prenatal conditions can alter collagen regulation and extracellular matrix (ECM) remodeling. These findings motivate investigation of parental preconception and prenatal environmental influences, including infection and maternal immune activation, but do not establish causation in hEDS or HSD. Documented paternal transmission and genetic associations argue against a universal exclusively maternal environmental explanation. A multifactorial developmental model and research framework are proposed.
 
-**Keywords:** hEDS; HSD; developmental origins of health and disease; prenatal exposure; viral infection; maternal immune activation; extracellular matrix; epigenetics; gene–environment interaction.
+**Keywords:** hEDS; HSD; developmental origins of health and disease; preconception exposure; paternal exposure; prenatal exposure; viral infection; maternal immune activation; extracellular matrix; epigenetics; gene–environment interaction.
 
 ## 1. Introduction and scope
 
@@ -31,7 +31,7 @@ The 2017 clinical framework and GeneReviews describe hEDS as a heritable conditi
 
 ## 3. Developmental hypothesis
 
-Prenatal environmental and maternal physiological influences may alter connective tissue development, organization or regulation, potentially contributing to a lifelong phenotype resembling hEDS or HSD.
+Parental preconception exposures, prenatal environmental conditions and maternal physiological influences may alter connective tissue development, organization or regulation, potentially contributing to a lifelong phenotype resembling hEDS or HSD.
 
 | Category | Candidate influences |
 |---|---|
@@ -72,7 +72,9 @@ Familial patterns consistent with autosomal dominant inheritance are described i
 
 When a pregnant F0 individual is exposed, the F1 fetus and developing F2 germ cells may also be exposed. F3 is the first generation not directly exposed under this scenario, assuming no subsequent exposure. Familial patterns across three generations do not establish either Mendelian inheritance or transgenerational epigenetic inheritance.
 
-DNA methylation, histone modification and noncoding RNA may influence regulation. Persistent human germline transmission of exposure-induced connective tissue abnormalities remains unestablished. Paternal preconception exposures may also influence sperm integrity or regulation and warrant exploratory investigation.
+Paternal preconception exposure is a distinct developmental pathway. Toxicants may affect sperm DNA integrity, chromatin, DNA methylation or noncoding RNA, potentially influencing embryonic regulation after fertilization. A 2019 review describes mouse studies linking paternal dioxin exposure to placental dysfunction and adverse pregnancy outcomes [10]. A 2026 review of human studies reports possible associations for certain phthalates, but limited or inconsistent evidence for several other endocrine disruptors [11]. Neither establishes a connection to hEDS/HSD.
+
+Paternal exposure can also result in direct maternal exposure through contaminated clothing, equipment or household environments; this is distinct from sperm-mediated effects. For an exposed nonpregnant F0 father, F1 develops from an exposed germ cell and F2 is the first generation not directly exposed under the conventional definition, assuming no further exposure. Persistent human germline transmission of exposure-induced connective tissue abnormalities remains unestablished.
 
 ## 9. Evidence supporting inherited susceptibility
 
@@ -80,9 +82,9 @@ A 2025 GWAS preprint involving 1,815 cases and 5,008 controls reported associati
 
 ## 10. Multifactorial developmental model
 
-The proposed model incorporates inherited susceptibility, prenatal exposure, maternal physiology, placental function, developmental regulation and postnatal modification.
+The proposed model incorporates inherited susceptibility, parental preconception exposure, prenatal exposure, maternal physiology, placental function, developmental regulation and postnatal modification.
 
-**Conceptual pathway:** prenatal influences → maternal or placental response → altered fetal signaling → ECM development → tissue properties → clinical expression.
+**Conceptual pathway:** parental preconception influences (including sperm-mediated effects) and prenatal influences → embryonic, maternal or placental response → altered fetal signaling → ECM development → tissue properties → clinical expression.
 
 Genetic susceptibility may modify any stage. Postnatal infection, inflammation, hormonal changes and injury may modify symptoms without causing the original developmental phenotype. Genetic, developmental, mixed and unresolved etiological subgroups are hypothetical research constructs, not validated diagnoses.
 
@@ -92,7 +94,7 @@ Collagen synthesis, cross-linking, ECM turnover, fibroblast differentiation and 
 
 ## 12. Proposed research framework
 
-The primary question is whether prenatal influences contribute to symptomatic hypermobility independently of or through interaction with inherited susceptibility.
+The primary question is whether parental preconception and prenatal influences contribute to symptomatic hypermobility independently of or through interaction with inherited susceptibility.
 
 1. Compare maternal and paternal transmission with appropriate denominators and adjustment for sex and ascertainment.
 2. Compare full siblings and maternal and paternal half-siblings, accounting for pregnancy-specific conditions and shared genetics.
@@ -101,7 +103,7 @@ The primary question is whether prenatal influences contribute to symptomatic hy
 5. Compare documented maternal infection and immune activation by timing, severity, treatment and placental markers, adjusting for confounding.
 6. Test gene–environment interactions with prespecified analyses, adequate power, multiple-testing correction and replication.
 7. Develop experimental models measuring ligament and tendon mechanics, joint laxity, collagen organization and cross-linking.
-8. Investigate multigenerational exposure histories using historical records and biological measurements.
+8. Investigate multigenerational exposure histories using historical records and biological measurements; compare paternal and maternal exposure windows, sperm biomarkers where available, and offspring connective tissue outcomes.
 9. Analyze placental and cord-blood biobanks linked to longitudinal offspring phenotypes.
 10. Follow childhood hypermobility prospectively to distinguish developmental origins from postnatal symptom modification.
 
@@ -113,7 +115,7 @@ Future criteria may affect ascertainment and cohort comparability. Researchers s
 
 ## 14. Recommended data collection
 
-Collect maternal pregnancy infections, fever, inflammatory conditions, medications, nutrition, metabolic conditions, smoking, pollutants, placental complications and occupational exposure; paternal preconception exposure and health histories; offspring birth characteristics, milestones, early mobility, injuries, symptom onset and postnatal illness; family histories; and standardized mobility, functional, genomic, epigenetic and ECM measurements. Avoid implying that any recorded exposure caused an individual's condition.
+Collect maternal pregnancy infections, fever, inflammatory conditions, medications, nutrition, metabolic conditions, smoking, pollutants, placental complications and occupational exposure; paternal preconception exposure and health histories, including occupational agents, timing, duration, dose proxies, smoking, and take-home exposure; maternal preconception exposure histories; offspring birth characteristics, milestones, early mobility, injuries, symptom onset and postnatal illness; family histories; and standardized mobility, functional, genomic, epigenetic and ECM measurements. Avoid implying that any recorded exposure caused an individual's condition.
 
 ## 15. Ethics
 
@@ -125,7 +127,7 @@ This is a narrative hypothesis paper without a formal search protocol or risk-of
 
 ## 17. Conclusion
 
-The available evidence does not support a universal explanation in which hEDS merely appears genetic because of prenatal environmental transmission. Inherited susceptibility is supported, while developmental influences remain plausible research candidates. Viral infections, maternal immune activation and other prenatal conditions warrant investigation as potential contributors or modifiers, not established causes. Prospective epidemiology, family studies, genomic and epigenetic investigations and experimental models directly examining connective tissue mechanics are needed.
+The available evidence does not support a universal explanation in which hEDS merely appears genetic because of prenatal environmental transmission. Inherited susceptibility is supported, while developmental influences remain plausible research candidates. Paternal and maternal preconception exposures, viral infections, maternal immune activation and other prenatal conditions warrant investigation as potential contributors or modifiers, not established causes. Prospective epidemiology, family studies, genomic and epigenetic investigations and experimental models directly examining connective tissue mechanics are needed.
 
 **The absence of an established universal genetic cause is not proof of environmental causation. It is an opportunity to investigate the full range of mechanisms influencing connective tissue development and function.**
 
@@ -142,6 +144,8 @@ Selected sources checked for bibliographic identity and relevance during the Dec
 7. Alippe et al. Innate immune responses to pathogens at the maternal–fetal interface. Nat Rev Immunol. 2025. https://doi.org/10.1038/s41577-025-01191-0
 8. Goldstein et al. Maternal-Fetal Inflammation in the Placenta and the Developmental Origins of Health and Disease. Front Immunol. 2020. https://doi.org/10.3389/fimmu.2020.531543
 9. Developmental Impact of Maternal Immune Activation on the Fetal Immune System and Lung. Eur J Immunol. 2026. https://doi.org/10.1002/eji.70138
+10. Bruner-Tran et al. Paternal Environmental Toxicant Exposure and Risk of Adverse Pregnancy Outcomes. Curr Obstet Gynecol Rep. 2019. https://doi.org/10.1007/s13669-019-00265-w
+11. Han, Hauser and Mínguez-Alarcón. Paternal Exposure to Endocrine Disrupting Chemicals and Couples’ Pregnancy Outcomes: A Qualitative Review of the Literature. Curr Environ Health Rep. 2026. https://doi.org/10.1007/s40572-026-00550-w
 
 ## Declarations
 
