@@ -1,4 +1,4 @@
-# Preliminary evidence inventory — 1.7
+# Preliminary evidence inventory — 1.9
 This is a claim-to-source triage, not a completed systematic review or formal risk-of-bias assessment. Reference numbers follow README.md. On 2026-12-03 publisher or PubMed records were independently checked for [14], [19], [20], [21]; [21] has a revised preprint (v2). Other entries below are provisional classifications based on the manuscript and require source-level confirmation. All entries require documented full-text appraisal before submission.
 
 | Ref | Design (provisional unless checked) | Scope and principal limitation |
@@ -30,3 +30,6 @@ This is a claim-to-source triage, not a completed systematic review or formal ri
 
 ## Appraisal procedure
 Record exact citation, version, publication status, full-text access, population, recruitment, exposure and outcome definitions, effect estimates and uncertainty, confounders, missingness, funding/conflicts, applicability and claim supported. Use design-appropriate appraisal tools; do not assign numerical quality scores without justification. Independently check each citation against the manuscript. Search PubMed and other relevant databases using documented dates, terms, inclusion criteria and exclusion reasons; include null and contradictory findings. Separate evidence of underlying tissue susceptibility from evidence of symptoms and diagnosis. No direct prenatal causal evidence is established by this inventory.
+
+## Version 1.9 source checks
+Checked original PubMed records for [3] (PMID 15334479) and [22] (PMID 37887695), and revised full-text preprint [21] (February 17, 2026). Quality assurance note: the revised Pearson preprint [21] reports no meaningful increase in encounter-adjusted hEDS diagnosis rates after COVID-19; increased healthcare contact and diagnostic attention remain alternative explanations. Diagnostic timing cannot establish symptom onset or tissue causation. The Hakim twin study [3] used self-reported joint mobility in adult female twins, not clinically confirmed hEDS. Remaining citations and full-text appraisal are pending; earlier verification claims require documentary confirmation.
