@@ -157,6 +157,10 @@ The available evidence does not support a universal explanation in which hEDS me
 
 **The absence of an established universal genetic cause is not proof of environmental causation. It is an opportunity to investigate the full range of mechanisms influencing connective tissue development and function.**
 
+### Diagnostic ascertainment as a distinct research dimension
+
+Distinguish developmental origins, biological susceptibility, lifetime modifiers, clinical expression and diagnostic ascertainment. Healthcare access, referral, encounter frequency and changing diagnostic criteria can influence observed diagnosis rates independently of biological incidence. Record symptom onset, first healthcare contact and diagnosis dates separately; prespecify analyses of ascertainment and selection bias. These dimensions are analytical categories, not a validated linear causal sequence.
+
 ## References
 
 Selected literature for the December 2026 revision; bibliographic and full-text verification of all entries remains outstanding. This is not a systematic review or full-text risk-of-bias assessment.
@@ -185,7 +189,7 @@ Selected literature for the December 2026 revision; bibliographic and full-text 
 20. Daylor et al. Defining the Chronic Complexities of hEDS and HSD: A Global Survey of Diagnostic Challenges, Life-Long Comorbidities, and Unmet Needs. J Clin Med. 2025;14:5636. https://doi.org/10.3390/jcm14165636
 21. Pearson et al. Understanding Comorbidities in Hypermobile Ehlers-Danlos Syndrome: Could a Viral Infection Unmask the Disorder? medRxiv. 2026 (revised preprint, v2; originally 2025). https://www.medrxiv.org/content/10.1101/2025.10.22.25338573v2
 
-22. Pearce et al. Childbearing with Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders: A Large International Survey of Outcomes and Complications. 2023. https://pubmed.ncbi.nlm.nih.gov/37887695/
+22. Pearce G, Bell L, Pezaro S, Reinhold E. Childbearing with Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders: A Large International Survey of Outcomes and Complications. Int J Environ Res Public Health. 2023;20(20):6957. https://doi.org/10.3390/ijerph20206957
 23. Pezaro et al. Management of childbearing with hypermobile Ehlers-Danlos syndrome and hypermobility spectrum disorders: A scoping review and expert co-creation of evidence-based clinical guidelines. PLoS One. 2024;19:e0302401. https://doi.org/10.1371/journal.pone.0302401
 
 ## Declarations
