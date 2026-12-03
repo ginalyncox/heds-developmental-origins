@@ -3,7 +3,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.8
+December 3, 2026 · Version 1.9
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
@@ -152,6 +152,8 @@ Research must avoid blaming parents or patients. Many exposures are involuntary 
 The [preliminary evidence inventory](evidence-appraisal.md) and [independent review plan](external-review.md) document remaining appraisal and submission requirements.
 
 See the [literature search protocol and pilot log](literature-search.md).
+
+Quality assurance note: the revised Pearson preprint [21] reports no meaningful increase in encounter-adjusted hEDS diagnosis rates after COVID-19; increased healthcare contact and diagnostic attention remain alternative explanations. Diagnostic timing cannot establish symptom onset or tissue causation. The Hakim twin study [3] used self-reported joint mobility in adult female twins, not clinically confirmed hEDS.
 
 ## 16. Limitations
 
