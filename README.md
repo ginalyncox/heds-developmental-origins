@@ -3,7 +3,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.4
+December 3, 2026 · Version 1.5
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
@@ -86,6 +86,10 @@ The proposed model incorporates inherited susceptibility, parental preconception
 
 **Conceptual pathway:** parental preconception influences (including sperm-mediated effects) and prenatal influences → embryonic, maternal or placental response → altered fetal signaling → ECM development → tissue properties → clinical expression.
 
+Developmental Susceptibility and Clinical Expression Framework (proposed): (1) inherited variants and parental preconception/prenatal influences; (2) measurable developmental tissue characteristics and biological susceptibility; (3) lifetime exposures, infection, injury, hormonal changes and other potential symptom modifiers; (4) variable musculoskeletal, neurological and multisystem clinical expression. These stages may overlap, and not every patient need follow this pathway. Genetic mechanisms may operate without a detectable environmental contribution.
+
+A 2025 sequencing and knock-in mouse study identified a recurrent KLK15 variant in several families and experimental connective tissue abnormalities [19]. This supports a genetic mechanism in a subset, not a universal cause. A 2025 cross-sectional survey of 3,906 respondents found that 70.1% of the hEDS group and 65.0% of the HSD group reported events preceding or worsening symptoms [20]. Recruitment and retrospective self-report limit causal inference. An electronic health record preprint reported associations between hEDS coding and Long COVID [21]; coding uncertainty, surveillance bias and diagnostic delay limit interpretation. Neither study establishes infection as a cause of underlying connective tissue abnormalities.
+
 Genetic susceptibility may modify any stage. Postnatal infection, inflammation, hormonal changes and injury may modify symptoms without causing the original developmental phenotype. Genetic, developmental, mixed and unresolved etiological subgroups are hypothetical research constructs, not validated diagnoses.
 
 ## 11. Candidate pathways
@@ -116,6 +120,12 @@ The primary question is whether parental preconception and prenatal influences c
 10. Follow childhood hypermobility prospectively to distinguish developmental origins from postnatal symptom modification.
 
 Replicated exposure associations, relevant experimental phenotypes and reproducible gene–environment interactions would strengthen specific hypotheses. Adequately powered null findings would weaken the exposure hypotheses tested. No single result would establish a universal cause.
+
+### Prespecified predictions and falsification
+
+Distinguish the earliest measurable tissue abnormality, first symptoms, first major exacerbation and formal diagnosis; record uncertainty and missing dates separately. Test specified exposure windows and agents against quantitative tissue outcomes in prospective cohorts, with family-based comparisons, appropriate controls, genetic adjustment and replication. For postnatal triggers, compare incident symptoms and changes in tissue measures separately among individuals characterized before exposure.
+
+A reproducible association between a prespecified parental exposure and offspring tissue mechanics would support that specific developmental hypothesis; a well-powered null result with reliable exposure measurement would weaken it. If associations disappear after adjustment for confounding or ascertainment, or experimental models fail to reproduce relevant tissue changes, revise or reject the corresponding pathway. If postnatal events predict symptoms but not tissue abnormalities, interpret them as potential modifiers rather than evidence of developmental causation. Genetic explanations that account for familial patterns without detectable exposure effects must remain viable alternatives.
 
 ## 13. Diagnostic framework implications
 
@@ -166,6 +176,10 @@ Selected literature for the December 2026 revision; bibliographic and full-text 
 16. Klinge et al. Diseased Filum Terminale as a Cause of Tethered Cord Syndrome in Ehlers-Danlos Syndrome: Histopathology, Biomechanics, Clinical Presentation, and Outcome of Filum Excision. World Neurosurg. 2022. https://doi.org/10.1016/j.wneu.2022.03.038
 17. Bloom et al. Surgical Screening Protocol for Craniocervical Instability Secondary to Ehlers-Danlos Syndrome and Other Connective Tissue Disorders: Analysis of a 347 Patient Case Series. Neurosurg Rev. 2026. https://doi.org/10.1007/s10143-026-04195-z
 18. Borges, Faltings and Riley. Expanding neurologic phenotypes in Ehlers-Danlos syndromes: a narrative review. Front Neurol. 2026. https://doi.org/10.3389/fneur.2026.1888481
+
+19. Gensemer et al. KLK15 alters connective tissues in hypermobile Ehlers-Danlos syndrome. iScience. 2025;28:113343. https://doi.org/10.1016/j.isci.2025.113343
+20. Daylor et al. Defining the Chronic Complexities of hEDS and HSD: A Global Survey of Diagnostic Challenges, Life-Long Comorbidities, and Unmet Needs. J Clin Med. 2025;14:5636. https://doi.org/10.3390/jcm14165636
+21. Pearson et al. Understanding Comorbidities in Hypermobile Ehlers-Danlos Syndrome: Could a Viral Infection Lead to a Diagnosis? medRxiv. 2025 (preprint). https://doi.org/10.1101/2025.10.22.25338573
 
 ## Declarations
 
