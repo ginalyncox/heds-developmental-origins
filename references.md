@@ -1,3 +1,3 @@
 # Selected bibliography
 
-The thirteen selected references are maintained in the [revised manuscript](README.md#references). Comprehensive bibliographic verification, full-text appraisal and independent expert review remain outstanding.
+The eighteen selected references are maintained in the [revised manuscript](README.md#references). Comprehensive bibliographic verification, full-text appraisal and independent expert review remain outstanding.
