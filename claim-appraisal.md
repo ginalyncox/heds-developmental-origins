@@ -53,3 +53,19 @@ Actual targeted web query: copper deficiency maternal fetal connective tissue ly
 | Maternal copper deficiency, hypoxia or endocrine disruption causes offspring hEDS/HSD through LOX | Untested hypothesis in retrieved sources | No direct human prenatal hEDS evidence retrieved in this targeted search. No supplementation or clinical intervention inference. |
 
 Model implication: do not prespecify universal reductions in stiffness. Measure cross-link composition, enzyme activity, modulus, strength and strain separately; consider dose, timing, tissue and genotype. These four sources are candidates, not yet added to manuscript bibliography. Endocrine-disruptor and inflammatory exposure-specific primary evidence remains to be investigated.
+
+## Fifth appraisal batch — endocrine and developmental signaling (2026-12-03)
+
+Targeted searches: embryonic tendon development TGF beta signaling tendon progenitors Pryce 2009 glucocorticoid prenatal tendon collagen estrogen lysyl oxidase tendon inflammation MMP; estrogen lysyl oxidase engineered human ligament Lee 2015 estrogen collagen stiffness; dexamethasone human tendon cells collagen MMP interleukin 1 beta tendon matrix primary study. PubMed abstracts and publisher excerpts inspected, not systematic or full-text risk-of-bias appraisal.
+
+| Claim | Classification | Source and limitations |
+|---|---|---|
+| TGF-beta signaling maintains embryonic tendon progenitors | Direct experimental developmental evidence; indirect for hEDS | Pryce et al. 2009. https://pubmed.ncbi.nlm.nih.gov/19304887/ DOI 10.1242/dev.027342. Severe genetic disruption in mice, not environmental exposure or hEDS. |
+| TGF-beta isoforms show distinct developmental expression patterns | Direct descriptive developmental evidence | Kuo et al. 2008. https://pubmed.ncbi.nlm.nih.gov/18425852/ DOI 10.1002/dvdy.21547. Chick embryos; localization does not establish causation. |
+| Collagen posttranslational modifications regulate tendon material properties | Review evidence | Sivalingam, Vien and Kuo 2026. https://doi.org/10.1146/annurev-bioeng-110824-033814. Congenital disorders and knowledge gaps; not evidence of environmental hEDS etiology. |
+| Estrogen can reduce LOX activity and stiffness in engineered human ligaments | Direct in vitro evidence; indirect for developmental hEDS | Lee et al. 2015. https://pubmed.ncbi.nlm.nih.gov/25979936/ DOI 10.1152/japplphysiol.00823.2014. LOX activity decreased 61.7% and 76.9% at 24 and 48 hours of high estrogen; no corresponding collagen quantity reduction. Adult-derived ACL cells, not fetal tissue. |
+| Glucocorticoid effects on tendon cells and repair depend on context | Direct experimental repair evidence; indirect for developmental hEDS | https://pubmed.ncbi.nlm.nih.gov/38961188/ DOI 10.1038/s41598-024-66038-5. Rat injury and cell culture, loading-dependent effects. |
+| Dexamethasone can reduce tendon cell markers and collagen gene expression | Direct in vitro evidence | https://pubmed.ncbi.nlm.nih.gov/27832770/ . Adult human primary cells; no fetal or hEDS outcomes. |
+| Maternal endocrine disruption or inflammation causes offspring hEDS through these pathways | Untested hypothesis | No direct evidence identified in retrieved records. Endocrine-disrupting chemical-specific and maternal cytokine developmental studies remain outstanding. No clinical medication or supplementation recommendations. |
+
+Six candidate sources, not numbered in either manuscript. Earlier audit claims without independently retrievable records remain provisional. Distinguish cell identity, collagen synthesis, posttranslational modification, cross-linking and turnover; measure each separately.
