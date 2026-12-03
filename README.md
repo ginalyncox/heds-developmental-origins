@@ -3,7 +3,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.3
+December 3, 2026 · Version 1.4
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
@@ -92,6 +92,14 @@ Genetic susceptibility may modify any stage. Postnatal infection, inflammation, 
 
 Collagen synthesis, cross-linking, ECM turnover, fibroblast differentiation and placental signaling are proposed experimental targets. The GWAS preprint reports a candidate AHR regulatory site near ACKR3 [5]; this is not evidence that dioxins, herbicides or any other environmental exposure causes hEDS. Exposure histories may be collected for hypothesis testing without attributing individual illness to an exposure.
 
+### Neuro-EDS and biological heterogeneity
+
+Bloom and colleagues propose Neuro-EDS as a neurological-predominant phenotype, not a separate validated diagnosis, within hEDS/HSD and related heritable connective tissue disorders [14]. Their companion concept paper proposes mechanism-based endotyping using objective measurements; it remains a non-peer-reviewed preprint [15]. These frameworks complement the developmental hypothesis by distinguishing observable manifestations from candidate mechanisms.
+
+Relevant research outcomes include craniospinal mechanics, cerebrospinal fluid and venous physiology, autonomic function, peripheral neuropathy and inflammatory manifestations. Filum terminale histopathology and biomechanics [16], a selected craniocervical instability screening case series [17], and a neurological narrative review [18] motivate investigation beyond joint laxity. These sources do not establish prenatal or paternal exposure as a cause of neurological disease. Referral and surgical selection bias, variable diagnostic definitions and limited prospective evidence constrain inference.
+
+Future studies should prespecify neurological phenotype strata and use clinically appropriate objective measures, such as autonomic testing, tissue histology when clinically available, and standardized imaging measures. Compare exposed and unexposed groups with genetic and demographic adjustment, and distinguish developmental tissue abnormalities from secondary mechanical injury and later symptom modifiers. No invasive testing is proposed solely for exposure research.
+
 ## 12. Proposed research framework
 
 The primary question is whether parental preconception and prenatal influences contribute to symptomatic hypermobility independently of or through interaction with inherited susceptibility.
@@ -152,6 +160,12 @@ Selected literature for the December 2026 revision; bibliographic and full-text 
 11. Han, Hauser and Mínguez-Alarcón. Paternal Exposure to Endocrine Disrupting Chemicals and Couples’ Pregnancy Outcomes: A Qualitative Review of the Literature. Curr Environ Health Rep. 2026. https://doi.org/10.1007/s40572-026-00550-w
 12. The Road to 2026 Steering Committee. Review of the Ehlers-Danlos Syndromes and Hypermobility Spectrum Disorders, and Rationale for Classification and Nomenclature Recommendations. Am J Med Genet C Semin Med Genet. 2026. PMID: 43122515. https://pubmed.ncbi.nlm.nih.gov/43122515/
 13. The Ehlers-Danlos Society. The Road to 2026: A Path Toward Progress. Updated December 2, 2026. https://www.ehlers-danlos.com/road-to-2026/
+
+14. Bloom et al. Defining Neuro-EDS: a neuro-predominant phenotype in hEDS/HSD and related heritable connective tissue disorders. Front Neurol. 2026. https://doi.org/10.3389/fneur.2026.1958632
+15. Bloom et al. From Phenotype to Endotype in Neuro-EDS: A Framework for Mechanistic Investigation and Precision Care. Preprints.org. 2026 (not peer reviewed). https://doi.org/10.20944/preprints202611.2421.v1
+16. Klinge et al. Diseased Filum Terminale as a Cause of Tethered Cord Syndrome in Ehlers-Danlos Syndrome: Histopathology, Biomechanics, Clinical Presentation, and Outcome of Filum Excision. World Neurosurg. 2022. https://doi.org/10.1016/j.wneu.2022.03.038
+17. Bloom et al. Surgical Screening Protocol for Craniocervical Instability Secondary to Ehlers-Danlos Syndrome and Other Connective Tissue Disorders: Analysis of a 347 Patient Case Series. Neurosurg Rev. 2026. https://doi.org/10.1007/s10143-026-04195-z
+18. Borges, Faltings and Riley. Expanding neurologic phenotypes in Ehlers-Danlos syndromes: a narrative review. Front Neurol. 2026. https://doi.org/10.3389/fneur.2026.1888481
 
 ## Declarations
 
