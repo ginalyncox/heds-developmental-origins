@@ -3,7 +3,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026 · Version 1.5
+December 3, 2026 · Version 1.6
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
@@ -138,6 +138,8 @@ Larger unified cohorts may improve statistical power but may also obscure distin
 ## 14. Recommended data collection
 
 Collect maternal pregnancy infections, fever, inflammatory conditions, medications, nutrition, metabolic conditions, smoking, pollutants, placental complications and occupational exposure; paternal preconception exposure and health histories, including occupational agents, timing, duration, dose proxies, smoking, and take-home exposure; maternal preconception exposure histories; offspring birth characteristics, milestones, early mobility, injuries, symptom onset and postnatal illness; family histories; and standardized mobility, functional, genomic, epigenetic and ECM measurements. Avoid implying that any recorded exposure caused an individual's condition.
+
+The supplementary [proposed research protocol](protocol.md) and [draft questionnaire](questionnaire.md) specify measurement, analysis and ethics safeguards. Both require independent review before use.
 
 ## 15. Ethics
 
