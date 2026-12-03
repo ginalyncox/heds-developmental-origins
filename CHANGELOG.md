@@ -1,5 +1,8 @@
 # Revision history
 
+## 1.6 — 2026-12-03
+Added draft research protocol and unvalidated data collection instrument, with analysis, measurement and ethics safeguards. No recruitment authorized.
+
 ## 1.5 — 2026-12-03
 Integrated developmental susceptibility and clinical expression framework, genetic counterevidence, symptom-trigger studies, prespecified predictions and falsification criteria. Added three sources; comprehensive appraisal of earlier references remains outstanding.
 
