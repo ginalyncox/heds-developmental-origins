@@ -1,0 +1,43 @@
+name: Acquire GEO metadata and supplementary files
+
+# Manual trigger only. Runs the SOFT + supplementary-file acquisition for
+# GSE218012 and GSE272888 (computational/scripts/acquire_metadata.R) in a
+# clean R environment and uploads the exported sample tables, the
+# acquisition manifest and the session info as a build artifact.
+# No statistical analysis is performed by this workflow.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.4"
+
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            BiocManager
+            digest
+
+      - name: Install Bioconductor packages
+        run: |
+          BiocManager::install(c("GEOquery", "Biobase"), ask = FALSE, update = FALSE)
+        shell: Rscript {0}
+
+      - name: Run acquisition script
+        run: Rscript computational/scripts/acquire_metadata.R
+
+      - name: Upload metadata outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: geo-acquisition-metadata
+          path: |
+            computational/metadata/*_samples_soft.tsv
+            computational/metadata/acquisition_manifest.tsv
+            computational/metadata/session-info.txt
