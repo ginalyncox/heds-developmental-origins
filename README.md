@@ -3,9 +3,9 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
-December 3, 2026
+December 3, 2026 · Version 1.1
 
-**Independent hypothesis paper — not peer reviewed. References require independent verification.**
+**Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
 
 ## Plain-language summary
 
@@ -17,7 +17,7 @@ As someone living with hEDS, I have a personal interest in understanding its bio
 
 ## Abstract
 
-Familial aggregation and twin studies support inherited susceptibility to joint hypermobility, while emerging genomic investigations suggest genetic heterogeneity. Experimental studies demonstrate that prenatal conditions can alter collagen regulation and extracellular matrix (ECM) remodeling. Human pharmaceutical exposure studies provide examples of developmental connective tissue phenotypes. These findings motivate investigation of prenatal environmental influences, including infection and maternal immune activation, but do not establish causation in hEDS or HSD. Documented paternal transmission and genetic associations argue against a universal exclusively maternal environmental explanation. A multifactorial developmental model and research framework are proposed.
+Familial aggregation and twin studies support inherited susceptibility to joint hypermobility, while emerging genomic investigations suggest genetic heterogeneity. Experimental studies demonstrate that prenatal conditions can alter collagen regulation and extracellular matrix (ECM) remodeling. These findings motivate investigation of prenatal environmental influences, including infection and maternal immune activation, but do not establish causation in hEDS or HSD. Documented paternal transmission and genetic associations argue against a universal exclusively maternal environmental explanation. A multifactorial developmental model and research framework are proposed.
 
 **Keywords:** hEDS; HSD; developmental origins of health and disease; prenatal exposure; viral infection; maternal immune activation; extracellular matrix; epigenetics; gene–environment interaction.
 
@@ -27,9 +27,7 @@ The ECM maintains tissue organization, mechanical integrity and cellular communi
 
 ## 2. Diagnostic context
 
-The 2017 classification describes hEDS as a clinically diagnosed condition with an unresolved molecular basis [1,2]. Familial patterns have been interpreted as autosomal dominant inheritance with variable expression. The lack of a universal molecular diagnostic marker does not demonstrate a non-genetic origin. Polygenic susceptibility, genetic heterogeneity, sex-influenced expression and developmental modification remain possibilities.
-
-December 2026 classification recommendations reportedly propose unifying hEDS and HSD in a clinical spectrum separate from molecularly characterized EDS types [3–6]. These recommendations and the anticipated 2027 criteria require verification against the original publications. They do not disprove inherited susceptibility or invalidate existing diagnoses. Earlier terminology is retained when discussing historical research.
+The 2017 clinical framework and GeneReviews describe hEDS as a heritable condition, commonly showing autosomal dominant familial patterns with variable expression [1,2]. The molecular basis remains incompletely resolved. Lack of a universal molecular test is not evidence against genetic inheritance. This paper uses hEDS and HSD as research phenotype labels; any future classification changes should be documented from primary sources before applying them to cohorts.
 
 ## 3. Developmental hypothesis
 
@@ -50,31 +48,25 @@ Inherited susceptibility may modify developmental responses. A secondary hypothe
 
 ## 4. Evidence compatible with developmental influences
 
-A female twin study reportedly estimated joint hypermobility heritability at approximately 70%, with concordance of 60% in monozygotic and 36% in dizygotic twins [7]. This supports inherited susceptibility but concerns joint hypermobility rather than hEDS specifically. Heritability is a population estimate, not an individual causal percentage. Incomplete concordance permits nonshared environmental effects, developmental variation, postzygotic differences and measurement error. Optional family-history criteria may introduce ascertainment bias.
+Hakim and colleagues studied 483 identical and 472 fraternal female twin pairs and estimated joint hypermobility heritability at approximately 70% [3]. This supports genetic influence on joint mobility, not a specific estimate for hEDS. Incomplete concordance does not identify prenatal exposure as the explanation.
 
-Genomic studies have not established one mechanism explaining all hEDS/HSD cases [8,9]. This leaves etiological questions open without establishing environmental causation.
+A critical review of hEDS genetic research identified limitations in cohort definition and replication [4]. More recent genomic findings support continued investigation of genetic susceptibility [5].
 
-Experimental prenatal or perinatal studies report altered ECM regulation following particulate matter, nicotine, maternal undernutrition, high-fat diet and electronic cigarette aerosol exposure [10–14]. These studies predominantly examine cardiac, vascular, pulmonary or mammary tissues rather than ligaments and joint capsules. Fibrosis and increased collagen deposition are not equivalent to joint laxity. Direct biomechanical studies are needed.
+In a rat model, perinatal nicotine exposure increased cardiac collagen deposition and altered regulatory RNA signaling [6]. This demonstrates environmental modification of ECM in a specific experimental context. Cardiac fibrosis is not joint laxity, and perinatal exposure is not exclusively prenatal. Extrapolation to human hEDS is untested.
 
 ## 5. Viral infection, maternal immune activation and placental function
 
-Viruses are biological environmental exposures. Maternal infection may influence development through direct fetal infection or indirect inflammatory, endocrine and placental responses. CMV, rubella, Zika, parvovirus B19, EBV and SARS-CoV-2 are exploratory literature-review candidates, not established hEDS causes or ranked causal candidates.
+Maternal infection may affect fetal development through direct infection or through maternal and placental responses. Reviews of placental immunity describe how excessive inflammation can impair placental function and developmental outcomes [7,8]. Experimental maternal immune activation research also demonstrates effects on offspring immune and lung development, principally in animal models [9].
 
-Potential mechanisms include cytokine signaling, oxidative stress, altered oxygen and nutrient delivery, fibroblast regulation, collagen turnover and matrix metalloproteinase activity. Maternal autoimmune or metabolic conditions may also alter the intrauterine environment. The placenta may mediate developmental effects without direct fetal infection. No direct causal relationship to hEDS/HSD has been established in the literature considered here.
+These findings justify asking whether similar developmental processes influence ligament, tendon or joint capsule properties. They do not demonstrate that they do. Candidate mechanisms for future experiments include inflammatory signaling, fibroblast differentiation, collagen organization and matrix turnover. No specific virus is established here as a cause or risk factor for hEDS/HSD. Infection timing, severity, maternal genotype, treatment and placental function should be measured separately.
 
-Digit-ratio studies and pregnancy-complication observations [15,16] offer limited indirect evidence; proxy validity, confounding and reverse causation constrain interpretation.
+## 6. Phenocopies and differential diagnosis
 
-## 6. Environmental and pharmaceutical phenocopies
-
-Prenatal anticonvulsant exposure was reportedly associated with joint laxity in 40 of 57 studied children [17]. Penicillamine exposure has been associated with connective tissue abnormalities [18,19]. Fluoroquinolones can affect tendon integrity and collagen regulation [20,21]. Nutritional deficiencies and impaired collagen cross-linking can also alter tissue integrity [22].
-
-These observations demonstrate that non-Mendelian mechanisms can produce overlapping features. They do not establish that these exposures cause hEDS or that affected individuals meet contemporary diagnostic criteria. Medication decisions must remain individualized and clinically supervised.
+Developmental or acquired disorders can produce overlapping clinical features without sharing an underlying mechanism. Future research should distinguish generalized joint hypermobility, symptomatic hypermobility and clinically diagnosed hEDS/HSD, and exclude alternative diagnoses using appropriate clinical evaluation. A similar phenotype does not establish a shared cause.
 
 ## 7. Familial transmission and maternal effects
 
-A study of 23 Italian pedigrees reported 48 transmission events involving 26 affected mothers and four affected fathers, with female predominance and two pedigrees showing male-to-male transmission [23]. Sex-related clinical expression and ascertainment [24] complicate interpretation. Transmission counts require appropriate denominators and adjustment for family size, age, sex and diagnostic selection.
-
-Maternal genetic effects occur when maternal genotype influences offspring development through maternal physiology, independently of transmitted alleles. Maternal inflammation, metabolism or endocrine regulation could theoretically influence fetal development. Maternal predominance alone cannot distinguish these mechanisms from autosomal inheritance, imprinting, mitochondrial inheritance or shared exposure.
+Familial patterns consistent with autosomal dominant inheritance are described in GeneReviews [2]. Maternal genetic effects, pregnancy physiology and shared environments are distinct from direct inheritance of DNA variants. Comparing maternal and paternal transmission requires adjustment for sex, age, family size, ascertainment and diagnostic criteria. Maternal predominance alone cannot establish prenatal causation. Paternal transmission is incompatible with a universal explanation requiring an affected gestational parent.
 
 ## 8. Multigenerational influences
 
@@ -84,7 +76,7 @@ DNA methylation, histone modification and noncoding RNA may influence regulation
 
 ## 9. Evidence supporting inherited susceptibility
 
-Emerging genomic studies report candidate associations near ACKR3, SLC39A13, PSMC3, KLK15 and other genes or pathways [25–28]. Findings vary in replication and publication status. Association does not establish causality. Paternal transmission, twin studies and established hereditary connective tissue disorders argue against a universal exclusively maternal gestational explanation.
+A 2025 GWAS preprint involving 1,815 cases and 5,008 controls reported associations including a regulatory region near ACKR3 and gene-level signals involving SLC39A13 [5]. These preliminary findings support a genetic contribution and require replication and further functional investigation. They do not establish a universal molecular cause. The proposed developmental model is complementary to genetic research, not a competing claim that genetics is irrelevant.
 
 ## 10. Multifactorial developmental model
 
@@ -96,7 +88,7 @@ Genetic susceptibility may modify any stage. Postnatal infection, inflammation, 
 
 ## 11. Candidate pathways
 
-Potential pathways include collagen synthesis and cross-linking, ECM degradation, aryl hydrocarbon receptor (AHR) signaling, immune regulation, epigenetic regulation, placental signaling, fibroblast development and endocrine regulation. The reported AHR-related regulatory finding near ACKR3 [25] motivates exploratory gene–environment research but does not establish a causal relationship with dioxins or herbicides. Parental occupational and military exposure histories may be collected without attributing disease to Agent Orange or other substances.
+Collagen synthesis, cross-linking, ECM turnover, fibroblast differentiation and placental signaling are proposed experimental targets. The GWAS preprint reports a candidate AHR regulatory site near ACKR3 [5]; this is not evidence that dioxins, herbicides or any other environmental exposure causes hEDS. Exposure histories may be collected for hypothesis testing without attributing individual illness to an exposure.
 
 ## 12. Proposed research framework
 
@@ -129,7 +121,7 @@ Research must avoid blaming parents or patients. Many exposures are involuntary 
 
 ## 16. Limitations
 
-This is a narrative hypothesis paper without a formal search protocol or risk-of-bias assessment. Direct prenatal exposure evidence specific to hEDS/HSD is lacking in the reviewed material. Indirect tissue studies, proxy measures, preliminary genomic findings, sex-related ascertainment, confounding, recall bias and uncertain human epigenetic inheritance limit inference. The infection and placental sections require dedicated literature review. Bibliographic details and individual findings have not been independently audited.
+This is a narrative hypothesis paper without a formal search protocol or risk-of-bias assessment. Direct prenatal exposure evidence specific to hEDS/HSD is lacking in the reviewed material. Indirect tissue studies, proxy measures, preliminary genomic findings, sex-related ascertainment, confounding, recall bias and uncertain human epigenetic inheritance limit inference. The infection and placental sections require dedicated literature review. Selected source identities and relevance were checked; a comprehensive literature search and full-text appraisal remain outstanding.
 
 ## 17. Conclusion
 
@@ -139,37 +131,18 @@ The available evidence does not support a universal explanation in which hEDS me
 
 ## References
 
-Provisional bibliography; titles below may be descriptive. Verify original publications before formal academic use.
+Selected sources checked for bibliographic identity and relevance during the December 2026 revision. This is not a systematic review or full-text risk-of-bias assessment.
 
-1. 2017 EDS classification. https://doi.org/10.1002/ajmg.c.31552
-2. GeneReviews, hEDS. https://www.ncbi.nlm.nih.gov/books/NBK1279/
-3. Steering Committee recommendations. https://doi.org/10.1002/ajmg.c.70056
-4. Rethinking hEDS and HSD. https://doi.org/10.1002/ajmg.c.70032
-5. Ehlers-Danlos Society classification information. https://www.ehlers-danlos.com/understanding-the-changes-to-eds-and-hsd/
-6. Road to 2026. https://www.ehlers-danlos.com/road-to-2026/
-7. Clinical and genetic review. https://pmc.ncbi.nlm.nih.gov/articles/PMC6335943/
-8. HEDGE study. https://www.ehlers-danlos.com/the-hedge-study/
-9. Genetic complexity. https://jmg.bmj.com/content/61/3/232
-10. Particulate matter and ECM. https://doi.org/10.1161/JAHA.117.005796
-11. Nicotine exposure. https://pmc.ncbi.nlm.nih.gov/articles/PMC7509277/
-12. Maternal undernutrition. https://pmc.ncbi.nlm.nih.gov/articles/PMC5142447/
-13. Maternal diet. https://pmc.ncbi.nlm.nih.gov/articles/PMC10192205/
-14. Electronic cigarette exposure. https://pmc.ncbi.nlm.nih.gov/articles/PMC7790147/
-15. Digit ratio. https://doi.org/10.1002/ajhb.70217
-16. Pregnancy complications. https://pmc.ncbi.nlm.nih.gov/articles/PMC1003489/
-17. Anticonvulsant exposure. https://pmc.ncbi.nlm.nih.gov/articles/PMC1734633/
-18. Penicillamine. https://pmc.ncbi.nlm.nih.gov/articles/PMC11082779/
-19. Teratogenic medication review. https://www.cmaj.ca/content/cmaj/167/3/265.full.pdf
-20. Fluoroquinolones. https://doi.org/10.1136/bmjopen-2015-010077
-21. Collagen fibril properties. https://doi.org/10.1038/s41598-026-55720-5
-22. Collagen cross-linking. https://academic.oup.com/icvts/article/11/3/271/813631
-23. Italian pedigrees. https://www.afadoc.it/wp22/wp-content/uploads/2015/01/nosology-ajmga36805.pdf
-24. Population joint hypermobility. https://pmc.ncbi.nlm.nih.gov/articles/PMC3164233/
-25. GWAS preprint. https://doi.org/10.1101/2025.09.19.25336146
-26. KLK15 candidate findings. https://pubmed.ncbi.nlm.nih.gov/40949095/
-27. Genomic analysis. https://pubmed.ncbi.nlm.nih.gov/41751595/
-28. Family-based findings. https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/
+1. Malfait et al. The 2017 international classification of the Ehlers–Danlos syndromes. https://doi.org/10.1002/ajmg.c.31552
+2. Hypermobile Ehlers-Danlos Syndrome. GeneReviews. https://www.ncbi.nlm.nih.gov/books/NBK1279/
+3. Hakim et al. The genetic epidemiology of joint hypermobility: a population study of female twins. Arthritis Rheum. 2004. https://doi.org/10.1002/art.20376
+4. Scicluna et al. Hypermobile Ehlers-Danlos syndrome: A review and a critical appraisal of published genetic research to date. Clin Genet. 2022. https://doi.org/10.1111/cge.14026
+5. Petrucci-Nelson et al. Complex Genetics and Regulatory Drivers of Hypermobile Ehlers-Danlos Syndrome: Insights from Genome-Wide Association Study Meta-analysis. medRxiv, 2025 (preprint). https://doi.org/10.1101/2025.09.19.25336146
+6. Chuang et al. Mechanism underlying increased cardiac extracellular matrix deposition in perinatal nicotine-exposed offspring. Am J Physiol Heart Circ Physiol. 2020. https://doi.org/10.1152/ajpheart.00021.2020
+7. Alippe et al. Innate immune responses to pathogens at the maternal–fetal interface. Nat Rev Immunol. 2025. https://doi.org/10.1038/s41577-025-01191-0
+8. Goldstein et al. Maternal-Fetal Inflammation in the Placenta and the Developmental Origins of Health and Disease. Front Immunol. 2020. https://doi.org/10.3389/fimmu.2020.531543
+9. Developmental Impact of Maternal Immune Activation on the Fetal Immune System and Lung. Eur J Immunol. 2026. https://doi.org/10.1002/eji.70138
 
 ## Declarations
 
-No original human or animal research or datasets are reported. The author lives with hEDS. Generative AI assisted with organization, drafting and editorial refinement. Scientific interpretations and references require author review and independent verification. This paper is not medical advice and does not establish a new diagnosis or recommend treatment changes.
+No original human or animal research or datasets are reported. The author lives with hEDS. Generative AI assisted with organization, drafting and editorial refinement. Scientific interpretations require author review and independent expert critique. This paper is not medical advice and does not establish a new diagnosis or recommend treatment changes.
