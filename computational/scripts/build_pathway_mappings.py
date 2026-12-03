@@ -179,8 +179,8 @@ def main():
             e_m = bool(mid) and in_mouse
             if e_h: eh.add(g)
             if e_m: em.add(mid)
-            rows.append({"pathway_id": pid, "pathway_name": pname[pid], "source": src,
-                         "external_id": ext, "human_symbol": g,
+            rows.append({"pathway_id": pid,
+                         "human_symbol": g,
                          "human_ensembl_id": ens, "symbol_mapping_status": sym_status,
                          "in_ampliseq_panel": in_panel, "orthology_type": otype,
                          "mouse_ensembl_id": mid, "mouse_symbol": msym,

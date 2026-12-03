@@ -1,0 +1,6 @@
+file	source	version	url	bytes	md5	sha256	retrieved
+ReactomePathways.gmt.zip	Reactome	version 98 (file dated 2026-10-19)	https://reactome.org/download/current/ReactomePathways.gmt.zip	300128	1f695ad09eb3ad5d0331ddddf7c2372d	6056fcd95dc8f09740c8bb64c2765bea1386ce91b9b19cd10bcd45d30451805c	2026-12-03
+ReactomePathways.gmt	Reactome	version 98	extracted from ReactomePathways.gmt.zip	1039264	5c80cf46ea1b3481c030e1c16010b848	a9feaa3ae9bbb746422cba77a669813de627fb15b7d7478b67c8d57020ec26ae	2026-12-03
+go-basic.obo	Gene Ontology	ontology release 2026-07-26 (data-version releases/2026-07-26)	http://current.geneontology.org/ontology/go-basic.obo	32227785	26de643e50af9a1588f9a31062348cc4	b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc	2026-12-03
+goa_human.gaf.gz	GOA (EBI)	GAF 2.2, generated 2026-05-21	http://current.geneontology.org/annotations/goa_human.gaf.gz	15041996	3d16e91814f541afc3cdb03153ae0f55	db472faff1785878521693af62646546cea6af4a386609dd01c72c0554a46a30	2026-12-03
+biomart_human_mouse_orthologs.tsv	Ensembl Compara	release 116 (BioMart, jun2026 archive; REST /info/data confirms release 116)	https://www.ensembl.org/biomart/martservice (hsapiens_gene_ensembl, mouse homologue attributes)	3393168	fa69446f9a246a17d3819f3aac9c51f7	7afbb340eb3637b1a6a25e513cb5e0243428a87d03d89a09e0b21dadba7ca58b	2026-12-03

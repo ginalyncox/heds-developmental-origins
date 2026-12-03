@@ -112,7 +112,8 @@ Computed on three set definitions (full matrices in
 - `computational/scripts/build_pathway_mappings.py` — the build script.
 - `computational/pathways/pathway_membership.tsv` — one row per source
   gene (978 rows) with Ensembl IDs, panel membership, orthology type,
-  mouse mapping basis and both eligibility flags.
+  mouse mapping basis and both eligibility flags (pathway names and
+  sources are keyed by pathway_id in `pathway_counts.tsv`).
 - `computational/pathways/pathway_counts.tsv` — counts and verdicts.
 - `computational/pathways/pathway_jaccard.tsv` — overlap matrices.
 - `computational/pathways/go_0035989_descendant_terms.tsv`.

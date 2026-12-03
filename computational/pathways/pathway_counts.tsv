@@ -1,0 +1,7 @@
+pathway_id	pathway_name	source	external_id	source_genes	eligible_human_panel	eligible_mouse_m25	human_eligible_10_500	mouse_eligible_10_500
+PW-01	Extracellular matrix organization	Reactome	R-HSA-1474244	321	309	276	True	True
+PW-02	Collagen formation	Reactome	R-HSA-1474290	90	82	78	True	True
+PW-03	Signaling by TGF-beta Receptor Complex	Reactome	R-HSA-170834	94	93	91	True	True
+PW-04	Signaling by Hippo	Reactome	R-HSA-2028269	20	20	18	True	True
+PW-05	Signaling by Interleukins	Reactome	R-HSA-449147	451	430	385	True	True
+PW-06	tendon development	Gene Ontology	GO:0035989	2	1	2	False	False
