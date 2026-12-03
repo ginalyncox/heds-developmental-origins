@@ -1,5 +1,8 @@
 # Revision history
 
+## 2.0 academic candidate — 2026-12-03
+Created separate academic review draft derived from 1.9; public manuscript remains 1.9. Citation verification and independent review pending. No submission.
+
 ## 1.9 — 2026-12-03
 Clarified diagnostic ascertainment and twin-study limitations; recorded source checks and reconciled evidence inventory. Comprehensive verification remains pending.
 
