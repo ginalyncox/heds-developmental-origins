@@ -97,3 +97,17 @@ Targeted web query: prenatal exposure persistent tendon extracellular matrix off
 | Prenatal exposure causes persistent epigenetically mediated tendon dysfunction in human hEDS/HSD | Untested hypothesis in retrieved records | No direct test retrieved. Require longitudinal target-tissue measurements, genotype and cell composition controls, functional endpoints and tests of recovery; distinguish exposure biomarkers from mediators and consequences. |
 
 Three candidate sources, not yet numbered in manuscripts. Earlier batches were not independently reverified. The Dingwall dataset GSE272888 is a potential reference for normal mouse postnatal tendon maturation, not an hEDS or prenatal exposure dataset. No original data analysis performed.
+
+## Eighth appraisal batch — human molecular evidence (2026-12-03)
+
+Targeted search: hypermobile Ehlers Danlos hypermobility spectrum disorders fibroblasts transcriptome Chiarelli Zoppi extracellular matrix myofibroblast DNA methylation. Retrieved PubMed, publisher and GEO records. Not systematic or formal risk-of-bias appraisal.
+
+| Claim | Classification | Evidence and limitations |
+|---|---|---|
+| Human hEDS/HSD fibroblasts show ECM and inflammatory transcriptional abnormalities | Direct human cell evidence | Ritelli et al. 2022, https://doi.org/10.3390/cells11244040 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9777098/ ; 20 hEDS, 20 HSD, 40 controls. Cultured cells; no prenatal exposure or temporal causality. |
+| Myofibroblast-like transition and MMP9 abnormalities occur in patient fibroblast cultures | Direct human cell evidence | https://pubmed.ncbi.nlm.nih.gov/29309923/ (2018). Integrin-ILK-Snail1/Slug signaling; culture phenotype not necessarily in vivo. |
+| Shared miRNA regulatory patterns occur in hEDS/HSD fibroblasts | Direct exploratory human cell evidence | Pelisenco et al. 2026, https://doi.org/10.3390/ijms27198628 ; PMID 42883872. 12 hEDS, 12 HSD, 24 controls; 88 differential miRNAs in combined comparison; pooled qPCR, no individual validation or longitudinal phenotype correlations. |
+| Earlier patient fibroblast studies identify ECM and immune-related abnormalities | Direct exploratory human cell evidence | https://pubmed.ncbi.nlm.nih.gov/27518164/ (2016), five affected women, historical JHS/EDS-HT classification. |
+| Human fibroblast abnormalities establish prenatal epigenetic causation | Untested hypothesis | None of these studies measured prenatal exposure or established onset; miRNA expression is not DNA methylation. Shared research lineage limits independent replication claims. |
+
+Four candidate publications, not yet numbered. Public human dataset https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218012 verified in GEO search result; no original analysis performed. Earlier appraisal batches not independently reverified in this turn. Prior source-verification statements should be treated as provisional wherever underlying retrieval records cannot be reconstructed.
