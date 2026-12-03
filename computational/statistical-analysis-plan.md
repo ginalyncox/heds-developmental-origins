@@ -1,4 +1,4 @@
-# Statistical analysis plan — draft 0.2
+# Statistical analysis plan — draft 0.3
 2026-12-03. Exploratory, not formally preregistered. No expression results inspected in preparing this plan. Dataset metadata verification pending; earlier sample counts are provisional.
 
 ## Estimands and eligibility
@@ -15,3 +15,6 @@ Assess alternate reasonable filters, orthology coverage, covariate models, donor
 
 ## Metadata amendment (Muse API retrieval report, 2026-12-03)
 Human n=80 donors, 200 records. Resolve technical replicate parentage first, then combine biological replicates within donor with equal donor weighting; donor-level limma primary if verified normalized expression supports it. CSV may be annotation rather than expression: inspect headers and CHP archive before selecting input. Mouse RNA primary P35 versus P0; stage factor includes all six stages; adjacent contrasts secondary. Import Salmon quant.sf using tximport with matching transcript-to-gene annotation and a compatible count model; verify library and pool independence. No genotype contrast. ATAC secondary, missing P21; exclude naked DNA control from biological stage comparisons, do not treat peak BED files as quantitative accessibility counts. No assumed pairing between assays. Reported metadata not independently reproduced here; archive sample-level records, exact file inventory and checksums before freezing plan.
+
+## Verification amendment v0.3
+Supersedes provisional metadata statements above. Basis: metadata/verification_report_2026-12-03.md, retrieved from repository. Human annotation CSV contains no expression; extract CHP RPM/log2 scaled RPM, validate all headers and scale, resolve technical replicate parentage before averaging biological replicates on a documented comparable log scale. Mouse 43 independent RNA samples from Scx-Cre;Rosa-Ai9 reporter mice, within-animal tendon pooling; paper reports 46, discrepancy unresolved. Sex and sequencing pool assignments unavailable; report residual confounding. Primary P35 vs P0, n=8 each before QC. Use tximport with matching reference annotation and DESeq2 or edgeR compatible offsets. No genotype contrast. ATAC secondary only. Primary pathway families unchanged; hormonal and epigenetic families exploratory. Exact pathway identifiers and release, orthology mapping and QC rules remain to be frozen before any outcome contrasts. This draft is not authorization to analyze.
