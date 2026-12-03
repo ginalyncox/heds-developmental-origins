@@ -1,5 +1,8 @@
 # Revision history
 
+## 1.7 — 2026-12-03
+Added preliminary evidence inventory and external review plan; updated Pearson citation to revised preprint. Full appraisal and independent review remain pending.
+
 ## 1.6 — 2026-12-03
 Added draft research protocol and unvalidated data collection instrument, with analysis, measurement and ethics safeguards. No recruitment authorized.
 
