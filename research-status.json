@@ -1,39 +1,4 @@
-{
-  "updated": "2026-12-04",
-  "studies": [
-    {
-      "id": "developmental-origins",
-      "title": "Developmental origins and ALSPAC",
-      "status": "Feasibility assessment"
-    },
-    {
-      "id": "neuro-eds",
-      "title": "Neuro-EDS and biological heterogeneity",
-      "status": "Literature development"
-    },
-    {
-      "id": "tnxb",
-      "title": "Study III — TNXB and Neuro-EDS",
-      "status": "Proposed; gated"
-    },
-    {
-      "id": "environmental-exposures",
-      "title": "Environmental exposure reconstruction",
-      "status": "Exploratory feasibility; VA CETCE response pending"
-    }
-  ],
-  "milestones": [
-    {
-      "date": "2026-12-03",
-      "description": "ALSPAC feasibility inquiry initiated."
-    },
-    {
-      "date": "2026-12-04",
-      "description": "Public research pages and resource navigation added."
-    },
-    {
-      "date": "2026-12-04",
-      "description": "VA CETCE feasibility inquiry sent (researcher reported); waterborne and occupational exposure roadmap established."
-    }
-  ]
-}
+---
+layout: null
+---
+{{ site.data.research_status | jsonify }}
