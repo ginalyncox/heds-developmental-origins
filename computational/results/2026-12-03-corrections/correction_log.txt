@@ -1,0 +1,41 @@
+PREFLIGHT versions OK 
+Warning message:
+In makeContrasts(hEDS_vs_control = grphEDS, HSD_vs_control = grpHSD,  :
+  Renaming (Intercept) to Intercept
+VERIFIED human_DE_hEDS_vs_control                       max|dlogFC|=4.88e-15 max rel dp=4.93e-15 
+VERIFIED human_DE_HSD_vs_control                        max|dlogFC|=1.55e-15 max rel dp=5.02e-15 
+VERIFIED human_DE_hEDS_vs_HSD                           max|dlogFC|=4.88e-15 max rel dp=4.9e-15 
+VERIFIED human_DE_pooled_vs_control                     max|dlogFC|=4.88e-15 max rel dp=4.99e-15 
+C1+C2 human primary hEDS_vs_control: SAP-family FDR<0.05 = 1776 (original within-contrast 1256) 
+C1+C2 human primary HSD_vs_control: SAP-family FDR<0.05 = 3845 (original within-contrast 4256) 
+C1+C2 human secondary done (within-contrast BH verified as the secondary family) 
+reading in files with read.delim (install 'readr' package for speed up)
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 
+transcripts missing from tx2gene: 1485
+summarizing abundance
+summarizing counts
+summarizing length
+Warning message:
+In makeContrasts(P35_vs_P0 = stageP35, P7_vs_P0 = stageP7, P14_vs_P7 = stageP14 -  :
+  Renaming (Intercept) to Intercept
+VERIFIED mouse_DE_P35_vs_P0                             max|dlogFC|=5.33e-15 max rel dp=4.99e-15 
+VERIFIED mouse_DE_P7_vs_P0                              max|dlogFC|=5.33e-15 max rel dp=4.93e-15 
+VERIFIED mouse_DE_P14_vs_P7                             max|dlogFC|=5.33e-15 max rel dp=4.97e-15 
+VERIFIED mouse_DE_P21_vs_P14                            max|dlogFC|=4.88e-15 max rel dp=4.85e-15 
+VERIFIED mouse_DE_P28_vs_P21                            max|dlogFC|=4.88e-15 max rel dp=4.99e-15 
+VERIFIED mouse_DE_P35_vs_P28                            max|dlogFC|=4.88e-15 max rel dp=4.87e-15 
+C1+C2 mouse done (primary family = single primary contrast; secondaries within-contrast) 
+VERIFIED human_DE_sens_A_noTechnical_hEDS_vs_control    max|dlogFC|=4.88e-15 max rel dp=4.69e-15 
+VERIFIED human_DE_sens_A_noTechnical_HSD_vs_control     max|dlogFC|=4.88e-15 max rel dp=4.8e-15 
+VERIFIED human_DE_sens_B_allEligible_hEDS_vs_control    max|dlogFC|=4.88e-15 max rel dp=4.84e-15 
+VERIFIED human_DE_sens_B_allEligible_HSD_vs_control     max|dlogFC|=4.88e-15 max rel dp=4.99e-15 
+C2 sensitivity tables done 
+reading in files with read.delim (install 'readr' package for speed up)
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 
+transcripts missing from tx2gene: 1397
+summarizing abundance
+summarizing counts
+summarizing length
+C3 Ensembl100 mouse DE: FDR<0.05 = 7618 of 16574 (primary M25: 7613 of 16559) 
+C3 Ensembl100 CAMERA + conjunction done 
+CORRECTIVE ACTIONS COMPLETE 
