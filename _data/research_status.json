@@ -19,7 +19,7 @@
     {
       "id": "environmental-exposures",
       "title": "Environmental exposure reconstruction",
-      "status": "Exploratory feasibility; VA CETCE response pending"
+      "status": "Exploratory feasibility; initial CETCE inquiry undeliverable; alternate VA research contact requested"
     }
   ],
   "milestones": [
@@ -34,6 +34,10 @@
     {
       "date": "2026-12-04",
       "description": "VA CETCE feasibility inquiry sent (researcher reported); waterborne and occupational exposure roadmap established."
+    },
+    {
+      "date": "2026-12-04",
+      "description": "Initial CETCE inquiry returned undeliverable; alternate contact requested through Washington DC VA Research Service (researcher reported)."
     }
   ]
 }
