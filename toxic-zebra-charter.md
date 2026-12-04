@@ -1,11 +1,13 @@
 # Toxic Zebra — research charter
 
-Beyond Genetics · Independent research · December 4, 2026
+Toxic Zebra · Independent research · December 4, 2026
 
 ## Mission
-Investigate environmental influences on connective tissue development and function, including interactions with inherited susceptibility. The name refers to the EDS zebra symbol, not a claim that toxicants cause EDS or that patients are toxic.
+Investigate genetic, environmental and developmental origins of connective tissue disorders, including genetic mechanisms independent of exposure. The name refers to the EDS zebra symbol, not a claim that toxicants cause EDS or that patients are toxic.
 
 ## Scope
+Genetics, developmental biology, Neuro-EDS, biomechanics, computational biology and epidemiology are core research areas alongside environmental toxicology.
+
 Lead, glyphosate and military occupational exposures are initial exploratory investigations. Mercury, cadmium, arsenic, other pesticides, solvents, fuels, PFAS and endocrine disruptors are candidate topics, not established hEDS risk factors.
 
 ## Standards
