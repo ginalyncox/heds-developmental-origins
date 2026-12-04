@@ -1,0 +1,31 @@
+Warning message:
+In makeContrasts(hEDS_vs_control = grphEDS, HSD_vs_control = grpHSD,  :
+  Renaming (Intercept) to Intercept
+CI VERIFIED human_donor_primary_secondary df.total range [80.2831, 80.2831], no cap 
+reading in files with read.delim (install 'readr' package for speed up)
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 
+transcripts missing from tx2gene: 1485
+summarizing abundance
+summarizing counts
+summarizing length
+Warning message:
+In makeContrasts(P35_vs_P0 = stageP35, P7_vs_P0 = stageP7, P14_vs_P7 = stageP14 -  :
+  Renaming (Intercept) to Intercept
+CI VERIFIED mouse_stage_primary_secondary df.total range [41.6347, 41.6347], no cap 
+CI VERIFIED human_sensitivity_A_noTechnical df.total range [77.3491, 77.3491], no cap 
+CI VERIFIED human_sensitivity_B_allEligible df.total range [77.2148, 77.2148], no cap 
+reading in files with read.delim (install 'readr' package for speed up)
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 
+transcripts missing from tx2gene: 1397
+summarizing abundance
+summarizing counts
+summarizing length
+CI VERIFIED mouse_ensembl100_sensitivity df.total range [41.6291, 41.6291], no cap 
+C5 human hEDS_vs_HSD: pooled-family FDR<0.05 = 1065 (superseded within-contrast 706) 
+C5 human pooled_vs_control: pooled-family FDR<0.05 = 3542 (superseded within-contrast 4076) 
+C5 mouse P7_vs_P0: pooled-family FDR<0.05 = 1598 (superseded within-contrast 2688) 
+C5 mouse P14_vs_P7: pooled-family FDR<0.05 = 1065 (superseded within-contrast 1419) 
+C5 mouse P21_vs_P14: pooled-family FDR<0.05 = 324 (superseded within-contrast 161) 
+C5 mouse P28_vs_P21: pooled-family FDR<0.05 = 259 (superseded within-contrast 35) 
+C5 mouse P35_vs_P28: pooled-family FDR<0.05 = 165 (superseded within-contrast 2) 
+C5 COMPLETE — all assertions passed 
