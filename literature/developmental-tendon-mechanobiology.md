@@ -1,0 +1,14 @@
+# Developmental tendon mechanobiology
+2026-12-03 | Targeted web retrieval of primary publication abstracts and indexed article excerpts; not systematic review. No source snapshots or checksum archive.
+
+- Pan et al. 2018, PMID 30249775, https://pmc.ncbi.nlm.nih.gov/articles/PMC6158208/ : chick embryo movement manipulation changed tendon elastic modulus; paralysis reduced LOX activity; LOX inhibition prevented hypermotility-associated modulus increase. Experimental developmental mechanism, not human hEDS evidence.
+- Peterson et al. 2021, PMID 34540841, DOI 10.3389/fcell.2021.725563, https://pmc.ncbi.nlm.nih.gov/articles/PMC8446456/ : flaccid paralysis reduced tensile modulus and fibril-to-tissue strain ratio; rigid paralysis effects on these outcomes not significant; fiber morphology altered. Do not generalize across loading modes.
+- 2024 embryo movement study, PMID 39574785, https://pmc.ncbi.nlm.nih.gov/articles/PMC11579356/ : YAP responsive to movement; dynamic loading important for cellular organization; static loading increased fiber alignment. Mechanotransduction depends on loading pattern.
+- 2024 structural determinants study, PMID 39395701, https://pmc.ncbi.nlm.nih.gov/articles/PMC11614687/ : biochemical assays, imaging, mechanics and shear-lag model implicate crosslinks and fibril elongation; flaccid paralysis decreased crosslinking and fibril modulus; estimated fibril length trend. Model-derived estimates distinct from measurements. Introduction describes rapid fibril growth around chick E16 and mouse P10; no human gestational equivalence assumed.
+- Dingwall et al. 2025, PMID 41252420, DOI 10.1371/journal.pgen.1011902, https://journals.plos.org/plosgenetics/article?id=10.1371%2Fjournal.pgen.1011902 : postnatal ECM maturation and transcriptional/chromatin changes; loss of Hippo transcriptional co-regulator affects early ECM expression without later ECM maturation effect. GSE272888 is the existing project dataset, not independent replication. Publisher reports Mor Grinstein consultancy for Somite AI and no funder role.
+
+## Interpretation
+Experimental evidence supports developmental mechanosensitivity and non-sequence-mediated modulation of tendon properties in animals. Does not demonstrate persistent adult abnormalities after perturbation, human prenatal exposure effects, systemic hypermobility, or hEDS/HSD causation. Distinguish mechanical environment from chemical exposure. Recovery/compensation is possible; timing, dose, tissue and species matter. Existing mouse dataset is postnatal and observational for the planned stage contrast; no exposure or genotype contrast. No change to SAP, hypotheses or computational gate.
+
+## Next
+Review longitudinal recovery/persistence experiments, then specific prenatal chemical or endocrine exposure studies with connective tissue endpoints; distinguish direct evidence from analogy. Full methods, supplements, effect sizes and independent replication remain to audit.
