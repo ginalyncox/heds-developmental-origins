@@ -1,4 +1,4 @@
-# Environmental toxicants and connective tissue development
+# Toxic Zebra — Environmental toxicants and connective tissue development
 December 4, 2026 — umbrella exploratory workstream.
 
 ## Linked investigations
@@ -11,3 +11,5 @@ Separate agent, formulation, dose, route, exposure timing, co-exposures, tissue,
 
 ## Next actions
 Full-text source verification; ALSPAC and VA feasibility inquiries; prespecified exposure/outcome selection and independent review. No identifiable data collection or recruitment authorized.
+
+[Visit Toxic Zebra research program](../toxic-zebra.html).
