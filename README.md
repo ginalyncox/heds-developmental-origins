@@ -5,6 +5,7 @@
 ### An investigation into the developmental origins of symptomatic hypermobility, inherited susceptibility, and environmental influences
 
 **Gina Lyn Cox | Independent Researcher**  
+ORCID: [0009-0001-7792-3052](https://orcid.org/0009-0001-7792-3052)  
 December 3, 2026 · Version 1.9
 
 **Independent hypothesis paper — not peer reviewed. Selected literature; not a systematic review.**
