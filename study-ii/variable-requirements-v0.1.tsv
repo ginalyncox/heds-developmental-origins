@@ -1,0 +1,20 @@
+id	domain	candidate_variable	timing	purpose	cohort_variable_id	availability
+V01	exposure	Breech presentation	Prenatal; ascertainment week needed	Candidate primary exposure	UNKNOWN	UNCONFIRMED
+V02	exposure	Oligohydramnios	Prenatal; onset and severity needed	Candidate primary exposure	UNKNOWN	UNCONFIRMED
+V03	outcome	Beighton total and individual items	Age 14	Candidate primary outcome	UNKNOWN	UNCONFIRMED
+V04	outcome	Beighton total and individual items	Age 18	Secondary outcome	UNKNOWN	UNCONFIRMED
+V05	familial	Maternal hypermobility or diagnosis	Pre-exposure if available	Potential confounder	UNKNOWN	UNCONFIRMED
+V06	familial	Paternal hypermobility or diagnosis	Pre-exposure if available	Familial susceptibility proxy	UNKNOWN	UNCONFIRMED
+V07	familial	Offspring and parental genotype	Inherited	Potential susceptibility proxy; separate approval	UNKNOWN	UNCONFIRMED
+V08	covariate	Maternal age and parity	Pre-exposure	Potential confounders	UNKNOWN	UNCONFIRMED
+V09	covariate	Socioeconomic circumstances	Pre-exposure	Potential confounder	UNKNOWN	UNCONFIRMED
+V10	covariate	Fetal sex	Conception	Potential confounder	UNKNOWN	UNCONFIRMED
+V11	covariate	Maternal disease and uterine anomalies	Pre-exposure	Exposure-specific confounding	UNKNOWN	UNCONFIRMED
+V12	covariate	Fetal anomalies and membrane rupture	Timing relative to exposure required	Exposure-specific causal role	UNKNOWN	UNCONFIRMED
+V13	mediator	Gestational duration and delivery mode	Birth	Potential mediator; not automatic adjustment	UNKNOWN	UNCONFIRMED
+V14	mediator	Birthweight	Birth	Potential mediator or collider	UNKNOWN	UNCONFIRMED
+V15	measurement	Age at assessment and examiner protocol	Adolescence	Measurement comparability	UNKNOWN	UNCONFIRMED
+V16	development	Pubertal stage	Adolescence	Secondary developmental context; not automatic adjustment	UNKNOWN	UNCONFIRMED
+V17	selection	Live birth and follow-up attendance	Birth to adolescence	Selection and attrition	UNKNOWN	UNCONFIRMED
+V18	linkage	Family and offspring pseudonymous keys	Across waves	Clustering and linkage; restricted	UNKNOWN	UNCONFIRMED
+V19	feasibility	Joint exposure outcome covariate counts	Aggregate only	Precision and missingness assessment	UNKNOWN	UNCONFIRMED
