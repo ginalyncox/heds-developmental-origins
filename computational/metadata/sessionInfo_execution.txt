@@ -1,0 +1,22 @@
+R version 4.4.3 (2025-02-28)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/hatch/workspace/r44build/r44env/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+[1] C
+
+time zone: America/Chicago
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.2     limma_3.62.2    tximport_1.34.0
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.3  grid_4.4.3      locfit_1.5-9.12 lattice_0.23-1 
+[5] statmod_1.5.2  
