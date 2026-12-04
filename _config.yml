@@ -1,0 +1,12 @@
+title: Toxic Zebra
+url: https://ginalyncox.github.io
+baseurl: /heds-developmental-origins
+markdown: kramdown
+exclude:
+  - literature/alspac-access-inquiry.html
+  - literature/alspac-access-inquiry.md
+  - literature/alspac-correspondence-2026-12-03.html
+  - literature/alspac-correspondence-2026-12-03.md
+  - scripts
+  - Gemfile
+  - Gemfile.lock
