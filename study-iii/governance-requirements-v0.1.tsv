@@ -1,0 +1,20 @@
+id	gate	requirement	acceptance_evidence	status	owner
+SG-01	G1	Accountable institution and sponsor	Institutional acceptance and named responsible investigator	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-02	G1	Independent clinical genetics and statistical expertise	Named qualified collaborators and roles	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-03	G1	Patient/researcher role separation	Conflict management and independent consent process	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-04	G2	Protocol and recruitment materials	Independent IRB determination and approved versions	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-05	G2	Genomic consent	Comprehension testing; reidentification and familial risks; voluntary participation	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-06	G2	Withdrawal and secondary use	Explicit limits after analysis or sharing; retention and deletion choices	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-07	G2	Return of results	Approved no-return policy or validated clinical pathway; incidental findings plan	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-08	G2	Phenotype verification	Distinguish records, self-report and adjudication; preserve diagnostic versions	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-09	G3	Legal and privacy assessment	Applicable jurisdiction, HIPAA applicability and GINA limitations reviewed	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-10	G3	Data controller and agreements	Named accountable owner, processor agreements and sharing restrictions	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-11	G3	Identity separation	Separate identity vault and coded research store; controlled linkage	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-12	G3	Secure transfer and storage	Encryption, MFA, least privilege and approved hosting	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-13	G3	Audit and incident response	Access logs, response contacts, tested backup and deletion	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-14	G3	Independent security validation	Threat model, synthetic testing and signed release review	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-15	G3	Budget and sustainability	Approved storage, staffing and long-term stewardship costs	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-16	G4	Feasibility protocol	Approved cap and descriptive endpoints; 25–50 illustrative only	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-17	G4	Genomic harmonization	Assembly, platform, depth, callable regions, QC; separate array and VCF-only inputs	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-18	G5	Recruitment release	Written authorization after G1–G4; no live upload before release	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
+SG-19	G6	Inferential analysis	Separate frozen SAP, power, ancestry, relatedness, multiplicity and replication plan	OPEN_REQUIREMENT_GATE_CLOSED	UNASSIGNED
