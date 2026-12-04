@@ -118,3 +118,28 @@ cross-check only (its 16,918-gene superset does not govern).
 ## Status
 Briefing and review outcome recorded. The SAP is not frozen; the
 computational gate is not released; all existing restrictions preserved.
+
+## Addendum (2026-12-03): D4 Ensembl 100 sensitivity — EXECUTED
+
+Executed against the canonical sets (report:
+`computational/reports/ensembl100_sensitivity_report_2026-12-03.md`). All 43
+GSE272888 quant files re-acquired from the committed acquisition manifest —
+43/43 MD5s match. Run in the pinned environment (R 4.4.3, tximport 1.34.0,
+edgeR 4.4.2).
+
+- Mouse detectable: Ensembl 100 **16,574** vs canonical M25 16,559 — a strict
+  superset (+15 genes; 0 M25-only). All 15 extra genes are absent from the
+  one-to-one ortholog background, so none enters the universe.
+- **Shared universe: 9,078 pairs under both annotations — set-identical
+  (gained 0, lost 0).**
+- Pathway shared counts identical: PW-01 192, PW-02 51, PW-03 84, PW-04 18,
+  PW-05 264, PW-06 0. **Eligibility under the 10–500 rule unchanged.**
+- Control: rebuilding the canonical universe from its parts reproduced the
+  committed canonical file exactly, and the pathway recount reproduced the
+  canonical counts — the comparison machinery is verified, not assumed.
+- Annotation-content note: 1,397 quant transcripts are absent from the
+  Ensembl 100 GTF and were dropped by tximport; no effect on any result.
+
+With this, every pre-freeze item in the freeze-readiness memo and this review
+is resolved or formally recorded. Remaining steps are the SAP v1.0 freeze
+itself and, separately, the gate release — neither taken here.
