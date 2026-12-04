@@ -1,0 +1,8 @@
+# Source verification audit — batch 01
+2026-12-03. Academic manuscript references 1–3 reopened directly via web. This audit supersedes earlier unsupported claims of source inspection for these entries; other earlier retrieval claims remain unverified until audited. No full risk-of-bias appraisal.
+
+1. Malfait et al. 2017 DOI 10.1002/ajmg.c.31552. Publisher full-text sections inspected (molecular diagnosis and Hypermobile EDS, lines 638–639 and 880–894 in retrieved representation). Historical classification describes autosomal dominant inheritance and clinical diagnosis for hEDS with unknown molecular basis at publication; other subtypes require molecular confirmation. Supports historical classification, not present-day universal genetic absence or environmental causation. Status: relevant full-text sections verified.
+2. GeneReviews NBK1279. Direct URL returned reCAPTCHA; no substantive text retrieved. Familial inheritance claim remains pending alternate authoritative retrieval. Status: blocked.
+3. Hakim et al. 2004 DOI 10.1002/art.20376. Publisher abstract and bibliographic record inspected. 483 MZ and 472 DZ female twin pairs ages 21–81, questionnaire-based hypermobility; concordance 60% vs 36%; age/BMI adjusted heritability 70% (95% CI 57–89%). Supports inherited contribution to self-reported mobility, not heritability of clinically diagnosed hEDS or attribution of residual variation to prenatal exposure. Status: abstract verified, full methods pending.
+
+No manuscript or SAP edits. Next retry GeneReviews and inspect references 4–5. Earlier notes that claimed source retrieval without demonstrable retrieval should not be treated as verified evidence. No source snapshots or checksums archived in this pass.
