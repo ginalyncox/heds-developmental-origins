@@ -1,3 +1,6 @@
+---
+title: Endocannabinoid regulation of extracellular matrix
+---
 # Endocannabinoid regulation of extracellular matrix
 December 4, 2026 — proposed mechanistic workstream.
 

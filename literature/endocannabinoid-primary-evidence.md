@@ -1,3 +1,6 @@
+---
+title: Endocannabinoid signaling — candidate primary evidence
+---
 # Endocannabinoid signaling and connective tissue: candidate primary evidence
 December 4, 2026. Targeted candidate bibliography; independent full-text reverification and risk-of-bias appraisal pending.
 

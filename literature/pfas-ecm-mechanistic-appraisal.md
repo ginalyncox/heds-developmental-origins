@@ -1,3 +1,6 @@
+---
+title: PFAS, extracellular matrix and endocannabinoid signaling
+---
 # PFAS, extracellular matrix and endocannabinoid signaling
 December 4, 2026. Targeted mechanistic appraisal; not systematic review.
 

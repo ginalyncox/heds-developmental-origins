@@ -1,3 +1,6 @@
+---
+title: PFAS and developmental connective tissue research
+---
 # PFAS and developmental connective tissue research
 December 4, 2026 — exploratory feasibility, not a systematic review.
 
