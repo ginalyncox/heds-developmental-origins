@@ -7,13 +7,17 @@ for key, fields in [('studies',('id','title','status')),('milestones',('date','d
     for row in data[key]:
         assert all(isinstance(row.get(f),str) and row[f] for f in fields)
 assert len({s['id'] for s in data['studies']})==len(data['studies'])
-missing=[]
+# A Markdown page and a same-named HTML page with front matter both build to
+# the same URL, and Jekyll keeps only one. Markdown is the source of truth;
+# _layouts/page.html styles it. Block any new duplicates.
+duplicates=[]
 for p in root.rglob('*.md'):
-    if any(part.startswith('.') or part=='_site' for part in p.parts): continue
-    companion=p.with_suffix('.html')
-    if p==root/'index.md': companion=root/'index-source.html'
-    if not companion.exists(): missing.append(str(p))
-if missing: print('Missing HTML companions:', *missing, sep='\n'); sys.exit(1)
+    if any(part.startswith(('.','_')) for part in p.parts): continue
+    if re.search(r'alspac-(access-inquiry|correspondence)',p.name): continue  # excluded from build
+    if p==root/'index.md' or p.name=='README.md': continue
+    twin=p.with_suffix('.html')
+    if twin.exists() and twin.read_text(encoding='utf-8').startswith('---'): duplicates.append(str(twin))
+if duplicates: print('Duplicate HTML pages (delete them; the .md is the source):', *duplicates, sep='\n'); sys.exit(1)
 for p in pathlib.Path('_site').rglob('*'):
     assert not re.search(r'alspac-(access-inquiry|correspondence)',p.name), 'Restricted file in build'
 print('Registry, companion and restricted filename checks passed')
